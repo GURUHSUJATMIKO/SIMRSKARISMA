@@ -75,6 +75,7 @@ Partial Class frmMedrekRawatNewJalanList
         Me.LaporanObservasiiToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.AsesmenAwalKeperawatanRawatJalanToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.FormulirMPPAToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
+        Me.KonsultasiToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.grvListPasien = New DevExpress.XtraGrid.Views.Grid.GridView()
         Me.lblJK = New DevExpress.XtraEditors.LabelControl()
         Me.grdDPJP = New DevExpress.XtraEditors.GridLookUpEdit()
@@ -189,7 +190,6 @@ Partial Class frmMedrekRawatNewJalanList
         Me.DeleteToolStripMenuItem_PJ = New System.Windows.Forms.ToolStripMenuItem()
         Me.mnuStrip_Terapi = New System.Windows.Forms.ContextMenuStrip(Me.components)
         Me.ToolStripMenuItem1 = New System.Windows.Forms.ToolStripMenuItem()
-        Me.KonsultasiToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         CType(Me.PanelControl1, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.PanelControl1.SuspendLayout()
         Me.TableLayoutPanel2.SuspendLayout()
@@ -747,7 +747,7 @@ Partial Class frmMedrekRawatNewJalanList
         '
         Me.mnuStripAddAll.Items.AddRange(New System.Windows.Forms.ToolStripItem() {Me.AddToolStripMenuItem, Me.PemeriksaanAwalToolStripMenuItem, Me.AsesmenMedisIGDToolStripMenuItem, Me.AsesmenAwalPerawatIGDToolStripMenuItem, Me.GERDQToolStripMenuItem, Me.AsesmenKebidananToolStripMenuItem, Me.TindakLanjutToolStripMenuItem, Me.NaikRanapToolStripMenuItem1, Me.LaporanObservasiiToolStripMenuItem, Me.AsesmenAwalKeperawatanRawatJalanToolStripMenuItem, Me.FormulirMPPAToolStripMenuItem, Me.KonsultasiToolStripMenuItem})
         Me.mnuStripAddAll.Name = "mnuStripAddAll"
-        Me.mnuStripAddAll.Size = New System.Drawing.Size(287, 290)
+        Me.mnuStripAddAll.Size = New System.Drawing.Size(287, 268)
         '
         'AddToolStripMenuItem
         '
@@ -795,31 +795,31 @@ Partial Class frmMedrekRawatNewJalanList
         'RawatInapToolStripMenuItem
         '
         Me.RawatInapToolStripMenuItem.Name = "RawatInapToolStripMenuItem"
-        Me.RawatInapToolStripMenuItem.Size = New System.Drawing.Size(152, 22)
+        Me.RawatInapToolStripMenuItem.Size = New System.Drawing.Size(144, 22)
         Me.RawatInapToolStripMenuItem.Text = "Rawat Inap"
         '
         'PulangToolStripMenuItem
         '
         Me.PulangToolStripMenuItem.Name = "PulangToolStripMenuItem"
-        Me.PulangToolStripMenuItem.Size = New System.Drawing.Size(152, 22)
+        Me.PulangToolStripMenuItem.Size = New System.Drawing.Size(144, 22)
         Me.PulangToolStripMenuItem.Text = "Pulang"
         '
         'RujukToolStripMenuItem
         '
         Me.RujukToolStripMenuItem.Name = "RujukToolStripMenuItem"
-        Me.RujukToolStripMenuItem.Size = New System.Drawing.Size(152, 22)
+        Me.RujukToolStripMenuItem.Size = New System.Drawing.Size(144, 22)
         Me.RujukToolStripMenuItem.Text = "Rujuk"
         '
         'PulangPaksaToolStripMenuItem
         '
         Me.PulangPaksaToolStripMenuItem.Name = "PulangPaksaToolStripMenuItem"
-        Me.PulangPaksaToolStripMenuItem.Size = New System.Drawing.Size(152, 22)
+        Me.PulangPaksaToolStripMenuItem.Size = New System.Drawing.Size(144, 22)
         Me.PulangPaksaToolStripMenuItem.Text = "Pulang Paksa"
         '
         'MeninggalToolStripMenuItem
         '
         Me.MeninggalToolStripMenuItem.Name = "MeninggalToolStripMenuItem"
-        Me.MeninggalToolStripMenuItem.Size = New System.Drawing.Size(152, 22)
+        Me.MeninggalToolStripMenuItem.Size = New System.Drawing.Size(144, 22)
         Me.MeninggalToolStripMenuItem.Text = "Meninggal"
         '
         'NaikRanapToolStripMenuItem1
@@ -858,6 +858,12 @@ Partial Class frmMedrekRawatNewJalanList
         Me.FormulirMPPAToolStripMenuItem.Name = "FormulirMPPAToolStripMenuItem"
         Me.FormulirMPPAToolStripMenuItem.Size = New System.Drawing.Size(286, 22)
         Me.FormulirMPPAToolStripMenuItem.Text = "Formulir MPP"
+        '
+        'KonsultasiToolStripMenuItem
+        '
+        Me.KonsultasiToolStripMenuItem.Name = "KonsultasiToolStripMenuItem"
+        Me.KonsultasiToolStripMenuItem.Size = New System.Drawing.Size(286, 22)
+        Me.KonsultasiToolStripMenuItem.Text = "Konsultasi"
         '
         'grvListPasien
         '
@@ -1907,12 +1913,6 @@ Partial Class frmMedrekRawatNewJalanList
         Me.ToolStripMenuItem1.Name = "ToolStripMenuItem1"
         Me.ToolStripMenuItem1.Size = New System.Drawing.Size(107, 22)
         Me.ToolStripMenuItem1.Text = "Delete"
-        '
-        'KonsultasiToolStripMenuItem
-        '
-        Me.KonsultasiToolStripMenuItem.Name = "KonsultasiToolStripMenuItem"
-        Me.KonsultasiToolStripMenuItem.Size = New System.Drawing.Size(286, 22)
-        Me.KonsultasiToolStripMenuItem.Text = "Konsultasi"
         '
         'frmMedrekRawatNewJalanList
         '

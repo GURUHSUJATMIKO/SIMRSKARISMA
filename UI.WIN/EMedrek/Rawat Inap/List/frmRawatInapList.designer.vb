@@ -97,11 +97,13 @@ Partial Class frmRawatInapList
         Me.btnURL = New DevExpress.XtraEditors.Repository.RepositoryItemButtonEdit()
         Me.LayoutControlGroup1 = New DevExpress.XtraLayout.LayoutControlGroup()
         Me.tabbedControlGroup1 = New DevExpress.XtraLayout.TabbedControlGroup()
-        Me.LayoutControlGroup18 = New DevExpress.XtraLayout.LayoutControlGroup()
-        Me.LayoutControlItem33 = New DevExpress.XtraLayout.LayoutControlItem()
-        Me.EmptySpaceItem6 = New DevExpress.XtraLayout.EmptySpaceItem()
-        Me.LayoutControlItem34 = New DevExpress.XtraLayout.LayoutControlItem()
-        Me.lUPLOAD = New DevExpress.XtraLayout.LayoutControlItem()
+        Me.LayoutControlGroup10 = New DevExpress.XtraLayout.LayoutControlGroup()
+        Me.lKonsul3 = New DevExpress.XtraLayout.LayoutControlItem()
+        Me.lKonsul1 = New DevExpress.XtraLayout.LayoutControlItem()
+        Me.lKonsul2 = New DevExpress.XtraLayout.LayoutControlItem()
+        Me.LayoutControlItem84 = New DevExpress.XtraLayout.LayoutControlItem()
+        Me.EmptySpaceItem12 = New DevExpress.XtraLayout.EmptySpaceItem()
+        Me.lKonsul4 = New DevExpress.XtraLayout.LayoutControlItem()
         Me.LayoutControlGroup4 = New DevExpress.XtraLayout.LayoutControlGroup()
         Me.LayoutControlItem1 = New DevExpress.XtraLayout.LayoutControlItem()
         Me.LayoutControlGroup11 = New DevExpress.XtraLayout.LayoutControlGroup()
@@ -122,13 +124,6 @@ Partial Class frmRawatInapList
         Me.EmptySpaceItem7 = New DevExpress.XtraLayout.EmptySpaceItem()
         Me.LayoutControlItem14 = New DevExpress.XtraLayout.LayoutControlItem()
         Me.LayoutControlItem18 = New DevExpress.XtraLayout.LayoutControlItem()
-        Me.LayoutControlGroup10 = New DevExpress.XtraLayout.LayoutControlGroup()
-        Me.lKonsul3 = New DevExpress.XtraLayout.LayoutControlItem()
-        Me.lKonsul1 = New DevExpress.XtraLayout.LayoutControlItem()
-        Me.lKonsul2 = New DevExpress.XtraLayout.LayoutControlItem()
-        Me.LayoutControlItem84 = New DevExpress.XtraLayout.LayoutControlItem()
-        Me.EmptySpaceItem12 = New DevExpress.XtraLayout.EmptySpaceItem()
-        Me.lKonsul4 = New DevExpress.XtraLayout.LayoutControlItem()
         Me.LayoutControlGroup14 = New DevExpress.XtraLayout.LayoutControlGroup()
         Me.LayoutControlItem46 = New DevExpress.XtraLayout.LayoutControlItem()
         Me.LayoutControlGroup15 = New DevExpress.XtraLayout.LayoutControlGroup()
@@ -143,6 +138,11 @@ Partial Class frmRawatInapList
         Me.EmptySpaceItem15 = New DevExpress.XtraLayout.EmptySpaceItem()
         Me.LayoutControlGroup17 = New DevExpress.XtraLayout.LayoutControlGroup()
         Me.LayoutControlItem32 = New DevExpress.XtraLayout.LayoutControlItem()
+        Me.LayoutControlGroup18 = New DevExpress.XtraLayout.LayoutControlGroup()
+        Me.LayoutControlItem33 = New DevExpress.XtraLayout.LayoutControlItem()
+        Me.EmptySpaceItem6 = New DevExpress.XtraLayout.EmptySpaceItem()
+        Me.LayoutControlItem34 = New DevExpress.XtraLayout.LayoutControlItem()
+        Me.lUPLOAD = New DevExpress.XtraLayout.LayoutControlItem()
         Me.LayoutControlGroup19 = New DevExpress.XtraLayout.LayoutControlGroup()
         Me.lLISTGERD = New DevExpress.XtraLayout.LayoutControlItem()
         Me.LayoutControlItem50 = New DevExpress.XtraLayout.LayoutControlItem()
@@ -1503,11 +1503,13 @@ Partial Class frmRawatInapList
         CType(Me.btnURL, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.LayoutControlGroup1, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.tabbedControlGroup1, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Me.LayoutControlGroup18, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Me.LayoutControlItem33, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Me.EmptySpaceItem6, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Me.LayoutControlItem34, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Me.lUPLOAD, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.LayoutControlGroup10, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.lKonsul3, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.lKonsul1, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.lKonsul2, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.LayoutControlItem84, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.EmptySpaceItem12, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.lKonsul4, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.LayoutControlGroup4, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.LayoutControlItem1, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.LayoutControlGroup11, System.ComponentModel.ISupportInitialize).BeginInit()
@@ -1528,13 +1530,6 @@ Partial Class frmRawatInapList
         CType(Me.EmptySpaceItem7, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.LayoutControlItem14, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.LayoutControlItem18, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Me.LayoutControlGroup10, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Me.lKonsul3, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Me.lKonsul1, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Me.lKonsul2, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Me.LayoutControlItem84, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Me.EmptySpaceItem12, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Me.lKonsul4, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.LayoutControlGroup14, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.LayoutControlItem46, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.LayoutControlGroup15, System.ComponentModel.ISupportInitialize).BeginInit()
@@ -1549,6 +1544,11 @@ Partial Class frmRawatInapList
         CType(Me.EmptySpaceItem15, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.LayoutControlGroup17, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.LayoutControlItem32, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.LayoutControlGroup18, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.LayoutControlItem33, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.EmptySpaceItem6, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.LayoutControlItem34, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.lUPLOAD, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.LayoutControlGroup19, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.lLISTGERD, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.LayoutControlItem50, System.ComponentModel.ISupportInitialize).BeginInit()
@@ -3216,48 +3216,66 @@ Partial Class frmRawatInapList
         Me.tabbedControlGroup1.Text = "SBAR"
         Me.tabbedControlGroup1.TextLocation = DevExpress.Utils.Locations.[Default]
         '
-        'LayoutControlGroup18
+        'LayoutControlGroup10
         '
-        Me.LayoutControlGroup18.Items.AddRange(New DevExpress.XtraLayout.BaseLayoutItem() {Me.LayoutControlItem33, Me.EmptySpaceItem6, Me.LayoutControlItem34, Me.lUPLOAD})
-        Me.LayoutControlGroup18.Location = New System.Drawing.Point(0, 0)
-        Me.LayoutControlGroup18.Name = "LayoutControlGroup18"
-        Me.LayoutControlGroup18.Size = New System.Drawing.Size(699, 584)
-        Me.LayoutControlGroup18.Text = "PENUNJANG LAIN"
+        Me.LayoutControlGroup10.Items.AddRange(New DevExpress.XtraLayout.BaseLayoutItem() {Me.lKonsul3, Me.lKonsul1, Me.lKonsul2, Me.LayoutControlItem84, Me.EmptySpaceItem12, Me.lKonsul4})
+        Me.LayoutControlGroup10.Location = New System.Drawing.Point(0, 0)
+        Me.LayoutControlGroup10.Name = "LayoutControlGroup10"
+        Me.LayoutControlGroup10.Size = New System.Drawing.Size(699, 584)
+        Me.LayoutControlGroup10.Text = "KONSULTASI"
         '
-        'LayoutControlItem33
+        'lKonsul3
         '
-        Me.LayoutControlItem33.Control = Me.btnUploadList
-        Me.LayoutControlItem33.Location = New System.Drawing.Point(0, 0)
-        Me.LayoutControlItem33.Name = "LayoutControlItem33"
-        Me.LayoutControlItem33.Size = New System.Drawing.Size(76, 26)
-        Me.LayoutControlItem33.TextSize = New System.Drawing.Size(0, 0)
-        Me.LayoutControlItem33.TextVisible = False
+        Me.lKonsul3.Control = Me.grdDokterBersama
+        Me.lKonsul3.Location = New System.Drawing.Point(0, 66)
+        Me.lKonsul3.Name = "lKonsul3"
+        Me.lKonsul3.Size = New System.Drawing.Size(699, 146)
+        Me.lKonsul3.TextSize = New System.Drawing.Size(0, 0)
+        Me.lKonsul3.TextVisible = False
         '
-        'EmptySpaceItem6
+        'lKonsul1
         '
-        Me.EmptySpaceItem6.AllowHotTrack = False
-        Me.EmptySpaceItem6.Location = New System.Drawing.Point(76, 0)
-        Me.EmptySpaceItem6.Name = "EmptySpaceItem6"
-        Me.EmptySpaceItem6.Size = New System.Drawing.Size(623, 26)
-        Me.EmptySpaceItem6.TextSize = New System.Drawing.Size(0, 0)
+        Me.lKonsul1.Control = Me.btnJawabKonsul
+        Me.lKonsul1.Location = New System.Drawing.Point(0, 26)
+        Me.lKonsul1.Name = "lKonsul1"
+        Me.lKonsul1.Size = New System.Drawing.Size(699, 20)
+        Me.lKonsul1.TextSize = New System.Drawing.Size(0, 0)
+        Me.lKonsul1.TextVisible = False
         '
-        'LayoutControlItem34
+        'lKonsul2
         '
-        Me.LayoutControlItem34.Control = Me.PdfViewerUpload
-        Me.LayoutControlItem34.Location = New System.Drawing.Point(0, 210)
-        Me.LayoutControlItem34.Name = "LayoutControlItem34"
-        Me.LayoutControlItem34.Size = New System.Drawing.Size(699, 374)
-        Me.LayoutControlItem34.TextSize = New System.Drawing.Size(0, 0)
-        Me.LayoutControlItem34.TextVisible = False
+        Me.lKonsul2.Control = Me.btnHapusKonsul
+        Me.lKonsul2.Location = New System.Drawing.Point(0, 46)
+        Me.lKonsul2.Name = "lKonsul2"
+        Me.lKonsul2.Size = New System.Drawing.Size(699, 20)
+        Me.lKonsul2.TextSize = New System.Drawing.Size(0, 0)
+        Me.lKonsul2.TextVisible = False
         '
-        'lUPLOAD
+        'LayoutControlItem84
         '
-        Me.lUPLOAD.Control = Me.grdUpload
-        Me.lUPLOAD.Location = New System.Drawing.Point(0, 26)
-        Me.lUPLOAD.Name = "lUPLOAD"
-        Me.lUPLOAD.Size = New System.Drawing.Size(699, 184)
-        Me.lUPLOAD.TextSize = New System.Drawing.Size(0, 0)
-        Me.lUPLOAD.TextVisible = False
+        Me.LayoutControlItem84.Control = Me.btnListKonsul
+        Me.LayoutControlItem84.Location = New System.Drawing.Point(0, 0)
+        Me.LayoutControlItem84.Name = "LayoutControlItem84"
+        Me.LayoutControlItem84.Size = New System.Drawing.Size(76, 26)
+        Me.LayoutControlItem84.TextSize = New System.Drawing.Size(0, 0)
+        Me.LayoutControlItem84.TextVisible = False
+        '
+        'EmptySpaceItem12
+        '
+        Me.EmptySpaceItem12.AllowHotTrack = False
+        Me.EmptySpaceItem12.Location = New System.Drawing.Point(76, 0)
+        Me.EmptySpaceItem12.Name = "EmptySpaceItem12"
+        Me.EmptySpaceItem12.Size = New System.Drawing.Size(623, 26)
+        Me.EmptySpaceItem12.TextSize = New System.Drawing.Size(0, 0)
+        '
+        'lKonsul4
+        '
+        Me.lKonsul4.Control = Me.PdfViewerKonsul
+        Me.lKonsul4.Location = New System.Drawing.Point(0, 212)
+        Me.lKonsul4.Name = "lKonsul4"
+        Me.lKonsul4.Size = New System.Drawing.Size(699, 372)
+        Me.lKonsul4.TextSize = New System.Drawing.Size(0, 0)
+        Me.lKonsul4.TextVisible = False
         '
         'LayoutControlGroup4
         '
@@ -3435,67 +3453,6 @@ Partial Class frmRawatInapList
         Me.LayoutControlItem18.TextSize = New System.Drawing.Size(102, 13)
         Me.LayoutControlItem18.Visibility = DevExpress.XtraLayout.Utils.LayoutVisibility.Never
         '
-        'LayoutControlGroup10
-        '
-        Me.LayoutControlGroup10.Items.AddRange(New DevExpress.XtraLayout.BaseLayoutItem() {Me.lKonsul3, Me.lKonsul1, Me.lKonsul2, Me.LayoutControlItem84, Me.EmptySpaceItem12, Me.lKonsul4})
-        Me.LayoutControlGroup10.Location = New System.Drawing.Point(0, 0)
-        Me.LayoutControlGroup10.Name = "LayoutControlGroup10"
-        Me.LayoutControlGroup10.Size = New System.Drawing.Size(699, 584)
-        Me.LayoutControlGroup10.Text = "KONSULTASI"
-        '
-        'lKonsul3
-        '
-        Me.lKonsul3.Control = Me.grdDokterBersama
-        Me.lKonsul3.Location = New System.Drawing.Point(0, 66)
-        Me.lKonsul3.Name = "lKonsul3"
-        Me.lKonsul3.Size = New System.Drawing.Size(699, 146)
-        Me.lKonsul3.TextSize = New System.Drawing.Size(0, 0)
-        Me.lKonsul3.TextVisible = False
-        '
-        'lKonsul1
-        '
-        Me.lKonsul1.Control = Me.btnJawabKonsul
-        Me.lKonsul1.Location = New System.Drawing.Point(0, 26)
-        Me.lKonsul1.Name = "lKonsul1"
-        Me.lKonsul1.Size = New System.Drawing.Size(699, 20)
-        Me.lKonsul1.TextSize = New System.Drawing.Size(0, 0)
-        Me.lKonsul1.TextVisible = False
-        '
-        'lKonsul2
-        '
-        Me.lKonsul2.Control = Me.btnHapusKonsul
-        Me.lKonsul2.Location = New System.Drawing.Point(0, 46)
-        Me.lKonsul2.Name = "lKonsul2"
-        Me.lKonsul2.Size = New System.Drawing.Size(699, 20)
-        Me.lKonsul2.TextSize = New System.Drawing.Size(0, 0)
-        Me.lKonsul2.TextVisible = False
-        '
-        'LayoutControlItem84
-        '
-        Me.LayoutControlItem84.Control = Me.btnListKonsul
-        Me.LayoutControlItem84.Location = New System.Drawing.Point(0, 0)
-        Me.LayoutControlItem84.Name = "LayoutControlItem84"
-        Me.LayoutControlItem84.Size = New System.Drawing.Size(76, 26)
-        Me.LayoutControlItem84.TextSize = New System.Drawing.Size(0, 0)
-        Me.LayoutControlItem84.TextVisible = False
-        '
-        'EmptySpaceItem12
-        '
-        Me.EmptySpaceItem12.AllowHotTrack = False
-        Me.EmptySpaceItem12.Location = New System.Drawing.Point(76, 0)
-        Me.EmptySpaceItem12.Name = "EmptySpaceItem12"
-        Me.EmptySpaceItem12.Size = New System.Drawing.Size(623, 26)
-        Me.EmptySpaceItem12.TextSize = New System.Drawing.Size(0, 0)
-        '
-        'lKonsul4
-        '
-        Me.lKonsul4.Control = Me.PdfViewerKonsul
-        Me.lKonsul4.Location = New System.Drawing.Point(0, 212)
-        Me.lKonsul4.Name = "lKonsul4"
-        Me.lKonsul4.Size = New System.Drawing.Size(699, 372)
-        Me.lKonsul4.TextSize = New System.Drawing.Size(0, 0)
-        Me.lKonsul4.TextVisible = False
-        '
         'LayoutControlGroup14
         '
         Me.LayoutControlGroup14.Items.AddRange(New DevExpress.XtraLayout.BaseLayoutItem() {Me.LayoutControlItem46})
@@ -3615,6 +3572,49 @@ Partial Class frmRawatInapList
         Me.LayoutControlItem32.Size = New System.Drawing.Size(699, 584)
         Me.LayoutControlItem32.TextSize = New System.Drawing.Size(0, 0)
         Me.LayoutControlItem32.TextVisible = False
+        '
+        'LayoutControlGroup18
+        '
+        Me.LayoutControlGroup18.Items.AddRange(New DevExpress.XtraLayout.BaseLayoutItem() {Me.LayoutControlItem33, Me.EmptySpaceItem6, Me.LayoutControlItem34, Me.lUPLOAD})
+        Me.LayoutControlGroup18.Location = New System.Drawing.Point(0, 0)
+        Me.LayoutControlGroup18.Name = "LayoutControlGroup18"
+        Me.LayoutControlGroup18.Size = New System.Drawing.Size(699, 584)
+        Me.LayoutControlGroup18.Text = "PENUNJANG LAIN"
+        '
+        'LayoutControlItem33
+        '
+        Me.LayoutControlItem33.Control = Me.btnUploadList
+        Me.LayoutControlItem33.Location = New System.Drawing.Point(0, 0)
+        Me.LayoutControlItem33.Name = "LayoutControlItem33"
+        Me.LayoutControlItem33.Size = New System.Drawing.Size(76, 26)
+        Me.LayoutControlItem33.TextSize = New System.Drawing.Size(0, 0)
+        Me.LayoutControlItem33.TextVisible = False
+        '
+        'EmptySpaceItem6
+        '
+        Me.EmptySpaceItem6.AllowHotTrack = False
+        Me.EmptySpaceItem6.Location = New System.Drawing.Point(76, 0)
+        Me.EmptySpaceItem6.Name = "EmptySpaceItem6"
+        Me.EmptySpaceItem6.Size = New System.Drawing.Size(623, 26)
+        Me.EmptySpaceItem6.TextSize = New System.Drawing.Size(0, 0)
+        '
+        'LayoutControlItem34
+        '
+        Me.LayoutControlItem34.Control = Me.PdfViewerUpload
+        Me.LayoutControlItem34.Location = New System.Drawing.Point(0, 210)
+        Me.LayoutControlItem34.Name = "LayoutControlItem34"
+        Me.LayoutControlItem34.Size = New System.Drawing.Size(699, 374)
+        Me.LayoutControlItem34.TextSize = New System.Drawing.Size(0, 0)
+        Me.LayoutControlItem34.TextVisible = False
+        '
+        'lUPLOAD
+        '
+        Me.lUPLOAD.Control = Me.grdUpload
+        Me.lUPLOAD.Location = New System.Drawing.Point(0, 26)
+        Me.lUPLOAD.Name = "lUPLOAD"
+        Me.lUPLOAD.Size = New System.Drawing.Size(699, 184)
+        Me.lUPLOAD.TextSize = New System.Drawing.Size(0, 0)
+        Me.lUPLOAD.TextVisible = False
         '
         'LayoutControlGroup19
         '
@@ -17224,11 +17224,13 @@ Partial Class frmRawatInapList
         CType(Me.btnURL, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.LayoutControlGroup1, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.tabbedControlGroup1, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Me.LayoutControlGroup18, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Me.LayoutControlItem33, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Me.EmptySpaceItem6, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Me.LayoutControlItem34, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Me.lUPLOAD, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.LayoutControlGroup10, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.lKonsul3, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.lKonsul1, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.lKonsul2, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.LayoutControlItem84, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.EmptySpaceItem12, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.lKonsul4, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.LayoutControlGroup4, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.LayoutControlItem1, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.LayoutControlGroup11, System.ComponentModel.ISupportInitialize).EndInit()
@@ -17249,13 +17251,6 @@ Partial Class frmRawatInapList
         CType(Me.EmptySpaceItem7, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.LayoutControlItem14, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.LayoutControlItem18, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Me.LayoutControlGroup10, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Me.lKonsul3, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Me.lKonsul1, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Me.lKonsul2, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Me.LayoutControlItem84, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Me.EmptySpaceItem12, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Me.lKonsul4, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.LayoutControlGroup14, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.LayoutControlItem46, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.LayoutControlGroup15, System.ComponentModel.ISupportInitialize).EndInit()
@@ -17270,6 +17265,11 @@ Partial Class frmRawatInapList
         CType(Me.EmptySpaceItem15, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.LayoutControlGroup17, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.LayoutControlItem32, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.LayoutControlGroup18, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.LayoutControlItem33, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.EmptySpaceItem6, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.LayoutControlItem34, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.lUPLOAD, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.LayoutControlGroup19, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.lLISTGERD, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.LayoutControlItem50, System.ComponentModel.ISupportInitialize).EndInit()

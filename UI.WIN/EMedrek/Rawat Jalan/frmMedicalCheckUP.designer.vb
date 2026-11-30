@@ -925,7 +925,7 @@ Partial Class frmMedicalCheckUP
         'MemoEdit17
         '
         Me.MemoEdit17.EnterMoveNextControl = True
-        Me.MemoEdit17.Location = New System.Drawing.Point(324, 289)
+        Me.MemoEdit17.Location = New System.Drawing.Point(324, 649)
         Me.MemoEdit17.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.MemoEdit17.Name = "MemoEdit17"
         Me.MemoEdit17.Properties.Appearance.Options.UseTextOptions = True
@@ -936,7 +936,7 @@ Partial Class frmMedicalCheckUP
         '
         'MemoEdit16
         '
-        Me.MemoEdit16.Location = New System.Drawing.Point(117, 217)
+        Me.MemoEdit16.Location = New System.Drawing.Point(117, 577)
         Me.MemoEdit16.MenuManager = Me.barManager
         Me.MemoEdit16.Name = "MemoEdit16"
         Me.MemoEdit16.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
@@ -1030,7 +1030,7 @@ Partial Class frmMedicalCheckUP
         '
         'MemoEdit15
         '
-        Me.MemoEdit15.Location = New System.Drawing.Point(520, 337)
+        Me.MemoEdit15.Location = New System.Drawing.Point(520, 697)
         Me.MemoEdit15.MenuManager = Me.barManager
         Me.MemoEdit15.Name = "MemoEdit15"
         Me.MemoEdit15.Size = New System.Drawing.Size(77, 20)
@@ -1039,7 +1039,7 @@ Partial Class frmMedicalCheckUP
         '
         'txtTANGGALMASUK
         '
-        Me.txtTANGGALMASUK.Location = New System.Drawing.Point(541, -270)
+        Me.txtTANGGALMASUK.Location = New System.Drawing.Point(541, 90)
         Me.txtTANGGALMASUK.MenuManager = Me.barManager
         Me.txtTANGGALMASUK.Name = "txtTANGGALMASUK"
         Me.txtTANGGALMASUK.Properties.ReadOnly = True
@@ -1049,7 +1049,7 @@ Partial Class frmMedicalCheckUP
         '
         'txtJENISKELAMIN
         '
-        Me.txtJENISKELAMIN.Location = New System.Drawing.Point(149, -270)
+        Me.txtJENISKELAMIN.Location = New System.Drawing.Point(149, 90)
         Me.txtJENISKELAMIN.MenuManager = Me.barManager
         Me.txtJENISKELAMIN.Name = "txtJENISKELAMIN"
         Me.txtJENISKELAMIN.Properties.ReadOnly = True
@@ -1059,7 +1059,7 @@ Partial Class frmMedicalCheckUP
         '
         'txtUMUR
         '
-        Me.txtUMUR.Location = New System.Drawing.Point(541, -294)
+        Me.txtUMUR.Location = New System.Drawing.Point(541, 66)
         Me.txtUMUR.MenuManager = Me.barManager
         Me.txtUMUR.Name = "txtUMUR"
         Me.txtUMUR.Properties.ReadOnly = True
@@ -1069,7 +1069,7 @@ Partial Class frmMedicalCheckUP
         '
         'txtTANGGALLAHIR
         '
-        Me.txtTANGGALLAHIR.Location = New System.Drawing.Point(541, -318)
+        Me.txtTANGGALLAHIR.Location = New System.Drawing.Point(541, 42)
         Me.txtTANGGALLAHIR.MenuManager = Me.barManager
         Me.txtTANGGALLAHIR.Name = "txtTANGGALLAHIR"
         Me.txtTANGGALLAHIR.Properties.ReadOnly = True
@@ -1079,7 +1079,7 @@ Partial Class frmMedicalCheckUP
         '
         'txtNAMA
         '
-        Me.txtNAMA.Location = New System.Drawing.Point(149, -294)
+        Me.txtNAMA.Location = New System.Drawing.Point(149, 66)
         Me.txtNAMA.MenuManager = Me.barManager
         Me.txtNAMA.Name = "txtNAMA"
         Me.txtNAMA.Properties.ReadOnly = True
@@ -1089,7 +1089,7 @@ Partial Class frmMedicalCheckUP
         '
         'txtRM
         '
-        Me.txtRM.Location = New System.Drawing.Point(149, -318)
+        Me.txtRM.Location = New System.Drawing.Point(149, 42)
         Me.txtRM.MenuManager = Me.barManager
         Me.txtRM.Name = "txtRM"
         Me.txtRM.Properties.ReadOnly = True
@@ -1099,7 +1099,7 @@ Partial Class frmMedicalCheckUP
         '
         'LabelControl29
         '
-        Me.LabelControl29.Location = New System.Drawing.Point(832, 1359)
+        Me.LabelControl29.Location = New System.Drawing.Point(832, 1719)
         Me.LabelControl29.Name = "LabelControl29"
         Me.LabelControl29.Size = New System.Drawing.Size(3, 13)
         Me.LabelControl29.StyleController = Me.layoutControl
@@ -1108,7 +1108,7 @@ Partial Class frmMedicalCheckUP
         '
         'LabelControl28
         '
-        Me.LabelControl28.Location = New System.Drawing.Point(832, 1342)
+        Me.LabelControl28.Location = New System.Drawing.Point(832, 1702)
         Me.LabelControl28.Name = "LabelControl28"
         Me.LabelControl28.Size = New System.Drawing.Size(3, 13)
         Me.LabelControl28.StyleController = Me.layoutControl
@@ -1117,7 +1117,7 @@ Partial Class frmMedicalCheckUP
         '
         'LabelControl27
         '
-        Me.LabelControl27.Location = New System.Drawing.Point(832, 1308)
+        Me.LabelControl27.Location = New System.Drawing.Point(832, 1668)
         Me.LabelControl27.Name = "LabelControl27"
         Me.LabelControl27.Size = New System.Drawing.Size(3, 13)
         Me.LabelControl27.StyleController = Me.layoutControl
@@ -1126,7 +1126,7 @@ Partial Class frmMedicalCheckUP
         '
         'LabelControl26
         '
-        Me.LabelControl26.Location = New System.Drawing.Point(832, 1291)
+        Me.LabelControl26.Location = New System.Drawing.Point(832, 1651)
         Me.LabelControl26.Name = "LabelControl26"
         Me.LabelControl26.Size = New System.Drawing.Size(3, 13)
         Me.LabelControl26.StyleController = Me.layoutControl
@@ -1135,7 +1135,7 @@ Partial Class frmMedicalCheckUP
         '
         'MemoEdit14
         '
-        Me.MemoEdit14.Location = New System.Drawing.Point(12, 1342)
+        Me.MemoEdit14.Location = New System.Drawing.Point(12, 1702)
         Me.MemoEdit14.MenuManager = Me.barManager
         Me.MemoEdit14.Name = "MemoEdit14"
         Me.MemoEdit14.Size = New System.Drawing.Size(816, 30)
@@ -1144,7 +1144,7 @@ Partial Class frmMedicalCheckUP
         '
         'MemoEdit13
         '
-        Me.MemoEdit13.Location = New System.Drawing.Point(12, 1291)
+        Me.MemoEdit13.Location = New System.Drawing.Point(12, 1651)
         Me.MemoEdit13.MenuManager = Me.barManager
         Me.MemoEdit13.Name = "MemoEdit13"
         Me.MemoEdit13.Size = New System.Drawing.Size(816, 30)
@@ -1156,7 +1156,7 @@ Partial Class frmMedicalCheckUP
         Me.LabelControl25.Appearance.BackColor = System.Drawing.Color.Blue
         Me.LabelControl25.Appearance.ForeColor = System.Drawing.Color.White
         Me.LabelControl25.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None
-        Me.LabelControl25.Location = New System.Drawing.Point(12, 1325)
+        Me.LabelControl25.Location = New System.Drawing.Point(12, 1685)
         Me.LabelControl25.Name = "LabelControl25"
         Me.LabelControl25.Size = New System.Drawing.Size(823, 13)
         Me.LabelControl25.StyleController = Me.layoutControl
@@ -1168,7 +1168,7 @@ Partial Class frmMedicalCheckUP
         Me.LabelControl20.Appearance.BackColor = System.Drawing.Color.Blue
         Me.LabelControl20.Appearance.ForeColor = System.Drawing.Color.White
         Me.LabelControl20.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None
-        Me.LabelControl20.Location = New System.Drawing.Point(12, 1274)
+        Me.LabelControl20.Location = New System.Drawing.Point(12, 1634)
         Me.LabelControl20.Name = "LabelControl20"
         Me.LabelControl20.Size = New System.Drawing.Size(823, 13)
         Me.LabelControl20.StyleController = Me.layoutControl
@@ -1177,7 +1177,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit97
         '
-        Me.CheckEdit97.Location = New System.Drawing.Point(198, 1251)
+        Me.CheckEdit97.Location = New System.Drawing.Point(198, 1611)
         Me.CheckEdit97.MenuManager = Me.barManager
         Me.CheckEdit97.Name = "CheckEdit97"
         Me.CheckEdit97.Properties.Caption = "Fit With Note"
@@ -1187,7 +1187,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit96
         '
-        Me.CheckEdit96.Location = New System.Drawing.Point(99, 1251)
+        Me.CheckEdit96.Location = New System.Drawing.Point(99, 1611)
         Me.CheckEdit96.MenuManager = Me.barManager
         Me.CheckEdit96.Name = "CheckEdit96"
         Me.CheckEdit96.Properties.Caption = "Unfit To Work"
@@ -1197,7 +1197,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit95
         '
-        Me.CheckEdit95.Location = New System.Drawing.Point(12, 1251)
+        Me.CheckEdit95.Location = New System.Drawing.Point(12, 1611)
         Me.CheckEdit95.MenuManager = Me.barManager
         Me.CheckEdit95.Name = "CheckEdit95"
         Me.CheckEdit95.Properties.Caption = "Fit To Work"
@@ -1207,7 +1207,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit94
         '
-        Me.CheckEdit94.Location = New System.Drawing.Point(194, 724)
+        Me.CheckEdit94.Location = New System.Drawing.Point(194, 1084)
         Me.CheckEdit94.MenuManager = Me.barManager
         Me.CheckEdit94.Name = "CheckEdit94"
         Me.CheckEdit94.Properties.Caption = "Tidak Normal"
@@ -1217,7 +1217,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit93
         '
-        Me.CheckEdit93.Location = New System.Drawing.Point(135, 724)
+        Me.CheckEdit93.Location = New System.Drawing.Point(135, 1084)
         Me.CheckEdit93.MenuManager = Me.barManager
         Me.CheckEdit93.Name = "CheckEdit93"
         Me.CheckEdit93.Properties.Caption = "Normal"
@@ -1229,7 +1229,7 @@ Partial Class frmMedicalCheckUP
         '
         Me.LabelControl52.Appearance.Font = New System.Drawing.Font("Tahoma", 8.25!, System.Drawing.FontStyle.Bold)
         Me.LabelControl52.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None
-        Me.LabelControl52.Location = New System.Drawing.Point(12, 724)
+        Me.LabelControl52.Location = New System.Drawing.Point(12, 1084)
         Me.LabelControl52.Name = "LabelControl52"
         Me.LabelControl52.Size = New System.Drawing.Size(119, 13)
         Me.LabelControl52.StyleController = Me.layoutControl
@@ -1238,7 +1238,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit92
         '
-        Me.CheckEdit92.Location = New System.Drawing.Point(189, 1064)
+        Me.CheckEdit92.Location = New System.Drawing.Point(189, 1424)
         Me.CheckEdit92.MenuManager = Me.barManager
         Me.CheckEdit92.Name = "CheckEdit92"
         Me.CheckEdit92.Properties.Caption = "Tidak Normal"
@@ -1248,7 +1248,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit91
         '
-        Me.CheckEdit91.Location = New System.Drawing.Point(130, 1064)
+        Me.CheckEdit91.Location = New System.Drawing.Point(130, 1424)
         Me.CheckEdit91.MenuManager = Me.barManager
         Me.CheckEdit91.Name = "CheckEdit91"
         Me.CheckEdit91.Properties.Caption = "Normal"
@@ -1258,7 +1258,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit90
         '
-        Me.CheckEdit90.Location = New System.Drawing.Point(189, 1041)
+        Me.CheckEdit90.Location = New System.Drawing.Point(189, 1401)
         Me.CheckEdit90.MenuManager = Me.barManager
         Me.CheckEdit90.Name = "CheckEdit90"
         Me.CheckEdit90.Properties.Caption = "Tidak Normal"
@@ -1268,7 +1268,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit89
         '
-        Me.CheckEdit89.Location = New System.Drawing.Point(130, 1041)
+        Me.CheckEdit89.Location = New System.Drawing.Point(130, 1401)
         Me.CheckEdit89.MenuManager = Me.barManager
         Me.CheckEdit89.Name = "CheckEdit89"
         Me.CheckEdit89.Properties.Caption = "Normal"
@@ -1278,7 +1278,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit88
         '
-        Me.CheckEdit88.Location = New System.Drawing.Point(189, 1018)
+        Me.CheckEdit88.Location = New System.Drawing.Point(189, 1378)
         Me.CheckEdit88.MenuManager = Me.barManager
         Me.CheckEdit88.Name = "CheckEdit88"
         Me.CheckEdit88.Properties.Caption = "Tidak Normal"
@@ -1288,7 +1288,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit87
         '
-        Me.CheckEdit87.Location = New System.Drawing.Point(130, 1018)
+        Me.CheckEdit87.Location = New System.Drawing.Point(130, 1378)
         Me.CheckEdit87.MenuManager = Me.barManager
         Me.CheckEdit87.Name = "CheckEdit87"
         Me.CheckEdit87.Properties.Caption = "Normal"
@@ -1298,7 +1298,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit86
         '
-        Me.CheckEdit86.Location = New System.Drawing.Point(189, 995)
+        Me.CheckEdit86.Location = New System.Drawing.Point(189, 1355)
         Me.CheckEdit86.MenuManager = Me.barManager
         Me.CheckEdit86.Name = "CheckEdit86"
         Me.CheckEdit86.Properties.Caption = "Tidak Normal"
@@ -1308,7 +1308,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit85
         '
-        Me.CheckEdit85.Location = New System.Drawing.Point(130, 995)
+        Me.CheckEdit85.Location = New System.Drawing.Point(130, 1355)
         Me.CheckEdit85.MenuManager = Me.barManager
         Me.CheckEdit85.Name = "CheckEdit85"
         Me.CheckEdit85.Properties.Caption = "Normal"
@@ -1318,7 +1318,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit84
         '
-        Me.CheckEdit84.Location = New System.Drawing.Point(189, 972)
+        Me.CheckEdit84.Location = New System.Drawing.Point(189, 1332)
         Me.CheckEdit84.MenuManager = Me.barManager
         Me.CheckEdit84.Name = "CheckEdit84"
         Me.CheckEdit84.Properties.Caption = "Tidak Normal"
@@ -1328,7 +1328,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit83
         '
-        Me.CheckEdit83.Location = New System.Drawing.Point(130, 972)
+        Me.CheckEdit83.Location = New System.Drawing.Point(130, 1332)
         Me.CheckEdit83.MenuManager = Me.barManager
         Me.CheckEdit83.Name = "CheckEdit83"
         Me.CheckEdit83.Properties.Caption = "Normal"
@@ -1340,7 +1340,7 @@ Partial Class frmMedicalCheckUP
         '
         Me.LabelControl51.Appearance.Font = New System.Drawing.Font("Tahoma", 8.25!, System.Drawing.FontStyle.Bold)
         Me.LabelControl51.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None
-        Me.LabelControl51.Location = New System.Drawing.Point(12, 1064)
+        Me.LabelControl51.Location = New System.Drawing.Point(12, 1424)
         Me.LabelControl51.Name = "LabelControl51"
         Me.LabelControl51.Size = New System.Drawing.Size(114, 13)
         Me.LabelControl51.StyleController = Me.layoutControl
@@ -1351,7 +1351,7 @@ Partial Class frmMedicalCheckUP
         '
         Me.LabelControl50.Appearance.Font = New System.Drawing.Font("Tahoma", 8.25!, System.Drawing.FontStyle.Bold)
         Me.LabelControl50.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None
-        Me.LabelControl50.Location = New System.Drawing.Point(12, 1041)
+        Me.LabelControl50.Location = New System.Drawing.Point(12, 1401)
         Me.LabelControl50.Name = "LabelControl50"
         Me.LabelControl50.Size = New System.Drawing.Size(114, 13)
         Me.LabelControl50.StyleController = Me.layoutControl
@@ -1362,7 +1362,7 @@ Partial Class frmMedicalCheckUP
         '
         Me.LabelControl49.Appearance.Font = New System.Drawing.Font("Tahoma", 8.25!, System.Drawing.FontStyle.Bold)
         Me.LabelControl49.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None
-        Me.LabelControl49.Location = New System.Drawing.Point(12, 1018)
+        Me.LabelControl49.Location = New System.Drawing.Point(12, 1378)
         Me.LabelControl49.Name = "LabelControl49"
         Me.LabelControl49.Size = New System.Drawing.Size(114, 13)
         Me.LabelControl49.StyleController = Me.layoutControl
@@ -1373,7 +1373,7 @@ Partial Class frmMedicalCheckUP
         '
         Me.LabelControl48.Appearance.Font = New System.Drawing.Font("Tahoma", 8.25!, System.Drawing.FontStyle.Bold)
         Me.LabelControl48.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None
-        Me.LabelControl48.Location = New System.Drawing.Point(12, 995)
+        Me.LabelControl48.Location = New System.Drawing.Point(12, 1355)
         Me.LabelControl48.Name = "LabelControl48"
         Me.LabelControl48.Size = New System.Drawing.Size(114, 13)
         Me.LabelControl48.StyleController = Me.layoutControl
@@ -1384,7 +1384,7 @@ Partial Class frmMedicalCheckUP
         '
         Me.LabelControl47.Appearance.Font = New System.Drawing.Font("Tahoma", 8.25!, System.Drawing.FontStyle.Bold)
         Me.LabelControl47.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None
-        Me.LabelControl47.Location = New System.Drawing.Point(12, 972)
+        Me.LabelControl47.Location = New System.Drawing.Point(12, 1332)
         Me.LabelControl47.Name = "LabelControl47"
         Me.LabelControl47.Size = New System.Drawing.Size(114, 13)
         Me.LabelControl47.StyleController = Me.layoutControl
@@ -1393,7 +1393,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit82
         '
-        Me.CheckEdit82.Location = New System.Drawing.Point(176, 948)
+        Me.CheckEdit82.Location = New System.Drawing.Point(176, 1308)
         Me.CheckEdit82.MenuManager = Me.barManager
         Me.CheckEdit82.Name = "CheckEdit82"
         Me.CheckEdit82.Properties.Caption = "Tidak Normal"
@@ -1403,7 +1403,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit81
         '
-        Me.CheckEdit81.Location = New System.Drawing.Point(117, 948)
+        Me.CheckEdit81.Location = New System.Drawing.Point(117, 1308)
         Me.CheckEdit81.MenuManager = Me.barManager
         Me.CheckEdit81.Name = "CheckEdit81"
         Me.CheckEdit81.Properties.Caption = "Normal"
@@ -1413,7 +1413,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit80
         '
-        Me.CheckEdit80.Location = New System.Drawing.Point(176, 924)
+        Me.CheckEdit80.Location = New System.Drawing.Point(176, 1284)
         Me.CheckEdit80.MenuManager = Me.barManager
         Me.CheckEdit80.Name = "CheckEdit80"
         Me.CheckEdit80.Properties.Caption = "Tidak Normal"
@@ -1423,7 +1423,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit79
         '
-        Me.CheckEdit79.Location = New System.Drawing.Point(117, 924)
+        Me.CheckEdit79.Location = New System.Drawing.Point(117, 1284)
         Me.CheckEdit79.MenuManager = Me.barManager
         Me.CheckEdit79.Name = "CheckEdit79"
         Me.CheckEdit79.Properties.Caption = "Normal"
@@ -1433,7 +1433,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit78
         '
-        Me.CheckEdit78.Location = New System.Drawing.Point(176, 900)
+        Me.CheckEdit78.Location = New System.Drawing.Point(176, 1260)
         Me.CheckEdit78.MenuManager = Me.barManager
         Me.CheckEdit78.Name = "CheckEdit78"
         Me.CheckEdit78.Properties.Caption = "Tidak Normal"
@@ -1443,7 +1443,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit77
         '
-        Me.CheckEdit77.Location = New System.Drawing.Point(117, 900)
+        Me.CheckEdit77.Location = New System.Drawing.Point(117, 1260)
         Me.CheckEdit77.MenuManager = Me.barManager
         Me.CheckEdit77.Name = "CheckEdit77"
         Me.CheckEdit77.Properties.Caption = "Normal"
@@ -1453,7 +1453,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit76
         '
-        Me.CheckEdit76.Location = New System.Drawing.Point(176, 876)
+        Me.CheckEdit76.Location = New System.Drawing.Point(176, 1236)
         Me.CheckEdit76.MenuManager = Me.barManager
         Me.CheckEdit76.Name = "CheckEdit76"
         Me.CheckEdit76.Properties.Caption = "Tidak Normal"
@@ -1463,7 +1463,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit75
         '
-        Me.CheckEdit75.Location = New System.Drawing.Point(117, 876)
+        Me.CheckEdit75.Location = New System.Drawing.Point(117, 1236)
         Me.CheckEdit75.MenuManager = Me.barManager
         Me.CheckEdit75.Name = "CheckEdit75"
         Me.CheckEdit75.Properties.Caption = "Normal"
@@ -1473,7 +1473,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit74
         '
-        Me.CheckEdit74.Location = New System.Drawing.Point(176, 852)
+        Me.CheckEdit74.Location = New System.Drawing.Point(176, 1212)
         Me.CheckEdit74.MenuManager = Me.barManager
         Me.CheckEdit74.Name = "CheckEdit74"
         Me.CheckEdit74.Properties.Caption = "Tidak Normal"
@@ -1483,7 +1483,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit73
         '
-        Me.CheckEdit73.Location = New System.Drawing.Point(117, 852)
+        Me.CheckEdit73.Location = New System.Drawing.Point(117, 1212)
         Me.CheckEdit73.MenuManager = Me.barManager
         Me.CheckEdit73.Name = "CheckEdit73"
         Me.CheckEdit73.Properties.Caption = "Normal"
@@ -1493,7 +1493,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit72
         '
-        Me.CheckEdit72.Location = New System.Drawing.Point(176, 811)
+        Me.CheckEdit72.Location = New System.Drawing.Point(176, 1171)
         Me.CheckEdit72.MenuManager = Me.barManager
         Me.CheckEdit72.Name = "CheckEdit72"
         Me.CheckEdit72.Properties.Caption = "Tidak Normal"
@@ -1503,7 +1503,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit71
         '
-        Me.CheckEdit71.Location = New System.Drawing.Point(117, 811)
+        Me.CheckEdit71.Location = New System.Drawing.Point(117, 1171)
         Me.CheckEdit71.MenuManager = Me.barManager
         Me.CheckEdit71.Name = "CheckEdit71"
         Me.CheckEdit71.Properties.Caption = "Normal"
@@ -1513,7 +1513,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit70
         '
-        Me.CheckEdit70.Location = New System.Drawing.Point(176, 787)
+        Me.CheckEdit70.Location = New System.Drawing.Point(176, 1147)
         Me.CheckEdit70.MenuManager = Me.barManager
         Me.CheckEdit70.Name = "CheckEdit70"
         Me.CheckEdit70.Properties.Caption = "Tidak Normal"
@@ -1523,7 +1523,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit69
         '
-        Me.CheckEdit69.Location = New System.Drawing.Point(117, 787)
+        Me.CheckEdit69.Location = New System.Drawing.Point(117, 1147)
         Me.CheckEdit69.MenuManager = Me.barManager
         Me.CheckEdit69.Name = "CheckEdit69"
         Me.CheckEdit69.Properties.Caption = "Normal"
@@ -1535,7 +1535,7 @@ Partial Class frmMedicalCheckUP
         '
         Me.LabelControl46.Appearance.Font = New System.Drawing.Font("Tahoma", 8.25!, System.Drawing.FontStyle.Bold)
         Me.LabelControl46.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None
-        Me.LabelControl46.Location = New System.Drawing.Point(12, 835)
+        Me.LabelControl46.Location = New System.Drawing.Point(12, 1195)
         Me.LabelControl46.Name = "LabelControl46"
         Me.LabelControl46.Size = New System.Drawing.Size(823, 13)
         Me.LabelControl46.StyleController = Me.layoutControl
@@ -1546,7 +1546,7 @@ Partial Class frmMedicalCheckUP
         '
         Me.LabelControl45.Appearance.Font = New System.Drawing.Font("Tahoma", 8.25!, System.Drawing.FontStyle.Bold)
         Me.LabelControl45.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None
-        Me.LabelControl45.Location = New System.Drawing.Point(12, 770)
+        Me.LabelControl45.Location = New System.Drawing.Point(12, 1130)
         Me.LabelControl45.Name = "LabelControl45"
         Me.LabelControl45.Size = New System.Drawing.Size(823, 13)
         Me.LabelControl45.StyleController = Me.layoutControl
@@ -1555,7 +1555,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit68
         '
-        Me.CheckEdit68.Location = New System.Drawing.Point(183, 747)
+        Me.CheckEdit68.Location = New System.Drawing.Point(183, 1107)
         Me.CheckEdit68.MenuManager = Me.barManager
         Me.CheckEdit68.Name = "CheckEdit68"
         Me.CheckEdit68.Properties.Caption = "Tidak Normal"
@@ -1565,7 +1565,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit67
         '
-        Me.CheckEdit67.Location = New System.Drawing.Point(124, 747)
+        Me.CheckEdit67.Location = New System.Drawing.Point(124, 1107)
         Me.CheckEdit67.MenuManager = Me.barManager
         Me.CheckEdit67.Name = "CheckEdit67"
         Me.CheckEdit67.Properties.Caption = "Normal"
@@ -1575,7 +1575,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit66
         '
-        Me.CheckEdit66.Location = New System.Drawing.Point(194, 701)
+        Me.CheckEdit66.Location = New System.Drawing.Point(194, 1061)
         Me.CheckEdit66.MenuManager = Me.barManager
         Me.CheckEdit66.Name = "CheckEdit66"
         Me.CheckEdit66.Properties.Caption = "Tidak Normal"
@@ -1585,7 +1585,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit65
         '
-        Me.CheckEdit65.Location = New System.Drawing.Point(135, 701)
+        Me.CheckEdit65.Location = New System.Drawing.Point(135, 1061)
         Me.CheckEdit65.MenuManager = Me.barManager
         Me.CheckEdit65.Name = "CheckEdit65"
         Me.CheckEdit65.Properties.Caption = "Normal"
@@ -1595,7 +1595,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit64
         '
-        Me.CheckEdit64.Location = New System.Drawing.Point(194, 678)
+        Me.CheckEdit64.Location = New System.Drawing.Point(194, 1038)
         Me.CheckEdit64.MenuManager = Me.barManager
         Me.CheckEdit64.Name = "CheckEdit64"
         Me.CheckEdit64.Properties.Caption = "Tidak Normal"
@@ -1605,7 +1605,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit63
         '
-        Me.CheckEdit63.Location = New System.Drawing.Point(135, 678)
+        Me.CheckEdit63.Location = New System.Drawing.Point(135, 1038)
         Me.CheckEdit63.MenuManager = Me.barManager
         Me.CheckEdit63.Name = "CheckEdit63"
         Me.CheckEdit63.Properties.Caption = "Normal"
@@ -1617,7 +1617,7 @@ Partial Class frmMedicalCheckUP
         '
         Me.LabelControl44.Appearance.Font = New System.Drawing.Font("Tahoma", 8.25!, System.Drawing.FontStyle.Bold)
         Me.LabelControl44.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None
-        Me.LabelControl44.Location = New System.Drawing.Point(12, 695)
+        Me.LabelControl44.Location = New System.Drawing.Point(12, 1055)
         Me.LabelControl44.Name = "LabelControl44"
         Me.LabelControl44.Size = New System.Drawing.Size(108, 13)
         Me.LabelControl44.StyleController = Me.layoutControl
@@ -1628,7 +1628,7 @@ Partial Class frmMedicalCheckUP
         '
         Me.LabelControl43.Appearance.Font = New System.Drawing.Font("Tahoma", 8.25!, System.Drawing.FontStyle.Bold)
         Me.LabelControl43.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None
-        Me.LabelControl43.Location = New System.Drawing.Point(12, 678)
+        Me.LabelControl43.Location = New System.Drawing.Point(12, 1038)
         Me.LabelControl43.Name = "LabelControl43"
         Me.LabelControl43.Size = New System.Drawing.Size(108, 13)
         Me.LabelControl43.StyleController = Me.layoutControl
@@ -1639,7 +1639,7 @@ Partial Class frmMedicalCheckUP
         '
         Me.LabelControl13.Appearance.Font = New System.Drawing.Font("Tahoma", 8.25!, System.Drawing.FontStyle.Bold)
         Me.LabelControl13.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None
-        Me.LabelControl13.Location = New System.Drawing.Point(12, 747)
+        Me.LabelControl13.Location = New System.Drawing.Point(12, 1107)
         Me.LabelControl13.Name = "LabelControl13"
         Me.LabelControl13.Size = New System.Drawing.Size(108, 13)
         Me.LabelControl13.StyleController = Me.layoutControl
@@ -1649,7 +1649,7 @@ Partial Class frmMedicalCheckUP
         'LabelControl42
         '
         Me.LabelControl42.Appearance.Font = New System.Drawing.Font("Tahoma", 8.25!, System.Drawing.FontStyle.Bold)
-        Me.LabelControl42.Location = New System.Drawing.Point(12, 395)
+        Me.LabelControl42.Location = New System.Drawing.Point(12, 755)
         Me.LabelControl42.Name = "LabelControl42"
         Me.LabelControl42.Size = New System.Drawing.Size(51, 13)
         Me.LabelControl42.StyleController = Me.layoutControl
@@ -1658,7 +1658,7 @@ Partial Class frmMedicalCheckUP
         '
         'LabelControl41
         '
-        Me.LabelControl41.Location = New System.Drawing.Point(832, 610)
+        Me.LabelControl41.Location = New System.Drawing.Point(832, 970)
         Me.LabelControl41.Name = "LabelControl41"
         Me.LabelControl41.Size = New System.Drawing.Size(3, 13)
         Me.LabelControl41.StyleController = Me.layoutControl
@@ -1667,7 +1667,7 @@ Partial Class frmMedicalCheckUP
         '
         'LabelControl40
         '
-        Me.LabelControl40.Location = New System.Drawing.Point(832, 627)
+        Me.LabelControl40.Location = New System.Drawing.Point(832, 987)
         Me.LabelControl40.Name = "LabelControl40"
         Me.LabelControl40.Size = New System.Drawing.Size(3, 13)
         Me.LabelControl40.StyleController = Me.layoutControl
@@ -1676,7 +1676,7 @@ Partial Class frmMedicalCheckUP
         '
         'LabelControl39
         '
-        Me.LabelControl39.Location = New System.Drawing.Point(832, 644)
+        Me.LabelControl39.Location = New System.Drawing.Point(832, 1004)
         Me.LabelControl39.Name = "LabelControl39"
         Me.LabelControl39.Size = New System.Drawing.Size(3, 13)
         Me.LabelControl39.StyleController = Me.layoutControl
@@ -1685,7 +1685,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit62
         '
-        Me.CheckEdit62.Location = New System.Drawing.Point(629, 501)
+        Me.CheckEdit62.Location = New System.Drawing.Point(629, 861)
         Me.CheckEdit62.MenuManager = Me.barManager
         Me.CheckEdit62.Name = "CheckEdit62"
         Me.CheckEdit62.Properties.Caption = "Tidak Normal"
@@ -1695,7 +1695,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit61
         '
-        Me.CheckEdit61.Location = New System.Drawing.Point(629, 453)
+        Me.CheckEdit61.Location = New System.Drawing.Point(629, 813)
         Me.CheckEdit61.MenuManager = Me.barManager
         Me.CheckEdit61.Name = "CheckEdit61"
         Me.CheckEdit61.Properties.Caption = "Tidak Normal"
@@ -1705,7 +1705,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit60
         '
-        Me.CheckEdit60.Location = New System.Drawing.Point(629, 429)
+        Me.CheckEdit60.Location = New System.Drawing.Point(629, 789)
         Me.CheckEdit60.MenuManager = Me.barManager
         Me.CheckEdit60.Name = "CheckEdit60"
         Me.CheckEdit60.Properties.Caption = "Tidak Normal"
@@ -1715,7 +1715,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit59
         '
-        Me.CheckEdit59.Location = New System.Drawing.Point(570, 501)
+        Me.CheckEdit59.Location = New System.Drawing.Point(570, 861)
         Me.CheckEdit59.MenuManager = Me.barManager
         Me.CheckEdit59.Name = "CheckEdit59"
         Me.CheckEdit59.Properties.Caption = "Normal"
@@ -1725,7 +1725,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit58
         '
-        Me.CheckEdit58.Location = New System.Drawing.Point(570, 453)
+        Me.CheckEdit58.Location = New System.Drawing.Point(570, 813)
         Me.CheckEdit58.MenuManager = Me.barManager
         Me.CheckEdit58.Name = "CheckEdit58"
         Me.CheckEdit58.Properties.Caption = "Normal"
@@ -1735,7 +1735,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit57
         '
-        Me.CheckEdit57.Location = New System.Drawing.Point(570, 429)
+        Me.CheckEdit57.Location = New System.Drawing.Point(570, 789)
         Me.CheckEdit57.MenuManager = Me.barManager
         Me.CheckEdit57.Name = "CheckEdit57"
         Me.CheckEdit57.Properties.Caption = "Normal"
@@ -1745,7 +1745,7 @@ Partial Class frmMedicalCheckUP
         '
         'TextEdit4
         '
-        Me.TextEdit4.Location = New System.Drawing.Point(117, 501)
+        Me.TextEdit4.Location = New System.Drawing.Point(117, 861)
         Me.TextEdit4.MenuManager = Me.barManager
         Me.TextEdit4.Name = "TextEdit4"
         Me.TextEdit4.Size = New System.Drawing.Size(332, 20)
@@ -1754,7 +1754,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit56
         '
-        Me.CheckEdit56.Location = New System.Drawing.Point(176, 477)
+        Me.CheckEdit56.Location = New System.Drawing.Point(176, 837)
         Me.CheckEdit56.MenuManager = Me.barManager
         Me.CheckEdit56.Name = "CheckEdit56"
         Me.CheckEdit56.Properties.Caption = "Tidak Normal"
@@ -1764,7 +1764,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit55
         '
-        Me.CheckEdit55.Location = New System.Drawing.Point(176, 453)
+        Me.CheckEdit55.Location = New System.Drawing.Point(176, 813)
         Me.CheckEdit55.MenuManager = Me.barManager
         Me.CheckEdit55.Name = "CheckEdit55"
         Me.CheckEdit55.Properties.Caption = "Tidak Normal"
@@ -1774,7 +1774,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit54
         '
-        Me.CheckEdit54.Location = New System.Drawing.Point(176, 429)
+        Me.CheckEdit54.Location = New System.Drawing.Point(176, 789)
         Me.CheckEdit54.MenuManager = Me.barManager
         Me.CheckEdit54.Name = "CheckEdit54"
         Me.CheckEdit54.Properties.Caption = "Tidak Normal"
@@ -1784,7 +1784,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit53
         '
-        Me.CheckEdit53.Location = New System.Drawing.Point(117, 477)
+        Me.CheckEdit53.Location = New System.Drawing.Point(117, 837)
         Me.CheckEdit53.MenuManager = Me.barManager
         Me.CheckEdit53.Name = "CheckEdit53"
         Me.CheckEdit53.Properties.Caption = "Normal"
@@ -1794,7 +1794,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit52
         '
-        Me.CheckEdit52.Location = New System.Drawing.Point(117, 453)
+        Me.CheckEdit52.Location = New System.Drawing.Point(117, 813)
         Me.CheckEdit52.MenuManager = Me.barManager
         Me.CheckEdit52.Name = "CheckEdit52"
         Me.CheckEdit52.Properties.Caption = "Normal"
@@ -1804,7 +1804,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit51
         '
-        Me.CheckEdit51.Location = New System.Drawing.Point(117, 429)
+        Me.CheckEdit51.Location = New System.Drawing.Point(117, 789)
         Me.CheckEdit51.MenuManager = Me.barManager
         Me.CheckEdit51.Name = "CheckEdit51"
         Me.CheckEdit51.Properties.Caption = "Normal"
@@ -1816,7 +1816,7 @@ Partial Class frmMedicalCheckUP
         '
         Me.LabelControl38.Appearance.Font = New System.Drawing.Font("Tahoma", 8.25!, System.Drawing.FontStyle.Bold)
         Me.LabelControl38.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None
-        Me.LabelControl38.Location = New System.Drawing.Point(465, 412)
+        Me.LabelControl38.Location = New System.Drawing.Point(465, 772)
         Me.LabelControl38.Name = "LabelControl38"
         Me.LabelControl38.Size = New System.Drawing.Size(370, 13)
         Me.LabelControl38.StyleController = Me.layoutControl
@@ -1827,7 +1827,7 @@ Partial Class frmMedicalCheckUP
         '
         Me.LabelControl37.Appearance.Font = New System.Drawing.Font("Tahoma", 8.25!, System.Drawing.FontStyle.Bold)
         Me.LabelControl37.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None
-        Me.LabelControl37.Location = New System.Drawing.Point(12, 412)
+        Me.LabelControl37.Location = New System.Drawing.Point(12, 772)
         Me.LabelControl37.Name = "LabelControl37"
         Me.LabelControl37.Size = New System.Drawing.Size(437, 13)
         Me.LabelControl37.StyleController = Me.layoutControl
@@ -1837,7 +1837,7 @@ Partial Class frmMedicalCheckUP
         'LabelControl36
         '
         Me.LabelControl36.Appearance.Font = New System.Drawing.Font("Tahoma", 8.25!, System.Drawing.FontStyle.Bold)
-        Me.LabelControl36.Location = New System.Drawing.Point(12, 378)
+        Me.LabelControl36.Location = New System.Drawing.Point(12, 738)
         Me.LabelControl36.Name = "LabelControl36"
         Me.LabelControl36.Size = New System.Drawing.Size(48, 13)
         Me.LabelControl36.StyleController = Me.layoutControl
@@ -1846,7 +1846,7 @@ Partial Class frmMedicalCheckUP
         '
         'TextEdit3
         '
-        Me.TextEdit3.Location = New System.Drawing.Point(117, 241)
+        Me.TextEdit3.Location = New System.Drawing.Point(117, 601)
         Me.TextEdit3.MenuManager = Me.barManager
         Me.TextEdit3.Name = "TextEdit3"
         Me.TextEdit3.Size = New System.Drawing.Size(294, 20)
@@ -1855,7 +1855,7 @@ Partial Class frmMedicalCheckUP
         '
         'TextEdit2
         '
-        Me.TextEdit2.Location = New System.Drawing.Point(716, 80)
+        Me.TextEdit2.Location = New System.Drawing.Point(716, 440)
         Me.TextEdit2.MenuManager = Me.barManager
         Me.TextEdit2.Name = "TextEdit2"
         Me.TextEdit2.Size = New System.Drawing.Size(119, 20)
@@ -1864,7 +1864,7 @@ Partial Class frmMedicalCheckUP
         '
         'TextEdit1
         '
-        Me.TextEdit1.Location = New System.Drawing.Point(716, 56)
+        Me.TextEdit1.Location = New System.Drawing.Point(716, 416)
         Me.TextEdit1.MenuManager = Me.barManager
         Me.TextEdit1.Name = "TextEdit1"
         Me.TextEdit1.Size = New System.Drawing.Size(119, 20)
@@ -1873,7 +1873,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit50
         '
-        Me.CheckEdit50.Location = New System.Drawing.Point(765, 32)
+        Me.CheckEdit50.Location = New System.Drawing.Point(765, 392)
         Me.CheckEdit50.MenuManager = Me.barManager
         Me.CheckEdit50.Name = "CheckEdit50"
         Me.CheckEdit50.Properties.Caption = "Tidak"
@@ -1883,7 +1883,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit49
         '
-        Me.CheckEdit49.Location = New System.Drawing.Point(765, 8)
+        Me.CheckEdit49.Location = New System.Drawing.Point(765, 368)
         Me.CheckEdit49.MenuManager = Me.barManager
         Me.CheckEdit49.Name = "CheckEdit49"
         Me.CheckEdit49.Properties.Caption = "Tidak"
@@ -1893,7 +1893,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit48
         '
-        Me.CheckEdit48.Location = New System.Drawing.Point(765, -16)
+        Me.CheckEdit48.Location = New System.Drawing.Point(765, 344)
         Me.CheckEdit48.MenuManager = Me.barManager
         Me.CheckEdit48.Name = "CheckEdit48"
         Me.CheckEdit48.Properties.Caption = "Tidak"
@@ -1903,7 +1903,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit47
         '
-        Me.CheckEdit47.Location = New System.Drawing.Point(765, -40)
+        Me.CheckEdit47.Location = New System.Drawing.Point(765, 320)
         Me.CheckEdit47.MenuManager = Me.barManager
         Me.CheckEdit47.Name = "CheckEdit47"
         Me.CheckEdit47.Properties.Caption = "Tidak"
@@ -1913,7 +1913,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit46
         '
-        Me.CheckEdit46.Location = New System.Drawing.Point(716, 32)
+        Me.CheckEdit46.Location = New System.Drawing.Point(716, 392)
         Me.CheckEdit46.MenuManager = Me.barManager
         Me.CheckEdit46.Name = "CheckEdit46"
         Me.CheckEdit46.Properties.Caption = "Ya"
@@ -1923,7 +1923,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit45
         '
-        Me.CheckEdit45.Location = New System.Drawing.Point(716, 8)
+        Me.CheckEdit45.Location = New System.Drawing.Point(716, 368)
         Me.CheckEdit45.MenuManager = Me.barManager
         Me.CheckEdit45.Name = "CheckEdit45"
         Me.CheckEdit45.Properties.Caption = "Ya"
@@ -1933,7 +1933,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit44
         '
-        Me.CheckEdit44.Location = New System.Drawing.Point(716, -16)
+        Me.CheckEdit44.Location = New System.Drawing.Point(716, 344)
         Me.CheckEdit44.MenuManager = Me.barManager
         Me.CheckEdit44.Name = "CheckEdit44"
         Me.CheckEdit44.Properties.Caption = "Ya"
@@ -1943,7 +1943,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit43
         '
-        Me.CheckEdit43.Location = New System.Drawing.Point(716, -40)
+        Me.CheckEdit43.Location = New System.Drawing.Point(716, 320)
         Me.CheckEdit43.MenuManager = Me.barManager
         Me.CheckEdit43.Name = "CheckEdit43"
         Me.CheckEdit43.Properties.Caption = "Ya"
@@ -1953,7 +1953,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit42
         '
-        Me.CheckEdit42.Location = New System.Drawing.Point(496, 75)
+        Me.CheckEdit42.Location = New System.Drawing.Point(496, 435)
         Me.CheckEdit42.MenuManager = Me.barManager
         Me.CheckEdit42.Name = "CheckEdit42"
         Me.CheckEdit42.Properties.Caption = "Tidak"
@@ -1963,7 +1963,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit41
         '
-        Me.CheckEdit41.Location = New System.Drawing.Point(496, 52)
+        Me.CheckEdit41.Location = New System.Drawing.Point(496, 412)
         Me.CheckEdit41.MenuManager = Me.barManager
         Me.CheckEdit41.Name = "CheckEdit41"
         Me.CheckEdit41.Properties.Caption = "Tidak"
@@ -1973,7 +1973,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit40
         '
-        Me.CheckEdit40.Location = New System.Drawing.Point(496, 29)
+        Me.CheckEdit40.Location = New System.Drawing.Point(496, 389)
         Me.CheckEdit40.MenuManager = Me.barManager
         Me.CheckEdit40.Name = "CheckEdit40"
         Me.CheckEdit40.Properties.Caption = "Tidak"
@@ -1983,7 +1983,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit39
         '
-        Me.CheckEdit39.Location = New System.Drawing.Point(496, 6)
+        Me.CheckEdit39.Location = New System.Drawing.Point(496, 366)
         Me.CheckEdit39.MenuManager = Me.barManager
         Me.CheckEdit39.Name = "CheckEdit39"
         Me.CheckEdit39.Properties.Caption = "Tidak"
@@ -1993,7 +1993,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit38
         '
-        Me.CheckEdit38.Location = New System.Drawing.Point(496, -17)
+        Me.CheckEdit38.Location = New System.Drawing.Point(496, 343)
         Me.CheckEdit38.MenuManager = Me.barManager
         Me.CheckEdit38.Name = "CheckEdit38"
         Me.CheckEdit38.Properties.Caption = "Tidak"
@@ -2003,7 +2003,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit37
         '
-        Me.CheckEdit37.Location = New System.Drawing.Point(496, -40)
+        Me.CheckEdit37.Location = New System.Drawing.Point(496, 320)
         Me.CheckEdit37.MenuManager = Me.barManager
         Me.CheckEdit37.Name = "CheckEdit37"
         Me.CheckEdit37.Properties.Caption = "Tidak"
@@ -2013,7 +2013,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit36
         '
-        Me.CheckEdit36.Location = New System.Drawing.Point(445, 80)
+        Me.CheckEdit36.Location = New System.Drawing.Point(445, 440)
         Me.CheckEdit36.MenuManager = Me.barManager
         Me.CheckEdit36.Name = "CheckEdit36"
         Me.CheckEdit36.Properties.Caption = "Ya"
@@ -2023,7 +2023,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit35
         '
-        Me.CheckEdit35.Location = New System.Drawing.Point(445, 56)
+        Me.CheckEdit35.Location = New System.Drawing.Point(445, 416)
         Me.CheckEdit35.MenuManager = Me.barManager
         Me.CheckEdit35.Name = "CheckEdit35"
         Me.CheckEdit35.Properties.Caption = "Ya"
@@ -2033,7 +2033,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit34
         '
-        Me.CheckEdit34.Location = New System.Drawing.Point(445, 32)
+        Me.CheckEdit34.Location = New System.Drawing.Point(445, 392)
         Me.CheckEdit34.MenuManager = Me.barManager
         Me.CheckEdit34.Name = "CheckEdit34"
         Me.CheckEdit34.Properties.Caption = "Ya"
@@ -2043,7 +2043,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit33
         '
-        Me.CheckEdit33.Location = New System.Drawing.Point(445, 8)
+        Me.CheckEdit33.Location = New System.Drawing.Point(445, 368)
         Me.CheckEdit33.MenuManager = Me.barManager
         Me.CheckEdit33.Name = "CheckEdit33"
         Me.CheckEdit33.Properties.Caption = "Ya"
@@ -2053,7 +2053,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit32
         '
-        Me.CheckEdit32.Location = New System.Drawing.Point(445, -16)
+        Me.CheckEdit32.Location = New System.Drawing.Point(445, 344)
         Me.CheckEdit32.MenuManager = Me.barManager
         Me.CheckEdit32.Name = "CheckEdit32"
         Me.CheckEdit32.Properties.Caption = "Ya"
@@ -2063,7 +2063,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit31
         '
-        Me.CheckEdit31.Location = New System.Drawing.Point(445, -40)
+        Me.CheckEdit31.Location = New System.Drawing.Point(445, 320)
         Me.CheckEdit31.MenuManager = Me.barManager
         Me.CheckEdit31.Name = "CheckEdit31"
         Me.CheckEdit31.Properties.Caption = "Ya"
@@ -2073,7 +2073,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit30
         '
-        Me.CheckEdit30.Location = New System.Drawing.Point(225, 75)
+        Me.CheckEdit30.Location = New System.Drawing.Point(225, 435)
         Me.CheckEdit30.MenuManager = Me.barManager
         Me.CheckEdit30.Name = "CheckEdit30"
         Me.CheckEdit30.Properties.Caption = "Tidak"
@@ -2083,7 +2083,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit29
         '
-        Me.CheckEdit29.Location = New System.Drawing.Point(225, 52)
+        Me.CheckEdit29.Location = New System.Drawing.Point(225, 412)
         Me.CheckEdit29.MenuManager = Me.barManager
         Me.CheckEdit29.Name = "CheckEdit29"
         Me.CheckEdit29.Properties.Caption = "Tidak"
@@ -2093,7 +2093,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit28
         '
-        Me.CheckEdit28.Location = New System.Drawing.Point(225, 29)
+        Me.CheckEdit28.Location = New System.Drawing.Point(225, 389)
         Me.CheckEdit28.MenuManager = Me.barManager
         Me.CheckEdit28.Name = "CheckEdit28"
         Me.CheckEdit28.Properties.Caption = "Tidak"
@@ -2103,7 +2103,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit27
         '
-        Me.CheckEdit27.Location = New System.Drawing.Point(225, 6)
+        Me.CheckEdit27.Location = New System.Drawing.Point(225, 366)
         Me.CheckEdit27.MenuManager = Me.barManager
         Me.CheckEdit27.Name = "CheckEdit27"
         Me.CheckEdit27.Properties.Caption = "Tidak"
@@ -2113,7 +2113,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit26
         '
-        Me.CheckEdit26.Location = New System.Drawing.Point(225, -17)
+        Me.CheckEdit26.Location = New System.Drawing.Point(225, 343)
         Me.CheckEdit26.MenuManager = Me.barManager
         Me.CheckEdit26.Name = "CheckEdit26"
         Me.CheckEdit26.Properties.Caption = "Tidak"
@@ -2123,7 +2123,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit25
         '
-        Me.CheckEdit25.Location = New System.Drawing.Point(225, -40)
+        Me.CheckEdit25.Location = New System.Drawing.Point(225, 320)
         Me.CheckEdit25.MenuManager = Me.barManager
         Me.CheckEdit25.Name = "CheckEdit25"
         Me.CheckEdit25.Properties.Caption = "Tidak"
@@ -2133,7 +2133,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit24
         '
-        Me.CheckEdit24.Location = New System.Drawing.Point(187, 80)
+        Me.CheckEdit24.Location = New System.Drawing.Point(187, 440)
         Me.CheckEdit24.MenuManager = Me.barManager
         Me.CheckEdit24.Name = "CheckEdit24"
         Me.CheckEdit24.Properties.Caption = "Ya"
@@ -2143,7 +2143,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit23
         '
-        Me.CheckEdit23.Location = New System.Drawing.Point(187, 56)
+        Me.CheckEdit23.Location = New System.Drawing.Point(187, 416)
         Me.CheckEdit23.MenuManager = Me.barManager
         Me.CheckEdit23.Name = "CheckEdit23"
         Me.CheckEdit23.Properties.Caption = "Ya"
@@ -2153,7 +2153,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit22
         '
-        Me.CheckEdit22.Location = New System.Drawing.Point(187, 32)
+        Me.CheckEdit22.Location = New System.Drawing.Point(187, 392)
         Me.CheckEdit22.MenuManager = Me.barManager
         Me.CheckEdit22.Name = "CheckEdit22"
         Me.CheckEdit22.Properties.Caption = "Ya"
@@ -2163,7 +2163,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit21
         '
-        Me.CheckEdit21.Location = New System.Drawing.Point(187, 8)
+        Me.CheckEdit21.Location = New System.Drawing.Point(187, 368)
         Me.CheckEdit21.MenuManager = Me.barManager
         Me.CheckEdit21.Name = "CheckEdit21"
         Me.CheckEdit21.Properties.Caption = "Ya"
@@ -2173,7 +2173,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit20
         '
-        Me.CheckEdit20.Location = New System.Drawing.Point(187, -16)
+        Me.CheckEdit20.Location = New System.Drawing.Point(187, 344)
         Me.CheckEdit20.MenuManager = Me.barManager
         Me.CheckEdit20.Name = "CheckEdit20"
         Me.CheckEdit20.Properties.Caption = "Ya"
@@ -2183,7 +2183,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit19
         '
-        Me.CheckEdit19.Location = New System.Drawing.Point(187, -40)
+        Me.CheckEdit19.Location = New System.Drawing.Point(187, 320)
         Me.CheckEdit19.MenuManager = Me.barManager
         Me.CheckEdit19.Name = "CheckEdit19"
         Me.CheckEdit19.Properties.Caption = "Ya"
@@ -2197,7 +2197,7 @@ Partial Class frmMedicalCheckUP
             Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
         Me.deDATE.EditValue = Nothing
         Me.deDATE.EnterMoveNextControl = True
-        Me.deDATE.Location = New System.Drawing.Point(117, -210)
+        Me.deDATE.Location = New System.Drawing.Point(117, 150)
         Me.deDATE.Name = "deDATE"
         Me.deDATE.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
         Me.deDATE.Properties.CalendarTimeProperties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton()})
@@ -2211,7 +2211,7 @@ Partial Class frmMedicalCheckUP
         '
         Me.grdDPJP.Anchor = CType(((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Left) _
             Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
-        Me.grdDPJP.Location = New System.Drawing.Point(117, -186)
+        Me.grdDPJP.Location = New System.Drawing.Point(117, 174)
         Me.grdDPJP.Name = "grdDPJP"
         Me.grdDPJP.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
         Me.grdDPJP.Properties.NullText = ""
@@ -2244,7 +2244,7 @@ Partial Class frmMedicalCheckUP
         Me.LabelControl24.Appearance.ForeColor = System.Drawing.Color.White
         Me.LabelControl24.Appearance.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center
         Me.LabelControl24.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None
-        Me.LabelControl24.Location = New System.Drawing.Point(12, -162)
+        Me.LabelControl24.Location = New System.Drawing.Point(12, 198)
         Me.LabelControl24.Name = "LabelControl24"
         Me.LabelControl24.Size = New System.Drawing.Size(823, 19)
         Me.LabelControl24.StyleController = Me.layoutControl
@@ -2256,7 +2256,7 @@ Partial Class frmMedicalCheckUP
         Me.LabelControl23.Appearance.BackColor = System.Drawing.Color.Blue
         Me.LabelControl23.Appearance.ForeColor = System.Drawing.Color.White
         Me.LabelControl23.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None
-        Me.LabelControl23.Location = New System.Drawing.Point(12, 1234)
+        Me.LabelControl23.Location = New System.Drawing.Point(12, 1594)
         Me.LabelControl23.Name = "LabelControl23"
         Me.LabelControl23.Size = New System.Drawing.Size(823, 13)
         Me.LabelControl23.StyleController = Me.layoutControl
@@ -2265,7 +2265,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit18
         '
-        Me.CheckEdit18.Location = New System.Drawing.Point(475, 1186)
+        Me.CheckEdit18.Location = New System.Drawing.Point(475, 1546)
         Me.CheckEdit18.MenuManager = Me.barManager
         Me.CheckEdit18.Name = "CheckEdit18"
         Me.CheckEdit18.Properties.Caption = "/ Buta Warna Parsial"
@@ -2275,7 +2275,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit17
         '
-        Me.CheckEdit17.Location = New System.Drawing.Point(313, 1186)
+        Me.CheckEdit17.Location = New System.Drawing.Point(313, 1546)
         Me.CheckEdit17.MenuManager = Me.barManager
         Me.CheckEdit17.Name = "CheckEdit17"
         Me.CheckEdit17.Properties.Caption = "/ Buta Warna Total"
@@ -2285,7 +2285,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit16
         '
-        Me.CheckEdit16.Location = New System.Drawing.Point(117, 1186)
+        Me.CheckEdit16.Location = New System.Drawing.Point(117, 1546)
         Me.CheckEdit16.MenuManager = Me.barManager
         Me.CheckEdit16.Name = "CheckEdit16"
         Me.CheckEdit16.Properties.Caption = "Tidak Buta Warna"
@@ -2295,7 +2295,7 @@ Partial Class frmMedicalCheckUP
         '
         'LabelControl22
         '
-        Me.LabelControl22.Location = New System.Drawing.Point(832, 1121)
+        Me.LabelControl22.Location = New System.Drawing.Point(832, 1481)
         Me.LabelControl22.Name = "LabelControl22"
         Me.LabelControl22.Size = New System.Drawing.Size(3, 13)
         Me.LabelControl22.StyleController = Me.layoutControl
@@ -2304,7 +2304,7 @@ Partial Class frmMedicalCheckUP
         '
         'LabelControl21
         '
-        Me.LabelControl21.Location = New System.Drawing.Point(832, 1104)
+        Me.LabelControl21.Location = New System.Drawing.Point(832, 1464)
         Me.LabelControl21.Name = "LabelControl21"
         Me.LabelControl21.Size = New System.Drawing.Size(3, 13)
         Me.LabelControl21.StyleController = Me.layoutControl
@@ -2313,7 +2313,7 @@ Partial Class frmMedicalCheckUP
         '
         'MemoEdit29
         '
-        Me.MemoEdit29.Location = New System.Drawing.Point(117, 1210)
+        Me.MemoEdit29.Location = New System.Drawing.Point(117, 1570)
         Me.MemoEdit29.MenuManager = Me.barManager
         Me.MemoEdit29.Name = "MemoEdit29"
         Me.MemoEdit29.Size = New System.Drawing.Size(718, 20)
@@ -2322,7 +2322,7 @@ Partial Class frmMedicalCheckUP
         '
         'MemoEdit28
         '
-        Me.MemoEdit28.Location = New System.Drawing.Point(117, 1162)
+        Me.MemoEdit28.Location = New System.Drawing.Point(117, 1522)
         Me.MemoEdit28.MenuManager = Me.barManager
         Me.MemoEdit28.Name = "MemoEdit28"
         Me.MemoEdit28.Size = New System.Drawing.Size(718, 20)
@@ -2331,7 +2331,7 @@ Partial Class frmMedicalCheckUP
         '
         'MemoEdit27
         '
-        Me.MemoEdit27.Location = New System.Drawing.Point(117, 1138)
+        Me.MemoEdit27.Location = New System.Drawing.Point(117, 1498)
         Me.MemoEdit27.MenuManager = Me.barManager
         Me.MemoEdit27.Name = "MemoEdit27"
         Me.MemoEdit27.Size = New System.Drawing.Size(718, 20)
@@ -2340,7 +2340,7 @@ Partial Class frmMedicalCheckUP
         '
         'MemoEdit26
         '
-        Me.MemoEdit26.Location = New System.Drawing.Point(117, 1104)
+        Me.MemoEdit26.Location = New System.Drawing.Point(117, 1464)
         Me.MemoEdit26.MenuManager = Me.barManager
         Me.MemoEdit26.Name = "MemoEdit26"
         Me.MemoEdit26.Size = New System.Drawing.Size(711, 30)
@@ -2352,7 +2352,7 @@ Partial Class frmMedicalCheckUP
         Me.LabelControl19.Appearance.BackColor = System.Drawing.Color.Blue
         Me.LabelControl19.Appearance.ForeColor = System.Drawing.Color.White
         Me.LabelControl19.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None
-        Me.LabelControl19.Location = New System.Drawing.Point(12, 1087)
+        Me.LabelControl19.Location = New System.Drawing.Point(12, 1447)
         Me.LabelControl19.Name = "LabelControl19"
         Me.LabelControl19.Size = New System.Drawing.Size(823, 13)
         Me.LabelControl19.StyleController = Me.layoutControl
@@ -2362,7 +2362,7 @@ Partial Class frmMedicalCheckUP
         'picGAMBAR2
         '
         Me.picGAMBAR2.Image = Global.UI.WIN.MAIN.My.Resources.Resources.medicalckeup
-        Me.picGAMBAR2.Location = New System.Drawing.Point(171, 525)
+        Me.picGAMBAR2.Location = New System.Drawing.Point(171, 885)
         Me.picGAMBAR2.Name = "picGAMBAR2"
         Me.picGAMBAR2.Size = New System.Drawing.Size(657, 149)
         Me.picGAMBAR2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage
@@ -2372,7 +2372,7 @@ Partial Class frmMedicalCheckUP
         'Panel1
         '
         Me.Panel1.Controls.Add(Me.SimpleButton1)
-        Me.Panel1.Location = New System.Drawing.Point(12, 525)
+        Me.Panel1.Location = New System.Drawing.Point(12, 885)
         Me.Panel1.Name = "Panel1"
         Me.Panel1.Size = New System.Drawing.Size(155, 149)
         Me.Panel1.TabIndex = 67
@@ -2388,7 +2388,7 @@ Partial Class frmMedicalCheckUP
         '
         'LabelControl18
         '
-        Me.LabelControl18.Location = New System.Drawing.Point(832, 576)
+        Me.LabelControl18.Location = New System.Drawing.Point(832, 936)
         Me.LabelControl18.Name = "LabelControl18"
         Me.LabelControl18.Size = New System.Drawing.Size(3, 13)
         Me.LabelControl18.StyleController = Me.layoutControl
@@ -2397,7 +2397,7 @@ Partial Class frmMedicalCheckUP
         '
         'LabelControl17
         '
-        Me.LabelControl17.Location = New System.Drawing.Point(832, 542)
+        Me.LabelControl17.Location = New System.Drawing.Point(832, 902)
         Me.LabelControl17.Name = "LabelControl17"
         Me.LabelControl17.Size = New System.Drawing.Size(3, 13)
         Me.LabelControl17.StyleController = Me.layoutControl
@@ -2406,7 +2406,7 @@ Partial Class frmMedicalCheckUP
         '
         'LabelControl16
         '
-        Me.LabelControl16.Location = New System.Drawing.Point(832, 559)
+        Me.LabelControl16.Location = New System.Drawing.Point(832, 919)
         Me.LabelControl16.Name = "LabelControl16"
         Me.LabelControl16.Size = New System.Drawing.Size(3, 13)
         Me.LabelControl16.StyleController = Me.layoutControl
@@ -2415,7 +2415,7 @@ Partial Class frmMedicalCheckUP
         '
         'LabelControl15
         '
-        Me.LabelControl15.Location = New System.Drawing.Point(832, 661)
+        Me.LabelControl15.Location = New System.Drawing.Point(832, 1021)
         Me.LabelControl15.Name = "LabelControl15"
         Me.LabelControl15.Size = New System.Drawing.Size(3, 13)
         Me.LabelControl15.StyleController = Me.layoutControl
@@ -2424,7 +2424,7 @@ Partial Class frmMedicalCheckUP
         '
         'LabelControl14
         '
-        Me.LabelControl14.Location = New System.Drawing.Point(832, 593)
+        Me.LabelControl14.Location = New System.Drawing.Point(832, 953)
         Me.LabelControl14.Name = "LabelControl14"
         Me.LabelControl14.Size = New System.Drawing.Size(3, 13)
         Me.LabelControl14.StyleController = Me.layoutControl
@@ -2433,7 +2433,7 @@ Partial Class frmMedicalCheckUP
         '
         'LabelControl12
         '
-        Me.LabelControl12.Location = New System.Drawing.Point(832, 525)
+        Me.LabelControl12.Location = New System.Drawing.Point(832, 885)
         Me.LabelControl12.Name = "LabelControl12"
         Me.LabelControl12.Size = New System.Drawing.Size(3, 13)
         Me.LabelControl12.StyleController = Me.layoutControl
@@ -2443,7 +2443,7 @@ Partial Class frmMedicalCheckUP
         'LabelControl11
         '
         Me.LabelControl11.Appearance.Font = New System.Drawing.Font("Tahoma", 8.25!, System.Drawing.FontStyle.Bold)
-        Me.LabelControl11.Location = New System.Drawing.Point(12, 361)
+        Me.LabelControl11.Location = New System.Drawing.Point(12, 721)
         Me.LabelControl11.Name = "LabelControl11"
         Me.LabelControl11.Size = New System.Drawing.Size(145, 13)
         Me.LabelControl11.StyleController = Me.layoutControl
@@ -2453,7 +2453,7 @@ Partial Class frmMedicalCheckUP
         'LabelControl10
         '
         Me.LabelControl10.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None
-        Me.LabelControl10.Location = New System.Drawing.Point(601, 337)
+        Me.LabelControl10.Location = New System.Drawing.Point(601, 697)
         Me.LabelControl10.Name = "LabelControl10"
         Me.LabelControl10.Size = New System.Drawing.Size(38, 13)
         Me.LabelControl10.StyleController = Me.layoutControl
@@ -2462,7 +2462,7 @@ Partial Class frmMedicalCheckUP
         '
         'MemoEdit12
         '
-        Me.MemoEdit12.Location = New System.Drawing.Point(324, 337)
+        Me.MemoEdit12.Location = New System.Drawing.Point(324, 697)
         Me.MemoEdit12.MenuManager = Me.barManager
         Me.MemoEdit12.Name = "MemoEdit12"
         Me.MemoEdit12.Size = New System.Drawing.Size(87, 20)
@@ -2471,7 +2471,7 @@ Partial Class frmMedicalCheckUP
         '
         'MemoEdit11
         '
-        Me.MemoEdit11.Location = New System.Drawing.Point(117, 337)
+        Me.MemoEdit11.Location = New System.Drawing.Point(117, 697)
         Me.MemoEdit11.MenuManager = Me.barManager
         Me.MemoEdit11.Name = "MemoEdit11"
         Me.MemoEdit11.Size = New System.Drawing.Size(98, 20)
@@ -2480,7 +2480,7 @@ Partial Class frmMedicalCheckUP
         '
         'MemoEdit10
         '
-        Me.MemoEdit10.Location = New System.Drawing.Point(520, 313)
+        Me.MemoEdit10.Location = New System.Drawing.Point(520, 673)
         Me.MemoEdit10.MenuManager = Me.barManager
         Me.MemoEdit10.Name = "MemoEdit10"
         Me.MemoEdit10.Size = New System.Drawing.Size(77, 20)
@@ -2489,7 +2489,7 @@ Partial Class frmMedicalCheckUP
         '
         'MemoEdit9
         '
-        Me.MemoEdit9.Location = New System.Drawing.Point(324, 313)
+        Me.MemoEdit9.Location = New System.Drawing.Point(324, 673)
         Me.MemoEdit9.MenuManager = Me.barManager
         Me.MemoEdit9.Name = "MemoEdit9"
         Me.MemoEdit9.Size = New System.Drawing.Size(87, 20)
@@ -2499,7 +2499,7 @@ Partial Class frmMedicalCheckUP
         'LabelControl9
         '
         Me.LabelControl9.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None
-        Me.LabelControl9.Location = New System.Drawing.Point(601, 313)
+        Me.LabelControl9.Location = New System.Drawing.Point(601, 673)
         Me.LabelControl9.Name = "LabelControl9"
         Me.LabelControl9.Size = New System.Drawing.Size(38, 13)
         Me.LabelControl9.StyleController = Me.layoutControl
@@ -2508,7 +2508,7 @@ Partial Class frmMedicalCheckUP
         '
         'MemoEdit8
         '
-        Me.MemoEdit8.Location = New System.Drawing.Point(117, 313)
+        Me.MemoEdit8.Location = New System.Drawing.Point(117, 673)
         Me.MemoEdit8.MenuManager = Me.barManager
         Me.MemoEdit8.Name = "MemoEdit8"
         Me.MemoEdit8.Size = New System.Drawing.Size(98, 20)
@@ -2517,7 +2517,7 @@ Partial Class frmMedicalCheckUP
         '
         'MemoEdit7
         '
-        Me.MemoEdit7.Location = New System.Drawing.Point(117, 289)
+        Me.MemoEdit7.Location = New System.Drawing.Point(117, 649)
         Me.MemoEdit7.MenuManager = Me.barManager
         Me.MemoEdit7.Name = "MemoEdit7"
         Me.MemoEdit7.Size = New System.Drawing.Size(98, 20)
@@ -2526,7 +2526,7 @@ Partial Class frmMedicalCheckUP
         '
         'LabelControl7
         '
-        Me.LabelControl7.Location = New System.Drawing.Point(832, -105)
+        Me.LabelControl7.Location = New System.Drawing.Point(832, 255)
         Me.LabelControl7.Name = "LabelControl7"
         Me.LabelControl7.Size = New System.Drawing.Size(3, 13)
         Me.LabelControl7.StyleController = Me.layoutControl
@@ -2535,7 +2535,7 @@ Partial Class frmMedicalCheckUP
         '
         'LabelControl6
         '
-        Me.LabelControl6.Location = New System.Drawing.Point(832, -122)
+        Me.LabelControl6.Location = New System.Drawing.Point(832, 238)
         Me.LabelControl6.Name = "LabelControl6"
         Me.LabelControl6.Size = New System.Drawing.Size(3, 13)
         Me.LabelControl6.StyleController = Me.layoutControl
@@ -2544,7 +2544,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit15
         '
-        Me.CheckEdit15.Location = New System.Drawing.Point(726, 265)
+        Me.CheckEdit15.Location = New System.Drawing.Point(726, 625)
         Me.CheckEdit15.MenuManager = Me.barManager
         Me.CheckEdit15.Name = "CheckEdit15"
         Me.CheckEdit15.Properties.Caption = "Over Weight"
@@ -2554,7 +2554,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit14
         '
-        Me.CheckEdit14.Location = New System.Drawing.Point(663, 265)
+        Me.CheckEdit14.Location = New System.Drawing.Point(663, 625)
         Me.CheckEdit14.MenuManager = Me.barManager
         Me.CheckEdit14.Name = "CheckEdit14"
         Me.CheckEdit14.Properties.Caption = "Normal"
@@ -2564,7 +2564,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit13
         '
-        Me.CheckEdit13.Location = New System.Drawing.Point(470, 265)
+        Me.CheckEdit13.Location = New System.Drawing.Point(470, 625)
         Me.CheckEdit13.MenuManager = Me.barManager
         Me.CheckEdit13.Name = "CheckEdit13"
         Me.CheckEdit13.Properties.Caption = "Under Weight"
@@ -2574,7 +2574,7 @@ Partial Class frmMedicalCheckUP
         '
         'MemoEdit6
         '
-        Me.MemoEdit6.Location = New System.Drawing.Point(324, 265)
+        Me.MemoEdit6.Location = New System.Drawing.Point(324, 625)
         Me.MemoEdit6.MenuManager = Me.barManager
         Me.MemoEdit6.Name = "MemoEdit6"
         Me.MemoEdit6.Size = New System.Drawing.Size(87, 20)
@@ -2583,7 +2583,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit12
         '
-        Me.CheckEdit12.Location = New System.Drawing.Point(613, 176)
+        Me.CheckEdit12.Location = New System.Drawing.Point(613, 536)
         Me.CheckEdit12.MenuManager = Me.barManager
         Me.CheckEdit12.Name = "CheckEdit12"
         Me.CheckEdit12.Properties.Caption = "Tidak"
@@ -2593,7 +2593,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit11
         '
-        Me.CheckEdit11.Location = New System.Drawing.Point(544, 176)
+        Me.CheckEdit11.Location = New System.Drawing.Point(544, 536)
         Me.CheckEdit11.MenuManager = Me.barManager
         Me.CheckEdit11.Name = "CheckEdit11"
         Me.CheckEdit11.Properties.Caption = "Ya"
@@ -2605,7 +2605,7 @@ Partial Class frmMedicalCheckUP
         '
         Me.LabelControl5.Appearance.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Far
         Me.LabelControl5.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None
-        Me.LabelControl5.Location = New System.Drawing.Point(12, 176)
+        Me.LabelControl5.Location = New System.Drawing.Point(12, 536)
         Me.LabelControl5.Name = "LabelControl5"
         Me.LabelControl5.Size = New System.Drawing.Size(423, 13)
         Me.LabelControl5.StyleController = Me.layoutControl
@@ -2614,7 +2614,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit10
         '
-        Me.CheckEdit10.Location = New System.Drawing.Point(613, 152)
+        Me.CheckEdit10.Location = New System.Drawing.Point(613, 512)
         Me.CheckEdit10.MenuManager = Me.barManager
         Me.CheckEdit10.Name = "CheckEdit10"
         Me.CheckEdit10.Properties.Caption = "Tidak"
@@ -2624,7 +2624,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit9
         '
-        Me.CheckEdit9.Location = New System.Drawing.Point(544, 152)
+        Me.CheckEdit9.Location = New System.Drawing.Point(544, 512)
         Me.CheckEdit9.MenuManager = Me.barManager
         Me.CheckEdit9.Name = "CheckEdit9"
         Me.CheckEdit9.Properties.Caption = "Ya"
@@ -2634,7 +2634,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit8
         '
-        Me.CheckEdit8.Location = New System.Drawing.Point(613, 128)
+        Me.CheckEdit8.Location = New System.Drawing.Point(613, 488)
         Me.CheckEdit8.MenuManager = Me.barManager
         Me.CheckEdit8.Name = "CheckEdit8"
         Me.CheckEdit8.Properties.Caption = "Tidak"
@@ -2646,7 +2646,7 @@ Partial Class frmMedicalCheckUP
         '
         Me.LabelControl4.Appearance.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Far
         Me.LabelControl4.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None
-        Me.LabelControl4.Location = New System.Drawing.Point(12, 152)
+        Me.LabelControl4.Location = New System.Drawing.Point(12, 512)
         Me.LabelControl4.Name = "LabelControl4"
         Me.LabelControl4.Size = New System.Drawing.Size(423, 13)
         Me.LabelControl4.StyleController = Me.layoutControl
@@ -2657,7 +2657,7 @@ Partial Class frmMedicalCheckUP
         '
         Me.LabelControl3.Appearance.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Far
         Me.LabelControl3.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None
-        Me.LabelControl3.Location = New System.Drawing.Point(12, 128)
+        Me.LabelControl3.Location = New System.Drawing.Point(12, 488)
         Me.LabelControl3.Name = "LabelControl3"
         Me.LabelControl3.Size = New System.Drawing.Size(423, 13)
         Me.LabelControl3.StyleController = Me.layoutControl
@@ -2666,7 +2666,7 @@ Partial Class frmMedicalCheckUP
         '
         'MemoEdit5
         '
-        Me.MemoEdit5.Location = New System.Drawing.Point(117, 265)
+        Me.MemoEdit5.Location = New System.Drawing.Point(117, 625)
         Me.MemoEdit5.MenuManager = Me.barManager
         Me.MemoEdit5.Name = "MemoEdit5"
         Me.MemoEdit5.Size = New System.Drawing.Size(98, 20)
@@ -2678,7 +2678,7 @@ Partial Class frmMedicalCheckUP
         Me.LabelControl2.Appearance.BackColor = System.Drawing.Color.Blue
         Me.LabelControl2.Appearance.ForeColor = System.Drawing.Color.White
         Me.LabelControl2.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None
-        Me.LabelControl2.Location = New System.Drawing.Point(12, 200)
+        Me.LabelControl2.Location = New System.Drawing.Point(12, 560)
         Me.LabelControl2.Name = "LabelControl2"
         Me.LabelControl2.Size = New System.Drawing.Size(823, 13)
         Me.LabelControl2.StyleController = Me.layoutControl
@@ -2687,7 +2687,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit7
         '
-        Me.CheckEdit7.Location = New System.Drawing.Point(544, 128)
+        Me.CheckEdit7.Location = New System.Drawing.Point(544, 488)
         Me.CheckEdit7.MenuManager = Me.barManager
         Me.CheckEdit7.Name = "CheckEdit7"
         Me.CheckEdit7.Properties.Caption = "Ya"
@@ -2697,7 +2697,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit6
         '
-        Me.CheckEdit6.Location = New System.Drawing.Point(288, 104)
+        Me.CheckEdit6.Location = New System.Drawing.Point(288, 464)
         Me.CheckEdit6.MenuManager = Me.barManager
         Me.CheckEdit6.Name = "CheckEdit6"
         Me.CheckEdit6.Properties.Caption = "Ada"
@@ -2707,7 +2707,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit5
         '
-        Me.CheckEdit5.Location = New System.Drawing.Point(187, 104)
+        Me.CheckEdit5.Location = New System.Drawing.Point(187, 464)
         Me.CheckEdit5.MenuManager = Me.barManager
         Me.CheckEdit5.Name = "CheckEdit5"
         Me.CheckEdit5.Properties.Caption = "Tidak ada"
@@ -2717,7 +2717,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit4
         '
-        Me.CheckEdit4.Location = New System.Drawing.Point(288, -65)
+        Me.CheckEdit4.Location = New System.Drawing.Point(288, 295)
         Me.CheckEdit4.MenuManager = Me.barManager
         Me.CheckEdit4.Name = "CheckEdit4"
         Me.CheckEdit4.Properties.Caption = "Ada"
@@ -2727,7 +2727,7 @@ Partial Class frmMedicalCheckUP
         '
         'MemoEdit4
         '
-        Me.MemoEdit4.Location = New System.Drawing.Point(342, 104)
+        Me.MemoEdit4.Location = New System.Drawing.Point(342, 464)
         Me.MemoEdit4.MenuManager = Me.barManager
         Me.MemoEdit4.Name = "MemoEdit4"
         Me.MemoEdit4.Size = New System.Drawing.Size(493, 20)
@@ -2736,7 +2736,7 @@ Partial Class frmMedicalCheckUP
         '
         'MemoEdit3
         '
-        Me.MemoEdit3.Location = New System.Drawing.Point(354, -68)
+        Me.MemoEdit3.Location = New System.Drawing.Point(354, 292)
         Me.MemoEdit3.MenuManager = Me.barManager
         Me.MemoEdit3.Name = "MemoEdit3"
         Me.MemoEdit3.Size = New System.Drawing.Size(481, 24)
@@ -2745,7 +2745,7 @@ Partial Class frmMedicalCheckUP
         '
         'MemoEdit2
         '
-        Me.MemoEdit2.Location = New System.Drawing.Point(354, -88)
+        Me.MemoEdit2.Location = New System.Drawing.Point(354, 272)
         Me.MemoEdit2.MenuManager = Me.barManager
         Me.MemoEdit2.Name = "MemoEdit2"
         Me.MemoEdit2.Size = New System.Drawing.Size(481, 16)
@@ -2754,7 +2754,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit3
         '
-        Me.CheckEdit3.Location = New System.Drawing.Point(187, -64)
+        Me.CheckEdit3.Location = New System.Drawing.Point(187, 296)
         Me.CheckEdit3.MenuManager = Me.barManager
         Me.CheckEdit3.Name = "CheckEdit3"
         Me.CheckEdit3.Properties.Caption = "Tidak ada"
@@ -2764,7 +2764,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit2
         '
-        Me.CheckEdit2.Location = New System.Drawing.Point(288, -88)
+        Me.CheckEdit2.Location = New System.Drawing.Point(288, 272)
         Me.CheckEdit2.MenuManager = Me.barManager
         Me.CheckEdit2.Name = "CheckEdit2"
         Me.CheckEdit2.Properties.Caption = "Ada"
@@ -2774,7 +2774,7 @@ Partial Class frmMedicalCheckUP
         '
         'CheckEdit1
         '
-        Me.CheckEdit1.Location = New System.Drawing.Point(187, -88)
+        Me.CheckEdit1.Location = New System.Drawing.Point(187, 272)
         Me.CheckEdit1.MenuManager = Me.barManager
         Me.CheckEdit1.Name = "CheckEdit1"
         Me.CheckEdit1.Properties.Caption = "Tidak ada"
@@ -2787,7 +2787,7 @@ Partial Class frmMedicalCheckUP
         Me.LabelControl1.Appearance.BackColor = System.Drawing.Color.Blue
         Me.LabelControl1.Appearance.ForeColor = System.Drawing.Color.White
         Me.LabelControl1.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None
-        Me.LabelControl1.Location = New System.Drawing.Point(12, -139)
+        Me.LabelControl1.Location = New System.Drawing.Point(12, 221)
         Me.LabelControl1.Name = "LabelControl1"
         Me.LabelControl1.Size = New System.Drawing.Size(823, 13)
         Me.LabelControl1.StyleController = Me.layoutControl
@@ -2796,7 +2796,7 @@ Partial Class frmMedicalCheckUP
         '
         'MemoEdit1
         '
-        Me.MemoEdit1.Location = New System.Drawing.Point(187, -122)
+        Me.MemoEdit1.Location = New System.Drawing.Point(187, 238)
         Me.MemoEdit1.MenuManager = Me.barManager
         Me.MemoEdit1.Name = "MemoEdit1"
         Me.MemoEdit1.Size = New System.Drawing.Size(641, 30)
@@ -2805,7 +2805,7 @@ Partial Class frmMedicalCheckUP
         '
         'txtCODE
         '
-        Me.txtCODE.Location = New System.Drawing.Point(117, -234)
+        Me.txtCODE.Location = New System.Drawing.Point(117, 126)
         Me.txtCODE.MenuManager = Me.barManager
         Me.txtCODE.Name = "txtCODE"
         Me.txtCODE.Size = New System.Drawing.Size(718, 20)
@@ -2818,7 +2818,7 @@ Partial Class frmMedicalCheckUP
         Me.LayoutControlGroup1.EnableIndentsWithoutBorders = DevExpress.Utils.DefaultBoolean.[True]
         Me.LayoutControlGroup1.GroupBordersVisible = False
         Me.LayoutControlGroup1.Items.AddRange(New DevExpress.XtraLayout.BaseLayoutItem() {Me.lCODE, Me.LayoutControlItem1, Me.LayoutControlItem2, Me.LayoutControlItem3, Me.LayoutControlItem6, Me.LayoutControlItem7, Me.LayoutControlItem13, Me.LayoutControlItem14, Me.LayoutControlItem15, Me.LayoutControlItem16, Me.LayoutControlItem12, Me.LayoutControlItem9, Me.LayoutControlItem4, Me.LayoutControlItem5, Me.LayoutControlItem17, Me.LayoutControlItem18, Me.LayoutControlItem19, Me.LayoutControlItem20, Me.LayoutControlItem21, Me.LayoutControlItem22, Me.LayoutControlItem23, Me.LayoutControlItem24, Me.LayoutControlItem25, Me.LayoutControlItem26, Me.LayoutControlItem27, Me.LayoutControlItem28, Me.LayoutControlItem29, Me.LayoutControlItem30, Me.LayoutControlItem32, Me.LayoutControlItem33, Me.LayoutControlItem34, Me.LayoutControlItem35, Me.LayoutControlItem36, Me.LayoutControlItem45, Me.LayoutControlItem47, Me.LayoutControlItem48, Me.LayoutControlItem49, Me.LayoutControlItem50, Me.LayoutControlItem51, Me.LayoutControlItem52, Me.LayoutControlItem43, Me.LayoutControlItem61, Me.LayoutControlItem62, Me.LayoutControlItem63, Me.LayoutControlItem64, Me.LayoutControlItem65, Me.LayoutControlItem67, Me.LayoutControlItem68, Me.LayoutControlItem66, Me.LayoutControlItem69, Me.LayoutControlItem70, Me.LayoutControlItem76, Me.LayoutControlItem77, Me.LayoutControlItem92, Me.LayoutControlItem93, Me.LayoutControlItem94, Me.LayoutControlItem95, Me.LayoutControlItem96, Me.LayoutControlItem97, Me.LayoutControlItem98, Me.LayoutControlItem99, Me.LayoutControlItem100, Me.LayoutControlItem101, Me.LayoutControlItem102, Me.LayoutControlItem103, Me.LayoutControlItem104, Me.LayoutControlItem105, Me.LayoutControlItem108, Me.LayoutControlItem109, Me.LayoutControlItem110, Me.LayoutControlItem111, Me.LayoutControlItem106, Me.LayoutControlItem107, Me.LayoutControlItem112, Me.LayoutControlItem113, Me.LayoutControlItem114, Me.LayoutControlItem115, Me.LayoutControlItem116, Me.LayoutControlItem117, Me.LayoutControlItem118, Me.LayoutControlItem119, Me.LayoutControlItem120, Me.LayoutControlItem121, Me.LayoutControlItem122, Me.LayoutControlItem123, Me.LayoutControlItem124, Me.LayoutControlItem125, Me.LayoutControlItem126, Me.LayoutControlItem127, Me.EmptySpaceItem1, Me.EmptySpaceItem2, Me.EmptySpaceItem3, Me.LayoutControlItem10, Me.LayoutControlItem11, Me.LayoutControlItem8, Me.LayoutControlItem128, Me.LayoutControlItem129, Me.LayoutControlItem130, Me.LayoutControlItem132, Me.LayoutControlItem133, Me.LayoutControlItem134, Me.LayoutControlItem135, Me.LayoutControlItem136, Me.LayoutControlItem137, Me.LayoutControlItem138, Me.EmptySpaceItem4, Me.EmptySpaceItem5, Me.LayoutControlItem131, Me.LayoutControlItem139, Me.LayoutControlItem142, Me.LayoutControlItem140, Me.LayoutControlItem143, Me.LayoutControlItem141, Me.LayoutControlItem144, Me.LayoutControlItem39, Me.LayoutControlItem40, Me.LayoutControlItem41, Me.LayoutControlItem42, Me.LayoutControlItem46, Me.LayoutControlItem53, Me.LayoutControlItem54, Me.LayoutControlItem55, Me.LayoutControlItem56, Me.LayoutControlItem57, Me.EmptySpaceItem6, Me.LayoutControlItem44, Me.LayoutControlItem58, Me.LayoutControlItem59, Me.LayoutControlItem60, Me.LayoutControlItem145, Me.LayoutControlItem146, Me.LayoutControlItem147, Me.LayoutControlItem148, Me.LayoutControlItem149, Me.LayoutControlItem150, Me.LayoutControlItem151, Me.LayoutControlItem152, Me.LayoutControlItem153, Me.LayoutControlItem154, Me.LayoutControlItem155, Me.LayoutControlItem156, Me.LayoutControlItem157, Me.LayoutControlItem158, Me.LayoutControlItem159, Me.LayoutControlItem165, Me.LayoutControlItem166, Me.LayoutControlItem167, Me.LayoutControlItem168, Me.LayoutControlItem169, Me.LayoutControlItem170, Me.LayoutControlItem171, Me.LayoutControlItem172, Me.LayoutControlItem173, Me.LayoutControlItem174, Me.LayoutControlItem160, Me.LayoutControlItem161, Me.LayoutControlItem162, Me.LayoutControlItem163, Me.LayoutControlItem164, Me.LayoutControlItem175, Me.LayoutControlItem176, Me.LayoutControlItem177, Me.LayoutControlItem71, Me.LayoutControlItem72, Me.LayoutControlItem73, Me.LayoutControlItem74, Me.LayoutControlItem75, Me.LayoutControlItem78, Me.LayoutControlItem79, Me.LayoutControlItem80, Me.LayoutControlItem81, Me.LayoutControlItem82, Me.LayoutControlItem83, Me.LayoutControlGroup2, Me.EmptySpaceItem7, Me.LayoutControlItem38, Me.LayoutControlItem90, Me.LayoutControlItem37, Me.EmptySpaceItem8, Me.LayoutControlItem91, Me.LayoutControlItem178, Me.EmptySpaceItem9})
-        Me.LayoutControlGroup1.Location = New System.Drawing.Point(0, -360)
+        Me.LayoutControlGroup1.Location = New System.Drawing.Point(0, 0)
         Me.LayoutControlGroup1.Name = "Root"
         Me.LayoutControlGroup1.Size = New System.Drawing.Size(847, 1744)
         Me.LayoutControlGroup1.TextVisible = False
