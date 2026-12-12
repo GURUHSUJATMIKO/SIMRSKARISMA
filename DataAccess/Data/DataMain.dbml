@@ -4644,6 +4644,7 @@
       <Column Name="MemoEdit38" Type="System.String" DbType="NVarChar(MAX) NOT NULL" CanBeNull="false" />
       <Column Name="MemoEdit39" Type="System.String" DbType="NVarChar(MAX) NOT NULL" CanBeNull="false" />
       <Column Name="MemoEdit40" Type="System.String" DbType="NVarChar(MAX) NOT NULL" CanBeNull="false" />
+      <Column Name="HEADTOE_NOTES" Type="System.String" DbType="NVarChar(MAX) NOT NULL" CanBeNull="false" />
       <Column Name="CheckEdit1" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
       <Column Name="CheckEdit2" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
       <Column Name="CheckEdit3" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />

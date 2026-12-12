@@ -101002,6 +101002,8 @@ Partial Public Class S_DIGITAL_MEDICALCHECKUP
 	Private _MemoEdit39 As String
 	
 	Private _MemoEdit40 As String
+
+	Private _HEADTOE_NOTES As String
 	
 	Private _CheckEdit1 As Boolean
 	
@@ -101437,6 +101439,10 @@ Partial Public Class S_DIGITAL_MEDICALCHECKUP
     Partial Private Sub OnMemoEdit40Changing(value As String)
     End Sub
     Partial Private Sub OnMemoEdit40Changed()
+    End Sub
+    Partial Private Sub OnHEADTOE_NOTESChanging(value As String)
+    End Sub
+    Partial Private Sub OnHEADTOE_NOTESChanged()
     End Sub
     Partial Private Sub OnCheckEdit1Changing(value As Boolean)
     End Sub
@@ -102692,6 +102698,22 @@ Partial Public Class S_DIGITAL_MEDICALCHECKUP
 				Me._MemoEdit40 = value
 				Me.SendPropertyChanged("MemoEdit40")
 				Me.OnMemoEdit40Changed
+			End If
+		End Set
+	End Property
+
+	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_HEADTOE_NOTES", DbType:="NVarChar(MAX) NOT NULL", CanBeNull:=false)>  _
+	Public Property HEADTOE_NOTES() As String
+		Get
+			Return Me._HEADTOE_NOTES
+		End Get
+		Set
+			If (String.Equals(Me._HEADTOE_NOTES, value) = false) Then
+				Me.OnHEADTOE_NOTESChanging(value)
+				Me.SendPropertyChanging
+				Me._HEADTOE_NOTES = value
+				Me.SendPropertyChanged("HEADTOE_NOTES")
+				Me.OnHEADTOE_NOTESChanged
 			End If
 		End Set
 	End Property

@@ -2,6 +2,8 @@
 Imports UI.WIN.MAIN.My.Resources
 Imports System.Linq
 Imports System.Data.SqlClient
+Imports System.Collections.Generic
+Imports Newtonsoft.Json
 
 Public Class frmMedicalCheckUP
 #Region "Declaration"
@@ -16,6 +18,7 @@ Public Class frmMedicalCheckUP
     Private sTANGGALLAHIR As String
     Private sJENISKELAMIN As String
     Private sUMUR As String
+    Private headToToeNotes As New Dictionary(Of String, String)(StringComparer.Ordinal)
 #End Region
 #Region "Function"
     Public Sub fn_LoadDataMaster(ByVal tanggaldaftar As String, ByVal KDCUSTOMER As String, ByVal NAMAPASIEN As String, ByVal KDPENDAFTARAN As String, ByVal KDDOCTOR As String, ByVal tanggalahir As String, ByVal jeniskelamin As String, ByVal umur As String)
@@ -267,6 +270,9 @@ Public Class frmMedicalCheckUP
         TextEdit2.ResetText()
         TextEdit3.ResetText()
         TextEdit4.ResetText()
+        MemoEdit16.EditValue = "Compos Mentis"
+        TextEdit3.Text = "Baik"
+        headToToeNotes.Clear()
 
         CheckEdit1.Checked = False
         CheckEdit2.Checked = False
@@ -366,6 +372,28 @@ Public Class frmMedicalCheckUP
         CheckEdit96.Checked = False
         CheckEdit97.Checked = False
 
+        CheckEdit51.Checked = True
+        CheckEdit52.Checked = True
+        CheckEdit53.Checked = True
+        CheckEdit57.Checked = True
+        CheckEdit58.Checked = True
+        CheckEdit59.Checked = True
+        CheckEdit63.Checked = True
+        CheckEdit65.Checked = True
+        CheckEdit67.Checked = True
+        CheckEdit69.Checked = True
+        CheckEdit71.Checked = True
+        CheckEdit73.Checked = True
+        CheckEdit75.Checked = True
+        CheckEdit77.Checked = True
+        CheckEdit79.Checked = True
+        CheckEdit81.Checked = True
+        CheckEdit83.Checked = True
+        CheckEdit85.Checked = True
+        CheckEdit87.Checked = True
+        CheckEdit89.Checked = True
+        CheckEdit91.Checked = True
+
         Dim oReqAwalPemeriksaan As New Transaksi.clsReqAwalPemeriksaan
         'Dim dsReqAwalPemeriksaan = oReqAwalPemeriksaan.GetData(sKDPENDAFTARAN)
 
@@ -402,6 +430,7 @@ Public Class frmMedicalCheckUP
                 MemoEdit15.Text = .MemoEdit15
                 MemoEdit16.Text = .MemoEdit16
                 MemoEdit17.Text = .MemoEdit17
+                headToToeNotes = DeserializeHeadToToeNotes(.HEADTOE_NOTES)
                 'MemoEdit18.Text = .MemoEdit18
                 'MemoEdit19.Text = .MemoEdit19
                 'MemoEdit20.Text = .MemoEdit20
@@ -659,6 +688,7 @@ Public Class frmMedicalCheckUP
                 .MemoEdit38 = sTANGGALLAHIR
                 .MemoEdit39 = sJENISKELAMIN
                 .MemoEdit40 = sUMUR
+                .HEADTOE_NOTES = JsonConvert.SerializeObject(headToToeNotes)
                 .TEXTEDIT1 = TextEdit1.Text
                 .TEXTEDIT2 = TextEdit2.Text
                 .TEXTEDIT3 = TextEdit3.Text
@@ -795,6 +825,19 @@ Public Class frmMedicalCheckUP
             MsgBox(Statement.ErrorStatement & vbCrLf & oErr.Message, MsgBoxStyle.Exclamation, Me.Text)
             fn_Save = False
         End Try
+    End Function
+
+    Private Function DeserializeHeadToToeNotes(ByVal serializedNotes As String) As Dictionary(Of String, String)
+        If String.IsNullOrWhiteSpace(serializedNotes) Then
+            Return New Dictionary(Of String, String)(StringComparer.Ordinal)
+        End If
+
+        Dim notes As Dictionary(Of String, String) =
+            JsonConvert.DeserializeObject(Of Dictionary(Of String, String))(serializedNotes)
+        If notes Is Nothing Then
+            Return New Dictionary(Of String, String)(StringComparer.Ordinal)
+        End If
+        Return notes
     End Function
 #End Region
 #Region "Command Button"

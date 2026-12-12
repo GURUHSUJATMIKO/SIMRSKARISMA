@@ -464,6 +464,7 @@ Public Class frmMedrekRawatNew2JalanList
             SQL &= "ON B.KDREG = G.KDREG "
             SQL &= "WHERE G.TANGGAL_ISIKONSUL LIKE '%" & deDATE.DateTime.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture) & "%' "
             SQL &= "AND KDDOCTOR_KEPADA = '" & grdDPJP.EditValue & "' "
+            SQL &= "AND CONVERT(NVARCHAR(50), B.KDDEPARTMENT) = '18' "
             SQL &= ") Z "
             SQL &= "ORDER BY Z.Antrian, Z.NoRegister ASC "
 
@@ -966,6 +967,8 @@ Public Class frmMedrekRawatNew2JalanList
 
             SQL = "SELECT "
             SQL &= "A.KDREG "
+            SQL &= ",A.KDDOCTOR_DARI "
+            SQL &= ",A.KDDOCTOR_KEPADA "
             SQL &= ",DARIDOKTER = C.NAME_DISPLAY "
             SQL &= ",KEPADADOKTER = B.NAME_DISPLAY "
             SQL &= ",KETERANGAN = 'DPJP KE ' + CONVERT(NVARCHAR(2), A.SEQ)  "
@@ -997,6 +1000,8 @@ Public Class frmMedrekRawatNew2JalanList
 
             grdDokterBersama.DataSource = ds.Tables("I_TRACKING_KDDOCTOR")
             grdDokterBersama.ForceInitialize()
+            grvDokterBersama.Columns("KDDOCTOR_DARI").VisibleIndex = -1
+            grvDokterBersama.Columns("KDDOCTOR_KEPADA").VisibleIndex = -1
 
             If oConn.State = ConnectionState.Open Then
                 oConn.Close()
