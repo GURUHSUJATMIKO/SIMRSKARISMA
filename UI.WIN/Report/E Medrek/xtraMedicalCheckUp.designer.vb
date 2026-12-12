@@ -1,4 +1,4 @@
-<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()>
+﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()>
 Partial Public Class xtraMedicalCheckUp
     Inherits DevExpress.XtraReports.UI.XtraReport
 
@@ -43,21 +43,11 @@ Partial Public Class xtraMedicalCheckUp
         Me.XrTableCell7 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell8 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell9 = New DevExpress.XtraReports.UI.XRTableCell()
-        Me.XrTableRow4 = New DevExpress.XtraReports.UI.XRTableRow()
-        Me.XrTableCell289 = New DevExpress.XtraReports.UI.XRTableCell()
-        Me.XrTableCell10 = New DevExpress.XtraReports.UI.XRTableCell()
-        Me.XrTableCell11 = New DevExpress.XtraReports.UI.XRTableCell()
-        Me.XrTableCell12 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableRow5 = New DevExpress.XtraReports.UI.XRTableRow()
         Me.XrTableCell290 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell13 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell14 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell15 = New DevExpress.XtraReports.UI.XRTableCell()
-        Me.XrTableRow65 = New DevExpress.XtraReports.UI.XRTableRow()
-        Me.XrTableCell291 = New DevExpress.XtraReports.UI.XRTableCell()
-        Me.XrTableCell280 = New DevExpress.XtraReports.UI.XRTableCell()
-        Me.XrTableCell281 = New DevExpress.XtraReports.UI.XRTableCell()
-        Me.XrTableCell282 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrPictureBox1 = New DevExpress.XtraReports.UI.XRPictureBox()
         Me.XrTable2 = New DevExpress.XtraReports.UI.XRTable()
         Me.XrTableRow6 = New DevExpress.XtraReports.UI.XRTableRow()
@@ -73,13 +63,13 @@ Partial Public Class xtraMedicalCheckUp
         Me.XrTableCell23 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell24 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrCheckBox2 = New DevExpress.XtraReports.UI.XRCheckBox()
-        Me.XrCheckBox1 = New DevExpress.XtraReports.UI.XRCheckBox()
+        Me.XrCheckBox1 = New DevExpress.XtraReports.UI.XRLabel()
         Me.XrTableCell48 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableRow9 = New DevExpress.XtraReports.UI.XRTableRow()
         Me.XrTableCell25 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell26 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell27 = New DevExpress.XtraReports.UI.XRTableCell()
-        Me.XrCheckBox3 = New DevExpress.XtraReports.UI.XRCheckBox()
+        Me.XrCheckBox3 = New DevExpress.XtraReports.UI.XRLabel()
         Me.XrCheckBox4 = New DevExpress.XtraReports.UI.XRCheckBox()
         Me.XrTableCell49 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableRow61 = New DevExpress.XtraReports.UI.XRTableRow()
@@ -188,7 +178,7 @@ Partial Public Class xtraMedicalCheckUp
         Me.XrTableCell28 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell29 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell30 = New DevExpress.XtraReports.UI.XRTableCell()
-        Me.XrCheckBox5 = New DevExpress.XtraReports.UI.XRCheckBox()
+        Me.XrCheckBox5 = New DevExpress.XtraReports.UI.XRLabel()
         Me.XrCheckBox6 = New DevExpress.XtraReports.UI.XRCheckBox()
         Me.XrTableCell50 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableRow11 = New DevExpress.XtraReports.UI.XRTableRow()
@@ -197,20 +187,20 @@ Partial Public Class xtraMedicalCheckUp
         Me.XrTableCell33 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell51 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrCheckBox8 = New DevExpress.XtraReports.UI.XRCheckBox()
-        Me.XrCheckBox7 = New DevExpress.XtraReports.UI.XRCheckBox()
+        Me.XrCheckBox7 = New DevExpress.XtraReports.UI.XRLabel()
         Me.XrTableRow12 = New DevExpress.XtraReports.UI.XRTableRow()
         Me.XrTableCell21 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell34 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell35 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell38 = New DevExpress.XtraReports.UI.XRTableCell()
-        Me.XrCheckBox9 = New DevExpress.XtraReports.UI.XRCheckBox()
+        Me.XrCheckBox9 = New DevExpress.XtraReports.UI.XRLabel()
         Me.XrCheckBox10 = New DevExpress.XtraReports.UI.XRCheckBox()
         Me.XrTableRow13 = New DevExpress.XtraReports.UI.XRTableRow()
         Me.XrTableCell40 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell41 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell42 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell46 = New DevExpress.XtraReports.UI.XRTableCell()
-        Me.XrCheckBox11 = New DevExpress.XtraReports.UI.XRCheckBox()
+        Me.XrCheckBox11 = New DevExpress.XtraReports.UI.XRLabel()
         Me.XrCheckBox12 = New DevExpress.XtraReports.UI.XRCheckBox()
         Me.XrTableRow14 = New DevExpress.XtraReports.UI.XRTableRow()
         Me.XrTableCell52 = New DevExpress.XtraReports.UI.XRTableCell()
@@ -253,42 +243,39 @@ Partial Public Class xtraMedicalCheckUp
         Me.XrTableCell64 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell65 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell66 = New DevExpress.XtraReports.UI.XRTableCell()
+        Me.XrTableRow4 = New DevExpress.XtraReports.UI.XRTableRow()
+        Me.XrTableCell289 = New DevExpress.XtraReports.UI.XRTableCell()
+        Me.XrTableCell10 = New DevExpress.XtraReports.UI.XRTableCell()
+        Me.XrTableCell11 = New DevExpress.XtraReports.UI.XRTableCell()
+        Me.XrTableCell12 = New DevExpress.XtraReports.UI.XRTableCell()
+        Me.XrTableRow65 = New DevExpress.XtraReports.UI.XRTableRow()
+        Me.XrTableCell291 = New DevExpress.XtraReports.UI.XRTableCell()
+        Me.XrTableCell280 = New DevExpress.XtraReports.UI.XRTableCell()
+        Me.XrTableCell281 = New DevExpress.XtraReports.UI.XRTableCell()
+        Me.XrTableCell282 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.GroupHeader1 = New DevExpress.XtraReports.UI.GroupHeaderBand()
-        Me.XrTable4 = New DevExpress.XtraReports.UI.XRTable()
-        Me.XrTableRow62 = New DevExpress.XtraReports.UI.XRTableRow()
-        Me.XrTableCell274 = New DevExpress.XtraReports.UI.XRTableCell()
-        Me.lblTANGGAL = New DevExpress.XtraReports.UI.XRTableCell()
-        Me.XrTableRow63 = New DevExpress.XtraReports.UI.XRTableRow()
-        Me.XrTableCell275 = New DevExpress.XtraReports.UI.XRTableCell()
-        Me.XrTableCell276 = New DevExpress.XtraReports.UI.XRTableCell()
-        Me.XrPictureBox3 = New DevExpress.XtraReports.UI.XRPictureBox()
-        Me.XrPictureBox5 = New DevExpress.XtraReports.UI.XRPictureBox()
         Me.XrTable6 = New DevExpress.XtraReports.UI.XRTable()
         Me.XrTableRow48 = New DevExpress.XtraReports.UI.XRTableRow()
         Me.XrTableCell226 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell228 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell229 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell230 = New DevExpress.XtraReports.UI.XRTableCell()
-        Me.XrCheckBox63 = New DevExpress.XtraReports.UI.XRCheckBox()
-        Me.XrCheckBox64 = New DevExpress.XtraReports.UI.XRCheckBox()
+        Me.XrCheckBox63 = New DevExpress.XtraReports.UI.XRLabel()
+        Me.XrCheckBox64 = New DevExpress.XtraReports.UI.XRLabel()
         Me.XrTableRow49 = New DevExpress.XtraReports.UI.XRTableRow()
         Me.XrTableCell235 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell237 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell238 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell239 = New DevExpress.XtraReports.UI.XRTableCell()
-        Me.XrCheckBox65 = New DevExpress.XtraReports.UI.XRCheckBox()
-        Me.XrCheckBox66 = New DevExpress.XtraReports.UI.XRCheckBox()
+        Me.XrCheckBox65 = New DevExpress.XtraReports.UI.XRLabel()
+        Me.XrCheckBox66 = New DevExpress.XtraReports.UI.XRLabel()
         Me.XrTableRow50 = New DevExpress.XtraReports.UI.XRTableRow()
         Me.XrTableCell244 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell246 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell247 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell248 = New DevExpress.XtraReports.UI.XRTableCell()
-        Me.XrCheckBox67 = New DevExpress.XtraReports.UI.XRCheckBox()
-        Me.XrCheckBox68 = New DevExpress.XtraReports.UI.XRCheckBox()
-        Me.XrTableRow23 = New DevExpress.XtraReports.UI.XRTableRow()
-        Me.XrTableCell87 = New DevExpress.XtraReports.UI.XRTableCell()
-        Me.XrTableRow24 = New DevExpress.XtraReports.UI.XRTableRow()
-        Me.XrTableCell126 = New DevExpress.XtraReports.UI.XRTableCell()
+        Me.XrCheckBox67 = New DevExpress.XtraReports.UI.XRLabel()
+        Me.XrCheckBox68 = New DevExpress.XtraReports.UI.XRLabel()
         Me.XrTable5 = New DevExpress.XtraReports.UI.XRTable()
         Me.XrTableRow68 = New DevExpress.XtraReports.UI.XRTableRow()
         Me.XrTableCell316 = New DevExpress.XtraReports.UI.XRTableCell()
@@ -313,36 +300,36 @@ Partial Public Class xtraMedicalCheckUp
         Me.XrTableCell328 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell88 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell95 = New DevExpress.XtraReports.UI.XRTableCell()
-        Me.XrCheckBox51 = New DevExpress.XtraReports.UI.XRCheckBox()
-        Me.XrCheckBox52 = New DevExpress.XtraReports.UI.XRCheckBox()
+        Me.XrCheckBox51 = New DevExpress.XtraReports.UI.XRLabel()
+        Me.XrCheckBox52 = New DevExpress.XtraReports.UI.XRLabel()
         Me.XrTableCell179 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell190 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell200 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell329 = New DevExpress.XtraReports.UI.XRTableCell()
-        Me.XrCheckBox57 = New DevExpress.XtraReports.UI.XRCheckBox()
-        Me.XrCheckBox58 = New DevExpress.XtraReports.UI.XRCheckBox()
+        Me.XrCheckBox57 = New DevExpress.XtraReports.UI.XRLabel()
+        Me.XrCheckBox58 = New DevExpress.XtraReports.UI.XRLabel()
         Me.XrTableRow73 = New DevExpress.XtraReports.UI.XRTableRow()
         Me.XrTableCell330 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell331 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell332 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell89 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell97 = New DevExpress.XtraReports.UI.XRTableCell()
-        Me.XrCheckBox53 = New DevExpress.XtraReports.UI.XRCheckBox()
-        Me.XrCheckBox54 = New DevExpress.XtraReports.UI.XRCheckBox()
+        Me.XrCheckBox53 = New DevExpress.XtraReports.UI.XRLabel()
+        Me.XrCheckBox54 = New DevExpress.XtraReports.UI.XRLabel()
         Me.XrTableCell180 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell191 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell207 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell333 = New DevExpress.XtraReports.UI.XRTableCell()
-        Me.XrCheckBox59 = New DevExpress.XtraReports.UI.XRCheckBox()
-        Me.XrCheckBox60 = New DevExpress.XtraReports.UI.XRCheckBox()
+        Me.XrCheckBox59 = New DevExpress.XtraReports.UI.XRLabel()
+        Me.XrCheckBox60 = New DevExpress.XtraReports.UI.XRLabel()
         Me.XrTableRow19 = New DevExpress.XtraReports.UI.XRTableRow()
         Me.XrTableCell67 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell76 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell77 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell90 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell98 = New DevExpress.XtraReports.UI.XRTableCell()
-        Me.XrCheckBox55 = New DevExpress.XtraReports.UI.XRCheckBox()
-        Me.XrCheckBox56 = New DevExpress.XtraReports.UI.XRCheckBox()
+        Me.XrCheckBox55 = New DevExpress.XtraReports.UI.XRLabel()
+        Me.XrCheckBox56 = New DevExpress.XtraReports.UI.XRLabel()
         Me.XrTableCell181 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell198 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell208 = New DevExpress.XtraReports.UI.XRTableCell()
@@ -357,16 +344,16 @@ Partial Public Class xtraMedicalCheckUp
         Me.XrTableCell199 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell209 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell83 = New DevExpress.XtraReports.UI.XRTableCell()
-        Me.XrCheckBox61 = New DevExpress.XtraReports.UI.XRCheckBox()
-        Me.XrCheckBox62 = New DevExpress.XtraReports.UI.XRCheckBox()
+        Me.XrCheckBox61 = New DevExpress.XtraReports.UI.XRLabel()
+        Me.XrCheckBox62 = New DevExpress.XtraReports.UI.XRLabel()
         Me.XrTable3 = New DevExpress.XtraReports.UI.XRTable()
         Me.XrTableRow21 = New DevExpress.XtraReports.UI.XRTableRow()
         Me.XrTableCell68 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell69 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell71 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell102 = New DevExpress.XtraReports.UI.XRTableCell()
-        Me.XrCheckBox69 = New DevExpress.XtraReports.UI.XRCheckBox()
-        Me.XrCheckBox70 = New DevExpress.XtraReports.UI.XRCheckBox()
+        Me.XrCheckBox69 = New DevExpress.XtraReports.UI.XRLabel()
+        Me.XrCheckBox70 = New DevExpress.XtraReports.UI.XRLabel()
         Me.XrTableRow25 = New DevExpress.XtraReports.UI.XRTableRow()
         Me.XrTableCell73 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell74 = New DevExpress.XtraReports.UI.XRTableCell()
@@ -377,15 +364,18 @@ Partial Public Class xtraMedicalCheckUp
         Me.XrTableCell91 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell92 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell104 = New DevExpress.XtraReports.UI.XRTableCell()
-        Me.XrCheckBox71 = New DevExpress.XtraReports.UI.XRCheckBox()
-        Me.XrCheckBox72 = New DevExpress.XtraReports.UI.XRCheckBox()
+        Me.XrCheckBox71 = New DevExpress.XtraReports.UI.XRLabel()
+        Me.XrCheckBox72 = New DevExpress.XtraReports.UI.XRLabel()
         Me.XrTableRow27 = New DevExpress.XtraReports.UI.XRTableRow()
         Me.XrTableCell99 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell100 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell101 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell105 = New DevExpress.XtraReports.UI.XRTableCell()
-        Me.XrCheckBox73 = New DevExpress.XtraReports.UI.XRCheckBox()
-        Me.XrCheckBox74 = New DevExpress.XtraReports.UI.XRCheckBox()
+        Me.XrCheckBox73 = New DevExpress.XtraReports.UI.XRLabel()
+        Me.XrCheckBox74 = New DevExpress.XtraReports.UI.XRLabel()
+        Me.XrPictureBox2 = New DevExpress.XtraReports.UI.XRPictureBox()
+        Me.SubBand1 = New DevExpress.XtraReports.UI.SubBand()
+        Me.XrTable7 = New DevExpress.XtraReports.UI.XRTable()
         Me.XrTableRow28 = New DevExpress.XtraReports.UI.XRTableRow()
         Me.XrTableCell106 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell107 = New DevExpress.XtraReports.UI.XRTableCell()
@@ -396,71 +386,71 @@ Partial Public Class xtraMedicalCheckUp
         Me.XrTableCell221 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell225 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell227 = New DevExpress.XtraReports.UI.XRTableCell()
-        Me.XrCheckBox75 = New DevExpress.XtraReports.UI.XRCheckBox()
-        Me.XrCheckBox76 = New DevExpress.XtraReports.UI.XRCheckBox()
+        Me.XrCheckBox75 = New DevExpress.XtraReports.UI.XRLabel()
+        Me.XrCheckBox76 = New DevExpress.XtraReports.UI.XRLabel()
         Me.XrTableRow47 = New DevExpress.XtraReports.UI.XRTableRow()
         Me.XrTableCell231 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell232 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell233 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell234 = New DevExpress.XtraReports.UI.XRTableCell()
-        Me.XrCheckBox77 = New DevExpress.XtraReports.UI.XRCheckBox()
-        Me.XrCheckBox78 = New DevExpress.XtraReports.UI.XRCheckBox()
+        Me.XrCheckBox77 = New DevExpress.XtraReports.UI.XRLabel()
+        Me.XrCheckBox78 = New DevExpress.XtraReports.UI.XRLabel()
         Me.XrTableRow51 = New DevExpress.XtraReports.UI.XRTableRow()
         Me.XrTableCell236 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell240 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell241 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell242 = New DevExpress.XtraReports.UI.XRTableCell()
-        Me.XrCheckBox79 = New DevExpress.XtraReports.UI.XRCheckBox()
-        Me.XrCheckBox80 = New DevExpress.XtraReports.UI.XRCheckBox()
+        Me.XrCheckBox79 = New DevExpress.XtraReports.UI.XRLabel()
+        Me.XrCheckBox80 = New DevExpress.XtraReports.UI.XRLabel()
         Me.XrTableRow52 = New DevExpress.XtraReports.UI.XRTableRow()
         Me.XrTableCell243 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell245 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell249 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell250 = New DevExpress.XtraReports.UI.XRTableCell()
-        Me.XrCheckBox81 = New DevExpress.XtraReports.UI.XRCheckBox()
-        Me.XrCheckBox82 = New DevExpress.XtraReports.UI.XRCheckBox()
+        Me.XrCheckBox81 = New DevExpress.XtraReports.UI.XRLabel()
+        Me.XrCheckBox82 = New DevExpress.XtraReports.UI.XRLabel()
         Me.XrTableRow53 = New DevExpress.XtraReports.UI.XRTableRow()
         Me.XrTableCell251 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell252 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell253 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell254 = New DevExpress.XtraReports.UI.XRTableCell()
-        Me.XrCheckBox83 = New DevExpress.XtraReports.UI.XRCheckBox()
-        Me.XrCheckBox84 = New DevExpress.XtraReports.UI.XRCheckBox()
+        Me.XrCheckBox83 = New DevExpress.XtraReports.UI.XRLabel()
+        Me.XrCheckBox84 = New DevExpress.XtraReports.UI.XRLabel()
         Me.XrTableRow29 = New DevExpress.XtraReports.UI.XRTableRow()
         Me.XrTableCell110 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell111 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell112 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell113 = New DevExpress.XtraReports.UI.XRTableCell()
-        Me.XrCheckBox85 = New DevExpress.XtraReports.UI.XRCheckBox()
-        Me.XrCheckBox86 = New DevExpress.XtraReports.UI.XRCheckBox()
+        Me.XrCheckBox85 = New DevExpress.XtraReports.UI.XRLabel()
+        Me.XrCheckBox86 = New DevExpress.XtraReports.UI.XRLabel()
         Me.XrTableRow30 = New DevExpress.XtraReports.UI.XRTableRow()
         Me.XrTableCell114 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell115 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell116 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell117 = New DevExpress.XtraReports.UI.XRTableCell()
-        Me.XrCheckBox87 = New DevExpress.XtraReports.UI.XRCheckBox()
-        Me.XrCheckBox88 = New DevExpress.XtraReports.UI.XRCheckBox()
+        Me.XrCheckBox87 = New DevExpress.XtraReports.UI.XRLabel()
+        Me.XrCheckBox88 = New DevExpress.XtraReports.UI.XRLabel()
         Me.XrTableRow31 = New DevExpress.XtraReports.UI.XRTableRow()
         Me.XrTableCell118 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell119 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell120 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell121 = New DevExpress.XtraReports.UI.XRTableCell()
-        Me.XrCheckBox89 = New DevExpress.XtraReports.UI.XRCheckBox()
-        Me.XrCheckBox90 = New DevExpress.XtraReports.UI.XRCheckBox()
+        Me.XrCheckBox89 = New DevExpress.XtraReports.UI.XRLabel()
+        Me.XrCheckBox90 = New DevExpress.XtraReports.UI.XRLabel()
         Me.XrTableRow54 = New DevExpress.XtraReports.UI.XRTableRow()
         Me.XrTableCell255 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell256 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell257 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell258 = New DevExpress.XtraReports.UI.XRTableCell()
-        Me.XrCheckBox91 = New DevExpress.XtraReports.UI.XRCheckBox()
-        Me.XrCheckBox92 = New DevExpress.XtraReports.UI.XRCheckBox()
+        Me.XrCheckBox91 = New DevExpress.XtraReports.UI.XRLabel()
+        Me.XrCheckBox92 = New DevExpress.XtraReports.UI.XRLabel()
         Me.XrTableRow32 = New DevExpress.XtraReports.UI.XRTableRow()
         Me.XrTableCell122 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell123 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell124 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell125 = New DevExpress.XtraReports.UI.XRTableCell()
-        Me.XrCheckBox93 = New DevExpress.XtraReports.UI.XRCheckBox()
-        Me.XrCheckBox94 = New DevExpress.XtraReports.UI.XRCheckBox()
+        Me.XrCheckBox93 = New DevExpress.XtraReports.UI.XRLabel()
+        Me.XrCheckBox94 = New DevExpress.XtraReports.UI.XRLabel()
         Me.XrTableRow34 = New DevExpress.XtraReports.UI.XRTableRow()
         Me.XrTableCell54 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableRow35 = New DevExpress.XtraReports.UI.XRTableRow()
@@ -485,7 +475,7 @@ Partial Public Class xtraMedicalCheckUp
         Me.XrTableCell137 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrCheckBox18 = New DevExpress.XtraReports.UI.XRCheckBox()
         Me.XrCheckBox17 = New DevExpress.XtraReports.UI.XRCheckBox()
-        Me.XrCheckBox16 = New DevExpress.XtraReports.UI.XRCheckBox()
+        Me.XrCheckBox16 = New DevExpress.XtraReports.UI.XRLabel()
         Me.XrTableRow39 = New DevExpress.XtraReports.UI.XRTableRow()
         Me.XrTableCell142 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableCell143 = New DevExpress.XtraReports.UI.XRTableCell()
@@ -497,7 +487,7 @@ Partial Public Class xtraMedicalCheckUp
         Me.XrTableCell260 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrCheckBox97 = New DevExpress.XtraReports.UI.XRCheckBox()
         Me.XrCheckBox96 = New DevExpress.XtraReports.UI.XRCheckBox()
-        Me.XrCheckBox95 = New DevExpress.XtraReports.UI.XRCheckBox()
+        Me.XrCheckBox95 = New DevExpress.XtraReports.UI.XRLabel()
         Me.XrTableRow56 = New DevExpress.XtraReports.UI.XRTableRow()
         Me.XrTableCell261 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableRow58 = New DevExpress.XtraReports.UI.XRTableRow()
@@ -506,7 +496,20 @@ Partial Public Class xtraMedicalCheckUp
         Me.XrTableCell263 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.XrTableRow60 = New DevExpress.XtraReports.UI.XRTableRow()
         Me.XrTableCell264 = New DevExpress.XtraReports.UI.XRTableCell()
-        Me.XrPictureBox2 = New DevExpress.XtraReports.UI.XRPictureBox()
+        Me.XrTable4 = New DevExpress.XtraReports.UI.XRTable()
+        Me.XrTableRow62 = New DevExpress.XtraReports.UI.XRTableRow()
+        Me.XrTableCell274 = New DevExpress.XtraReports.UI.XRTableCell()
+        Me.lblTANGGAL = New DevExpress.XtraReports.UI.XRTableCell()
+        Me.XrTableRow63 = New DevExpress.XtraReports.UI.XRTableRow()
+        Me.XrTableCell275 = New DevExpress.XtraReports.UI.XRTableCell()
+        Me.XrTableCell276 = New DevExpress.XtraReports.UI.XRTableCell()
+        Me.XrPictureBox3 = New DevExpress.XtraReports.UI.XRPictureBox()
+        Me.XrPictureBox5 = New DevExpress.XtraReports.UI.XRPictureBox()
+        Me.lblNamaDokter = New DevExpress.XtraReports.UI.XRLabel()
+        Me.XrTableRow23 = New DevExpress.XtraReports.UI.XRTableRow()
+        Me.XrTableCell87 = New DevExpress.XtraReports.UI.XRTableCell()
+        Me.XrTableRow24 = New DevExpress.XtraReports.UI.XRTableRow()
+        Me.XrTableCell126 = New DevExpress.XtraReports.UI.XRTableCell()
         Me.sBB = New DevExpress.XtraReports.UI.CalculatedField()
         Me.sBMI = New DevExpress.XtraReports.UI.CalculatedField()
         Me.sTB = New DevExpress.XtraReports.UI.CalculatedField()
@@ -515,14 +518,16 @@ Partial Public Class xtraMedicalCheckUp
         Me.sS = New DevExpress.XtraReports.UI.CalculatedField()
         Me.sR = New DevExpress.XtraReports.UI.CalculatedField()
         Me.sTanggalLahir = New DevExpress.XtraReports.UI.CalculatedField()
+        Me.sNamaPasien = New DevExpress.XtraReports.UI.CalculatedField()
         Me.bindingSource = New System.Windows.Forms.BindingSource(Me.components)
         Me.sDataS = New DevExpress.XtraReports.UI.CalculatedField()
         CType(Me.XrTable1, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.XrTable2, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Me.XrTable4, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.XrTable6, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.XrTable5, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.XrTable3, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.XrTable7, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.XrTable4, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.bindingSource, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me, System.ComponentModel.ISupportInitialize).BeginInit()
         '
@@ -556,19 +561,19 @@ Partial Public Class xtraMedicalCheckUp
         '
         'ReportHeader
         '
-        Me.ReportHeader.Controls.AddRange(New DevExpress.XtraReports.UI.XRControl() {Me.XrLabel2, Me.XrTable1, Me.XrPictureBox1})
-        Me.ReportHeader.HeightF = 132.2606!
+        Me.ReportHeader.Controls.AddRange(New DevExpress.XtraReports.UI.XRControl() {Me.XrLabel2, Me.XrTable1, Me.XrPictureBox1, Me.XrTable2})
+        Me.ReportHeader.HeightF = 672.2621!
         Me.ReportHeader.Name = "ReportHeader"
         '
         'XrLabel2
         '
         Me.XrLabel2.Borders = CType(((DevExpress.XtraPrinting.BorderSide.Left Or DevExpress.XtraPrinting.BorderSide.Top) _
             Or DevExpress.XtraPrinting.BorderSide.Right), DevExpress.XtraPrinting.BorderSide)
-        Me.XrLabel2.Font = New System.Drawing.Font("Arial", 12.0!, System.Drawing.FontStyle.Bold)
-        Me.XrLabel2.LocationFloat = New DevExpress.Utils.PointFloat(0!, 109.8215!)
+        Me.XrLabel2.Font = New System.Drawing.Font("Times New Roman", 12.0!, System.Drawing.FontStyle.Bold)
+        Me.XrLabel2.LocationFloat = New DevExpress.Utils.PointFloat(0!, 99.823!)
         Me.XrLabel2.Name = "XrLabel2"
         Me.XrLabel2.Padding = New DevExpress.XtraPrinting.PaddingInfo(2, 2, 0, 0, 100.0!)
-        Me.XrLabel2.SizeF = New System.Drawing.SizeF(788.0!, 22.43908!)
+        Me.XrLabel2.SizeF = New System.Drawing.SizeF(789.0001!, 22.43907!)
         Me.XrLabel2.StylePriority.UseBorders = False
         Me.XrLabel2.StylePriority.UseFont = False
         Me.XrLabel2.StylePriority.UseTextAlignment = False
@@ -577,12 +582,11 @@ Partial Public Class xtraMedicalCheckUp
         '
         'XrTable1
         '
-        Me.XrTable1.Font = New System.Drawing.Font("Arial", 10.0!)
-        Me.XrTable1.LocationFloat = New DevExpress.Utils.PointFloat(0!, 0!)
+        Me.XrTable1.Font = New System.Drawing.Font("Times New Roman", 10.0!)
+        Me.XrTable1.LocationFloat = New DevExpress.Utils.PointFloat(416.7818!, 0!)
         Me.XrTable1.Name = "XrTable1"
-        Me.XrTable1.Rows.AddRange(New DevExpress.XtraReports.UI.XRTableRow() {Me.XrTableRow1, Me.XrTableRow2, Me.XrTableRow3, Me.XrTableRow4, Me.XrTableRow5, Me.XrTableRow65})
-        Me.XrTable1.SizeF = New System.Drawing.SizeF(788.0!, 109.8215!)
-        Me.XrTable1.StylePriority.UseFont = False
+        Me.XrTable1.Rows.AddRange(New DevExpress.XtraReports.UI.XRTableRow() {Me.XrTableRow1, Me.XrTableRow2, Me.XrTableRow3, Me.XrTableRow5})
+        Me.XrTable1.SizeF = New System.Drawing.SizeF(372.2184!, 99.823!)
         Me.XrTable1.StylePriority.UseTextAlignment = False
         Me.XrTable1.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleLeft
         '
@@ -601,21 +605,23 @@ Partial Public Class xtraMedicalCheckUp
         Me.XrTableCell286.BorderWidth = 1.0!
         Me.XrTableCell286.Name = "XrTableCell286"
         Me.XrTableCell286.Padding = New DevExpress.XtraPrinting.PaddingInfo(10, 0, 0, 0, 100.0!)
-        Me.XrTableCell286.RowSpan = 6
+        Me.XrTableCell286.RowSpan = 4
+        Me.XrTableCell286.StylePriority.UseBorderColor = False
         Me.XrTableCell286.StylePriority.UseBorders = False
         Me.XrTableCell286.StylePriority.UseBorderWidth = False
         Me.XrTableCell286.StylePriority.UsePadding = False
-        Me.XrTableCell286.Weight = 4.9228521289639R
+        Me.XrTableCell286.Weight = 0.034695937814781252R
         '
         'XrTableCell1
         '
         Me.XrTableCell1.Borders = DevExpress.XtraPrinting.BorderSide.Top
         Me.XrTableCell1.Name = "XrTableCell1"
         Me.XrTableCell1.Padding = New DevExpress.XtraPrinting.PaddingInfo(10, 0, 0, 0, 100.0!)
+        Me.XrTableCell1.StylePriority.UseBorderColor = False
         Me.XrTableCell1.StylePriority.UseBorders = False
         Me.XrTableCell1.StylePriority.UsePadding = False
-        Me.XrTableCell1.Text = "Nama Pasien"
-        Me.XrTableCell1.Weight = 2.31711577741873R
+        Me.XrTableCell1.Text = "No. RM"
+        Me.XrTableCell1.Weight = 1.8420381709110967R
         '
         'XrTableCell2
         '
@@ -623,17 +629,18 @@ Partial Public Class xtraMedicalCheckUp
         Me.XrTableCell2.Name = "XrTableCell2"
         Me.XrTableCell2.StylePriority.UseBorders = False
         Me.XrTableCell2.StylePriority.UseTextAlignment = False
-        Me.XrTableCell2.Text = ":"
+        Me.XrTableCell2.Text = ": "
         Me.XrTableCell2.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter
-        Me.XrTableCell2.Weight = 0.0574588344193693R
+        Me.XrTableCell2.Weight = 0.8820500586092529R
         '
         'XrTableCell3
         '
         Me.XrTableCell3.Borders = CType((DevExpress.XtraPrinting.BorderSide.Top Or DevExpress.XtraPrinting.BorderSide.Right), DevExpress.XtraPrinting.BorderSide)
-        Me.XrTableCell3.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("Text", Nothing, "NAMAPASIEN")})
+        Me.XrTableCell3.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("Text", Nothing, "KDCUSTOMER")})
         Me.XrTableCell3.Name = "XrTableCell3"
+        Me.XrTableCell3.StylePriority.UseBorderColor = False
         Me.XrTableCell3.StylePriority.UseBorders = False
-        Me.XrTableCell3.Weight = 4.12057283910054R
+        Me.XrTableCell3.Weight = 3.3122961274679494R
         '
         'XrTableRow2
         '
@@ -649,7 +656,7 @@ Partial Public Class xtraMedicalCheckUp
         Me.XrTableCell287.StylePriority.UseBorders = False
         Me.XrTableCell287.StylePriority.UsePadding = False
         Me.XrTableCell287.Text = "XrTableCell287"
-        Me.XrTableCell287.Weight = 4.9228521289639R
+        Me.XrTableCell287.Weight = 0.034695882540400846R
         '
         'XrTableCell4
         '
@@ -658,24 +665,25 @@ Partial Public Class xtraMedicalCheckUp
         Me.XrTableCell4.Padding = New DevExpress.XtraPrinting.PaddingInfo(10, 0, 0, 0, 100.0!)
         Me.XrTableCell4.StylePriority.UseBorders = False
         Me.XrTableCell4.StylePriority.UsePadding = False
-        Me.XrTableCell4.Text = "Nomor Rekam Medis"
-        Me.XrTableCell4.Weight = 2.31711577741873R
+        Me.XrTableCell4.Text = "Nama"
+        Me.XrTableCell4.Weight = 1.8420382261854771R
         '
         'XrTableCell5
         '
         Me.XrTableCell5.Name = "XrTableCell5"
         Me.XrTableCell5.StylePriority.UseTextAlignment = False
-        Me.XrTableCell5.Text = ":"
+        Me.XrTableCell5.Text = ": "
         Me.XrTableCell5.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter
-        Me.XrTableCell5.Weight = 0.0574588344193693R
+        Me.XrTableCell5.Weight = 0.8820500586092529R
         '
         'XrTableCell6
         '
         Me.XrTableCell6.Borders = DevExpress.XtraPrinting.BorderSide.Right
-        Me.XrTableCell6.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("Text", Nothing, "KDCUSTOMER")})
+        Me.XrTableCell6.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("Text", Nothing, "sNamaPasien")})
+        Me.XrTableCell6.Font = New System.Drawing.Font("Times New Roman", 10.0!, System.Drawing.FontStyle.Bold)
         Me.XrTableCell6.Name = "XrTableCell6"
         Me.XrTableCell6.StylePriority.UseBorders = False
-        Me.XrTableCell6.Weight = 4.12057283910054R
+        Me.XrTableCell6.Weight = 3.3122961274679494R
         '
         'XrTableRow3
         '
@@ -691,7 +699,7 @@ Partial Public Class xtraMedicalCheckUp
         Me.XrTableCell288.StylePriority.UseBorders = False
         Me.XrTableCell288.StylePriority.UsePadding = False
         Me.XrTableCell288.Text = "XrTableCell288"
-        Me.XrTableCell288.Weight = 4.9228521289639R
+        Me.XrTableCell288.Weight = 0.034695937814781252R
         '
         'XrTableCell7
         '
@@ -700,16 +708,16 @@ Partial Public Class xtraMedicalCheckUp
         Me.XrTableCell7.Padding = New DevExpress.XtraPrinting.PaddingInfo(10, 0, 0, 0, 100.0!)
         Me.XrTableCell7.StylePriority.UseBorders = False
         Me.XrTableCell7.StylePriority.UsePadding = False
-        Me.XrTableCell7.Text = "Tanggal Lahir"
-        Me.XrTableCell7.Weight = 2.31711577741873R
+        Me.XrTableCell7.Text = "Tgl. Lahir"
+        Me.XrTableCell7.Weight = 1.8420381709110967R
         '
         'XrTableCell8
         '
         Me.XrTableCell8.Name = "XrTableCell8"
         Me.XrTableCell8.StylePriority.UseTextAlignment = False
-        Me.XrTableCell8.Text = ":"
+        Me.XrTableCell8.Text = ": "
         Me.XrTableCell8.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter
-        Me.XrTableCell8.Weight = 0.0574588344193693R
+        Me.XrTableCell8.Weight = 0.8820500586092529R
         '
         'XrTableCell9
         '
@@ -717,49 +725,7 @@ Partial Public Class xtraMedicalCheckUp
         Me.XrTableCell9.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("Text", Nothing, "sTanggalLahir")})
         Me.XrTableCell9.Name = "XrTableCell9"
         Me.XrTableCell9.StylePriority.UseBorders = False
-        Me.XrTableCell9.Weight = 4.12057283910054R
-        '
-        'XrTableRow4
-        '
-        Me.XrTableRow4.Cells.AddRange(New DevExpress.XtraReports.UI.XRTableCell() {Me.XrTableCell289, Me.XrTableCell10, Me.XrTableCell11, Me.XrTableCell12})
-        Me.XrTableRow4.Name = "XrTableRow4"
-        Me.XrTableRow4.Weight = 1.0R
-        '
-        'XrTableCell289
-        '
-        Me.XrTableCell289.Borders = DevExpress.XtraPrinting.BorderSide.Left
-        Me.XrTableCell289.Name = "XrTableCell289"
-        Me.XrTableCell289.Padding = New DevExpress.XtraPrinting.PaddingInfo(10, 0, 0, 0, 100.0!)
-        Me.XrTableCell289.StylePriority.UseBorders = False
-        Me.XrTableCell289.StylePriority.UsePadding = False
-        Me.XrTableCell289.Text = "XrTableCell289"
-        Me.XrTableCell289.Weight = 4.9228521289639R
-        '
-        'XrTableCell10
-        '
-        Me.XrTableCell10.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrTableCell10.Name = "XrTableCell10"
-        Me.XrTableCell10.Padding = New DevExpress.XtraPrinting.PaddingInfo(10, 0, 0, 0, 100.0!)
-        Me.XrTableCell10.StylePriority.UseBorders = False
-        Me.XrTableCell10.StylePriority.UsePadding = False
-        Me.XrTableCell10.Text = "Jenis kelamin"
-        Me.XrTableCell10.Weight = 2.31711577741873R
-        '
-        'XrTableCell11
-        '
-        Me.XrTableCell11.Name = "XrTableCell11"
-        Me.XrTableCell11.StylePriority.UseTextAlignment = False
-        Me.XrTableCell11.Text = ":"
-        Me.XrTableCell11.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter
-        Me.XrTableCell11.Weight = 0.0574588344193693R
-        '
-        'XrTableCell12
-        '
-        Me.XrTableCell12.Borders = DevExpress.XtraPrinting.BorderSide.Right
-        Me.XrTableCell12.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("Text", Nothing, "MemoEdit39")})
-        Me.XrTableCell12.Name = "XrTableCell12"
-        Me.XrTableCell12.StylePriority.UseBorders = False
-        Me.XrTableCell12.Weight = 4.12057283910054R
+        Me.XrTableCell9.Weight = 3.3122961274679494R
         '
         'XrTableRow5
         '
@@ -775,7 +741,7 @@ Partial Public Class xtraMedicalCheckUp
         Me.XrTableCell290.StylePriority.UseBorders = False
         Me.XrTableCell290.StylePriority.UsePadding = False
         Me.XrTableCell290.Text = "XrTableCell290"
-        Me.XrTableCell290.Weight = 4.9228521289639R
+        Me.XrTableCell290.Weight = 0.034695937814781252R
         '
         'XrTableCell13
         '
@@ -784,82 +750,39 @@ Partial Public Class xtraMedicalCheckUp
         Me.XrTableCell13.Padding = New DevExpress.XtraPrinting.PaddingInfo(10, 0, 0, 0, 100.0!)
         Me.XrTableCell13.StylePriority.UseBorders = False
         Me.XrTableCell13.StylePriority.UsePadding = False
-        Me.XrTableCell13.Text = "Tanggal Pemeriksaan"
-        Me.XrTableCell13.Weight = 2.31711577741873R
+        Me.XrTableCell13.Text = "Tgl. Pemeriksaan"
+        Me.XrTableCell13.Weight = 1.8420381709110967R
         '
         'XrTableCell14
         '
         Me.XrTableCell14.Name = "XrTableCell14"
         Me.XrTableCell14.StylePriority.UseTextAlignment = False
-        Me.XrTableCell14.Text = ":"
+        Me.XrTableCell14.Text = ": "
         Me.XrTableCell14.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter
-        Me.XrTableCell14.Weight = 0.0574588344193693R
+        Me.XrTableCell14.Weight = 0.8820500586092529R
         '
         'XrTableCell15
         '
         Me.XrTableCell15.Borders = DevExpress.XtraPrinting.BorderSide.Right
-        Me.XrTableCell15.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("Text", Nothing, "DATE", "{0:dd/MM/yyyy}")})
+        Me.XrTableCell15.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("Text", Nothing, "DATE", "{0:d MMMM yyyy}")})
         Me.XrTableCell15.Name = "XrTableCell15"
         Me.XrTableCell15.StylePriority.UseBorders = False
-        Me.XrTableCell15.Weight = 4.12057283910054R
-        '
-        'XrTableRow65
-        '
-        Me.XrTableRow65.Cells.AddRange(New DevExpress.XtraReports.UI.XRTableCell() {Me.XrTableCell291, Me.XrTableCell280, Me.XrTableCell281, Me.XrTableCell282})
-        Me.XrTableRow65.Name = "XrTableRow65"
-        Me.XrTableRow65.Weight = 1.0R
-        '
-        'XrTableCell291
-        '
-        Me.XrTableCell291.Borders = DevExpress.XtraPrinting.BorderSide.Left
-        Me.XrTableCell291.Name = "XrTableCell291"
-        Me.XrTableCell291.Padding = New DevExpress.XtraPrinting.PaddingInfo(10, 0, 0, 0, 100.0!)
-        Me.XrTableCell291.StylePriority.UseBorders = False
-        Me.XrTableCell291.StylePriority.UsePadding = False
-        Me.XrTableCell291.Text = "XrTableCell291"
-        Me.XrTableCell291.Weight = 4.9228521289639R
-        '
-        'XrTableCell280
-        '
-        Me.XrTableCell280.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrTableCell280.Name = "XrTableCell280"
-        Me.XrTableCell280.Padding = New DevExpress.XtraPrinting.PaddingInfo(10, 0, 0, 0, 100.0!)
-        Me.XrTableCell280.StylePriority.UseBorders = False
-        Me.XrTableCell280.StylePriority.UsePadding = False
-        Me.XrTableCell280.Text = "Dokter"
-        Me.XrTableCell280.Weight = 2.31711577741873R
-        '
-        'XrTableCell281
-        '
-        Me.XrTableCell281.Name = "XrTableCell281"
-        Me.XrTableCell281.StylePriority.UseTextAlignment = False
-        Me.XrTableCell281.Text = ":"
-        Me.XrTableCell281.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter
-        Me.XrTableCell281.Weight = 0.0574588344193693R
-        '
-        'XrTableCell282
-        '
-        Me.XrTableCell282.Borders = DevExpress.XtraPrinting.BorderSide.Right
-        Me.XrTableCell282.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("Text", Nothing, "NAMADOKTER")})
-        Me.XrTableCell282.Name = "XrTableCell282"
-        Me.XrTableCell282.StylePriority.UseBorders = False
-        Me.XrTableCell282.Text = "XrTableCell282"
-        Me.XrTableCell282.Weight = 4.12057283910054R
+        Me.XrTableCell15.Weight = 3.3122961274679494R
         '
         'XrPictureBox1
         '
-        Me.XrPictureBox1.Borders = DevExpress.XtraPrinting.BorderSide.None
+        Me.XrPictureBox1.Borders = CType((DevExpress.XtraPrinting.BorderSide.Left Or DevExpress.XtraPrinting.BorderSide.Top), DevExpress.XtraPrinting.BorderSide)
         Me.XrPictureBox1.Image = CType(resources.GetObject("XrPictureBox1.Image"), System.Drawing.Image)
-        Me.XrPictureBox1.LocationFloat = New DevExpress.Utils.PointFloat(3.203879!, 4.998546!)
+        Me.XrPictureBox1.LocationFloat = New DevExpress.Utils.PointFloat(0.0001387163!, 0!)
         Me.XrPictureBox1.Name = "XrPictureBox1"
-        Me.XrPictureBox1.SizeF = New System.Drawing.SizeF(336.541!, 94.82299!)
+        Me.XrPictureBox1.Padding = New DevExpress.XtraPrinting.PaddingInfo(6, 6, 6, 6, 100.0!)
+        Me.XrPictureBox1.SizeF = New System.Drawing.SizeF(416.7816!, 99.82153!)
         Me.XrPictureBox1.Sizing = DevExpress.XtraPrinting.ImageSizeMode.StretchImage
-        Me.XrPictureBox1.StylePriority.UseBorders = False
         '
         'XrTable2
         '
-        Me.XrTable2.Font = New System.Drawing.Font("Arial", 10.0!)
-        Me.XrTable2.LocationFloat = New DevExpress.Utils.PointFloat(0!, 0!)
+        Me.XrTable2.Font = New System.Drawing.Font("Times New Roman", 10.0!)
+        Me.XrTable2.LocationFloat = New DevExpress.Utils.PointFloat(0.0002288818!, 122.2621!)
         Me.XrTable2.Name = "XrTable2"
         Me.XrTable2.Rows.AddRange(New DevExpress.XtraReports.UI.XRTableRow() {Me.XrTableRow6, Me.XrTableRow7, Me.XrTableRow8, Me.XrTableRow9, Me.XrTableRow61, Me.XrTableRow40, Me.XrTableRow41, Me.XrTableRow42, Me.XrTableRow43, Me.XrTableRow44, Me.XrTableRow45, Me.XrTableRow10, Me.XrTableRow11, Me.XrTableRow12, Me.XrTableRow13, Me.XrTableRow14, Me.XrTableRow64, Me.XrTableRow46, Me.XrTableRow15, Me.XrTableRow16, Me.XrTableRow17, Me.XrTableRow18})
         Me.XrTable2.SizeF = New System.Drawing.SizeF(789.0!, 550.0!)
@@ -878,7 +801,7 @@ Partial Public Class xtraMedicalCheckUp
         'XrTableCell16
         '
         Me.XrTableCell16.Borders = CType((DevExpress.XtraPrinting.BorderSide.Left Or DevExpress.XtraPrinting.BorderSide.Top), DevExpress.XtraPrinting.BorderSide)
-        Me.XrTableCell16.Font = New System.Drawing.Font("Arial", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.XrTableCell16.Font = New System.Drawing.Font("Times New Roman", 10.0!, System.Drawing.FontStyle.Bold)
         Me.XrTableCell16.Name = "XrTableCell16"
         Me.XrTableCell16.Padding = New DevExpress.XtraPrinting.PaddingInfo(5, 0, 0, 0, 100.0!)
         Me.XrTableCell16.StylePriority.UseBorders = False
@@ -960,19 +883,19 @@ Partial Public Class xtraMedicalCheckUp
         '
         'XrCheckBox2
         '
-        Me.XrCheckBox2.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit2")})
         Me.XrCheckBox2.LocationFloat = New DevExpress.Utils.PointFloat(99.99998!, 0!)
         Me.XrCheckBox2.Name = "XrCheckBox2"
         Me.XrCheckBox2.SizeF = New System.Drawing.SizeF(54.54544!, 25.0!)
         Me.XrCheckBox2.Text = "Ada"
+        Me.XrCheckBox2.Visible = False
         '
         'XrCheckBox1
         '
-        Me.XrCheckBox1.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit1")})
         Me.XrCheckBox1.LocationFloat = New DevExpress.Utils.PointFloat(0!, 0!)
         Me.XrCheckBox1.Name = "XrCheckBox1"
         Me.XrCheckBox1.SizeF = New System.Drawing.SizeF(99.99998!, 25.0!)
-        Me.XrCheckBox1.Text = "Tidak Ada /"
+        Me.XrCheckBox1.Tag = "CheckEdit1|CheckEdit2|Tidak Ada|Ada :"
+        Me.XrCheckBox1.Text = "Tidak Ada"
         '
         'XrTableCell48
         '
@@ -1013,19 +936,19 @@ Partial Public Class xtraMedicalCheckUp
         '
         'XrCheckBox3
         '
-        Me.XrCheckBox3.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit3")})
         Me.XrCheckBox3.LocationFloat = New DevExpress.Utils.PointFloat(0!, 0!)
         Me.XrCheckBox3.Name = "XrCheckBox3"
         Me.XrCheckBox3.SizeF = New System.Drawing.SizeF(99.99998!, 25.0!)
-        Me.XrCheckBox3.Text = "Tidak Ada /"
+        Me.XrCheckBox3.Tag = "CheckEdit3|CheckEdit4|Tidak Ada|Ada"
+        Me.XrCheckBox3.Text = "Tidak Ada"
         '
         'XrCheckBox4
         '
-        Me.XrCheckBox4.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit4")})
         Me.XrCheckBox4.LocationFloat = New DevExpress.Utils.PointFloat(99.99998!, 0.000007629395!)
         Me.XrCheckBox4.Name = "XrCheckBox4"
         Me.XrCheckBox4.SizeF = New System.Drawing.SizeF(54.54544!, 25.0!)
         Me.XrCheckBox4.Text = "Ada"
+        Me.XrCheckBox4.Visible = False
         '
         'XrTableCell49
         '
@@ -1056,7 +979,7 @@ Partial Public Class xtraMedicalCheckUp
         Me.XrTableCell266.Name = "XrTableCell266"
         Me.XrTableCell266.StylePriority.UseBorders = False
         Me.XrTableCell266.StylePriority.UseTextAlignment = False
-        Me.XrTableCell266.Text = "Ya  /"
+        Me.XrTableCell266.Text = "Ya"
         Me.XrTableCell266.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter
         Me.XrTableCell266.Weight = 0.726721093332697R
         '
@@ -1083,7 +1006,7 @@ Partial Public Class xtraMedicalCheckUp
         Me.XrTableCell269.Name = "XrTableCell269"
         Me.XrTableCell269.StylePriority.UseBorders = False
         Me.XrTableCell269.StylePriority.UseTextAlignment = False
-        Me.XrTableCell269.Text = "Ya  /"
+        Me.XrTableCell269.Text = "Ya"
         Me.XrTableCell269.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter
         Me.XrTableCell269.Weight = 1.23302055916017R
         '
@@ -1109,7 +1032,7 @@ Partial Public Class xtraMedicalCheckUp
         Me.XrTableCell272.Borders = DevExpress.XtraPrinting.BorderSide.Top
         Me.XrTableCell272.Name = "XrTableCell272"
         Me.XrTableCell272.StylePriority.UseBorders = False
-        Me.XrTableCell272.Text = "Ya  /"
+        Me.XrTableCell272.Text = "Ya"
         Me.XrTableCell272.Weight = 0.943642827638123R
         '
         'XrTableCell273
@@ -1897,27 +1820,27 @@ Partial Public Class xtraMedicalCheckUp
         Me.XrTableCell30.Controls.AddRange(New DevExpress.XtraReports.UI.XRControl() {Me.XrCheckBox5, Me.XrCheckBox6})
         Me.XrTableCell30.Name = "XrTableCell30"
         Me.XrTableCell30.Text = "XrTableCell30"
-        Me.XrTableCell30.Weight = 3.03230425970032R
+        Me.XrTableCell30.Weight = 6.2573037135894136R
         '
         'XrCheckBox5
         '
         Me.XrCheckBox5.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox5.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit5")})
         Me.XrCheckBox5.LocationFloat = New DevExpress.Utils.PointFloat(0.1269684!, 2.000039!)
         Me.XrCheckBox5.Name = "XrCheckBox5"
         Me.XrCheckBox5.SizeF = New System.Drawing.SizeF(89.99995!, 23.0!)
         Me.XrCheckBox5.StylePriority.UseBorders = False
-        Me.XrCheckBox5.Text = "Tidak Ada /"
+        Me.XrCheckBox5.Tag = "CheckEdit5|CheckEdit6|Tidak Ada|Ada :"
+        Me.XrCheckBox5.Text = "Tidak Ada"
         '
         'XrCheckBox6
         '
         Me.XrCheckBox6.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox6.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit6")})
-        Me.XrCheckBox6.LocationFloat = New DevExpress.Utils.PointFloat(90.12692!, 2.000031!)
+        Me.XrCheckBox6.LocationFloat = New DevExpress.Utils.PointFloat(99.73409!, 2.000139!)
         Me.XrCheckBox6.Name = "XrCheckBox6"
         Me.XrCheckBox6.SizeF = New System.Drawing.SizeF(50.45984!, 22.99997!)
         Me.XrCheckBox6.StylePriority.UseBorders = False
         Me.XrCheckBox6.Text = "Ada :"
+        Me.XrCheckBox6.Visible = False
         '
         'XrTableCell50
         '
@@ -1925,7 +1848,7 @@ Partial Public Class xtraMedicalCheckUp
         Me.XrTableCell50.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("Text", Nothing, "MemoEdit4")})
         Me.XrTableCell50.Name = "XrTableCell50"
         Me.XrTableCell50.StylePriority.UseBorders = False
-        Me.XrTableCell50.Weight = 9.4657921441418R
+        Me.XrTableCell50.Weight = 6.2407926902527056R
         '
         'XrTableRow11
         '
@@ -1967,22 +1890,22 @@ Partial Public Class xtraMedicalCheckUp
         'XrCheckBox8
         '
         Me.XrCheckBox8.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox8.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit8")})
         Me.XrCheckBox8.LocationFloat = New DevExpress.Utils.PointFloat(40.45983!, 0!)
         Me.XrCheckBox8.Name = "XrCheckBox8"
         Me.XrCheckBox8.SizeF = New System.Drawing.SizeF(100.0!, 25.00001!)
         Me.XrCheckBox8.StylePriority.UseBorders = False
         Me.XrCheckBox8.Text = "Tidak"
+        Me.XrCheckBox8.Visible = False
         '
         'XrCheckBox7
         '
         Me.XrCheckBox7.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox7.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit7")})
         Me.XrCheckBox7.LocationFloat = New DevExpress.Utils.PointFloat(0!, 0.0001068115!)
         Me.XrCheckBox7.Name = "XrCheckBox7"
         Me.XrCheckBox7.SizeF = New System.Drawing.SizeF(40.45981!, 24.99989!)
         Me.XrCheckBox7.StylePriority.UseBorders = False
-        Me.XrCheckBox7.Text = "Ya /"
+        Me.XrCheckBox7.Tag = "CheckEdit7|CheckEdit8|Ya|Tidak"
+        Me.XrCheckBox7.Text = "Ya"
         '
         'XrTableRow12
         '
@@ -2022,22 +1945,22 @@ Partial Public Class xtraMedicalCheckUp
         'XrCheckBox9
         '
         Me.XrCheckBox9.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox9.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit9")})
         Me.XrCheckBox9.LocationFloat = New DevExpress.Utils.PointFloat(0!, 0.0001155969!)
         Me.XrCheckBox9.Name = "XrCheckBox9"
         Me.XrCheckBox9.SizeF = New System.Drawing.SizeF(40.45981!, 24.99989!)
         Me.XrCheckBox9.StylePriority.UseBorders = False
-        Me.XrCheckBox9.Text = "Ya /"
+        Me.XrCheckBox9.Tag = "CheckEdit9|CheckEdit10|Ya|Tidak"
+        Me.XrCheckBox9.Text = "Ya"
         '
         'XrCheckBox10
         '
         Me.XrCheckBox10.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox10.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit10")})
         Me.XrCheckBox10.LocationFloat = New DevExpress.Utils.PointFloat(40.45989!, 0!)
         Me.XrCheckBox10.Name = "XrCheckBox10"
         Me.XrCheckBox10.SizeF = New System.Drawing.SizeF(100.0!, 25.00001!)
         Me.XrCheckBox10.StylePriority.UseBorders = False
         Me.XrCheckBox10.Text = "Tidak"
+        Me.XrCheckBox10.Visible = False
         '
         'XrTableRow13
         '
@@ -2077,22 +2000,22 @@ Partial Public Class xtraMedicalCheckUp
         'XrCheckBox11
         '
         Me.XrCheckBox11.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox11.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit11")})
         Me.XrCheckBox11.LocationFloat = New DevExpress.Utils.PointFloat(0.00005779844!, 0!)
         Me.XrCheckBox11.Name = "XrCheckBox11"
         Me.XrCheckBox11.SizeF = New System.Drawing.SizeF(40.45981!, 24.99989!)
         Me.XrCheckBox11.StylePriority.UseBorders = False
-        Me.XrCheckBox11.Text = "Ya /"
+        Me.XrCheckBox11.Tag = "CheckEdit11|CheckEdit12|Ya|Tidak"
+        Me.XrCheckBox11.Text = "Ya"
         '
         'XrCheckBox12
         '
         Me.XrCheckBox12.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox12.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit12")})
         Me.XrCheckBox12.LocationFloat = New DevExpress.Utils.PointFloat(40.45995!, 0!)
         Me.XrCheckBox12.Name = "XrCheckBox12"
         Me.XrCheckBox12.SizeF = New System.Drawing.SizeF(100.0!, 25.00001!)
         Me.XrCheckBox12.StylePriority.UseBorders = False
         Me.XrCheckBox12.Text = "Tidak"
+        Me.XrCheckBox12.Visible = False
         '
         'XrTableRow14
         '
@@ -2105,7 +2028,7 @@ Partial Public Class xtraMedicalCheckUp
         Me.XrTableCell52.Borders = CType((((DevExpress.XtraPrinting.BorderSide.Left Or DevExpress.XtraPrinting.BorderSide.Top) _
             Or DevExpress.XtraPrinting.BorderSide.Right) _
             Or DevExpress.XtraPrinting.BorderSide.Bottom), DevExpress.XtraPrinting.BorderSide)
-        Me.XrTableCell52.Font = New System.Drawing.Font("Arial", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.XrTableCell52.Font = New System.Drawing.Font("Times New Roman", 10.0!, System.Drawing.FontStyle.Bold)
         Me.XrTableCell52.Name = "XrTableCell52"
         Me.XrTableCell52.Padding = New DevExpress.XtraPrinting.PaddingInfo(5, 0, 0, 0, 100.0!)
         Me.XrTableCell52.StylePriority.UseBorders = False
@@ -2244,9 +2167,9 @@ Partial Public Class xtraMedicalCheckUp
         '
         Me.XrCheckBox14.Borders = DevExpress.XtraPrinting.BorderSide.None
         Me.XrCheckBox14.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit14")})
-        Me.XrCheckBox14.LocationFloat = New DevExpress.Utils.PointFloat(99.99994!, 0!)
+        Me.XrCheckBox14.LocationFloat = New DevExpress.Utils.PointFloat(112.8185!, 0!)
         Me.XrCheckBox14.Name = "XrCheckBox14"
-        Me.XrCheckBox14.SizeF = New System.Drawing.SizeF(100.0!, 25.00001!)
+        Me.XrCheckBox14.SizeF = New System.Drawing.SizeF(73.40698!, 25.0!)
         Me.XrCheckBox14.StylePriority.UseBorders = False
         Me.XrCheckBox14.Text = "Normal"
         '
@@ -2396,81 +2319,105 @@ Partial Public Class xtraMedicalCheckUp
         Me.XrTableCell66.StylePriority.UseBorders = False
         Me.XrTableCell66.Weight = 5.50602104845168R
         '
+        'XrTableRow4
+        '
+        Me.XrTableRow4.Cells.AddRange(New DevExpress.XtraReports.UI.XRTableCell() {Me.XrTableCell289, Me.XrTableCell10, Me.XrTableCell11, Me.XrTableCell12})
+        Me.XrTableRow4.Name = "XrTableRow4"
+        Me.XrTableRow4.Weight = 1.0R
+        '
+        'XrTableCell289
+        '
+        Me.XrTableCell289.Borders = DevExpress.XtraPrinting.BorderSide.Left
+        Me.XrTableCell289.Name = "XrTableCell289"
+        Me.XrTableCell289.Padding = New DevExpress.XtraPrinting.PaddingInfo(10, 0, 0, 0, 100.0!)
+        Me.XrTableCell289.StylePriority.UseBorders = False
+        Me.XrTableCell289.StylePriority.UsePadding = False
+        Me.XrTableCell289.Text = "XrTableCell289"
+        Me.XrTableCell289.Weight = 4.9228521289639R
+        '
+        'XrTableCell10
+        '
+        Me.XrTableCell10.Borders = DevExpress.XtraPrinting.BorderSide.None
+        Me.XrTableCell10.Name = "XrTableCell10"
+        Me.XrTableCell10.Padding = New DevExpress.XtraPrinting.PaddingInfo(10, 0, 0, 0, 100.0!)
+        Me.XrTableCell10.StylePriority.UseBorders = False
+        Me.XrTableCell10.StylePriority.UsePadding = False
+        Me.XrTableCell10.Text = "Jenis kelamin"
+        Me.XrTableCell10.Weight = 2.31711577741873R
+        '
+        'XrTableCell11
+        '
+        Me.XrTableCell11.Name = "XrTableCell11"
+        Me.XrTableCell11.StylePriority.UseTextAlignment = False
+        Me.XrTableCell11.Text = ": "
+        Me.XrTableCell11.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter
+        Me.XrTableCell11.Weight = 0.057458834419369297R
+        '
+        'XrTableCell12
+        '
+        Me.XrTableCell12.Borders = DevExpress.XtraPrinting.BorderSide.Right
+        Me.XrTableCell12.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("Text", Nothing, "MemoEdit39")})
+        Me.XrTableCell12.Name = "XrTableCell12"
+        Me.XrTableCell12.StylePriority.UseBorders = False
+        Me.XrTableCell12.Weight = 4.12057283910054R
+        '
+        'XrTableRow65
+        '
+        Me.XrTableRow65.Cells.AddRange(New DevExpress.XtraReports.UI.XRTableCell() {Me.XrTableCell291, Me.XrTableCell280, Me.XrTableCell281, Me.XrTableCell282})
+        Me.XrTableRow65.Name = "XrTableRow65"
+        Me.XrTableRow65.Weight = 1.0R
+        '
+        'XrTableCell291
+        '
+        Me.XrTableCell291.Borders = DevExpress.XtraPrinting.BorderSide.Left
+        Me.XrTableCell291.Name = "XrTableCell291"
+        Me.XrTableCell291.Padding = New DevExpress.XtraPrinting.PaddingInfo(10, 0, 0, 0, 100.0!)
+        Me.XrTableCell291.StylePriority.UseBorders = False
+        Me.XrTableCell291.StylePriority.UsePadding = False
+        Me.XrTableCell291.Text = "XrTableCell291"
+        Me.XrTableCell291.Weight = 4.9228521289639R
+        '
+        'XrTableCell280
+        '
+        Me.XrTableCell280.Borders = DevExpress.XtraPrinting.BorderSide.None
+        Me.XrTableCell280.Name = "XrTableCell280"
+        Me.XrTableCell280.Padding = New DevExpress.XtraPrinting.PaddingInfo(10, 0, 0, 0, 100.0!)
+        Me.XrTableCell280.StylePriority.UseBorders = False
+        Me.XrTableCell280.StylePriority.UsePadding = False
+        Me.XrTableCell280.Text = "Dokter"
+        Me.XrTableCell280.Weight = 2.31711577741873R
+        '
+        'XrTableCell281
+        '
+        Me.XrTableCell281.Name = "XrTableCell281"
+        Me.XrTableCell281.StylePriority.UseTextAlignment = False
+        Me.XrTableCell281.Text = ":"
+        Me.XrTableCell281.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter
+        Me.XrTableCell281.Weight = 0.057458834419369297R
+        '
+        'XrTableCell282
+        '
+        Me.XrTableCell282.Borders = DevExpress.XtraPrinting.BorderSide.Right
+        Me.XrTableCell282.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("Text", Nothing, "NAMADOKTER")})
+        Me.XrTableCell282.Name = "XrTableCell282"
+        Me.XrTableCell282.StylePriority.UseBorders = False
+        Me.XrTableCell282.Text = "XrTableCell282"
+        Me.XrTableCell282.Weight = 4.12057283910054R
+        '
         'GroupHeader1
         '
-        Me.GroupHeader1.Controls.AddRange(New DevExpress.XtraReports.UI.XRControl() {Me.XrTable4, Me.XrPictureBox3, Me.XrPictureBox5, Me.XrTable6, Me.XrTable5, Me.XrTable3, Me.XrTable2, Me.XrPictureBox2})
-        Me.GroupHeader1.HeightF = 1741.444!
+        Me.GroupHeader1.Controls.AddRange(New DevExpress.XtraReports.UI.XRControl() {Me.XrTable6, Me.XrTable5, Me.XrTable3, Me.XrPictureBox2})
+        Me.GroupHeader1.HeightF = 375.0!
         Me.GroupHeader1.Name = "GroupHeader1"
-        '
-        'XrTable4
-        '
-        Me.XrTable4.Font = New System.Drawing.Font("Arial", 10.0!)
-        Me.XrTable4.LocationFloat = New DevExpress.Utils.PointFloat(0!, 1550.0!)
-        Me.XrTable4.Name = "XrTable4"
-        Me.XrTable4.Rows.AddRange(New DevExpress.XtraReports.UI.XRTableRow() {Me.XrTableRow62, Me.XrTableRow63})
-        Me.XrTable4.SizeF = New System.Drawing.SizeF(787.9999!, 36.51965!)
-        Me.XrTable4.StylePriority.UseFont = False
-        Me.XrTable4.StylePriority.UseTextAlignment = False
-        Me.XrTable4.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter
-        '
-        'XrTableRow62
-        '
-        Me.XrTableRow62.Cells.AddRange(New DevExpress.XtraReports.UI.XRTableCell() {Me.XrTableCell274, Me.lblTANGGAL})
-        Me.XrTableRow62.Name = "XrTableRow62"
-        Me.XrTableRow62.Weight = 1.0R
-        '
-        'XrTableCell274
-        '
-        Me.XrTableCell274.Name = "XrTableCell274"
-        Me.XrTableCell274.Weight = 1.38050033817671R
-        '
-        'lblTANGGAL
-        '
-        Me.lblTANGGAL.Name = "lblTANGGAL"
-        Me.lblTANGGAL.Weight = 1.50195919540433R
-        '
-        'XrTableRow63
-        '
-        Me.XrTableRow63.Cells.AddRange(New DevExpress.XtraReports.UI.XRTableCell() {Me.XrTableCell275, Me.XrTableCell276})
-        Me.XrTableRow63.Name = "XrTableRow63"
-        Me.XrTableRow63.Weight = 1.0R
-        '
-        'XrTableCell275
-        '
-        Me.XrTableCell275.Name = "XrTableCell275"
-        Me.XrTableCell275.Weight = 1.38050033817671R
-        '
-        'XrTableCell276
-        '
-        Me.XrTableCell276.Name = "XrTableCell276"
-        Me.XrTableCell276.Text = "Dokter Penanggung Jawab Pelayanan,"
-        Me.XrTableCell276.Weight = 1.50195919540433R
-        '
-        'XrPictureBox3
-        '
-        Me.XrPictureBox3.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrPictureBox3.LocationFloat = New DevExpress.Utils.PointFloat(531.3949!, 1586.52!)
-        Me.XrPictureBox3.Name = "XrPictureBox3"
-        Me.XrPictureBox3.SizeF = New System.Drawing.SizeF(115.3621!, 90.4659!)
-        Me.XrPictureBox3.Sizing = DevExpress.XtraPrinting.ImageSizeMode.StretchImage
-        Me.XrPictureBox3.StylePriority.UseBorders = False
-        '
-        'XrPictureBox5
-        '
-        Me.XrPictureBox5.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrPictureBox5.LocationFloat = New DevExpress.Utils.PointFloat(377.3979!, 1676.986!)
-        Me.XrPictureBox5.Name = "XrPictureBox5"
-        Me.XrPictureBox5.SizeF = New System.Drawing.SizeF(410.6018!, 64.45825!)
-        Me.XrPictureBox5.Sizing = DevExpress.XtraPrinting.ImageSizeMode.StretchImage
-        Me.XrPictureBox5.StylePriority.UseBorders = False
+        Me.GroupHeader1.SubBands.AddRange(New DevExpress.XtraReports.UI.SubBand() {Me.SubBand1})
         '
         'XrTable6
         '
-        Me.XrTable6.Font = New System.Drawing.Font("Arial", 10.0!)
-        Me.XrTable6.LocationFloat = New DevExpress.Utils.PointFloat(0!, 749.9999!)
+        Me.XrTable6.Font = New System.Drawing.Font("Times New Roman", 10.0!)
+        Me.XrTable6.LocationFloat = New DevExpress.Utils.PointFloat(0!, 199.9999!)
         Me.XrTable6.Name = "XrTable6"
-        Me.XrTable6.Rows.AddRange(New DevExpress.XtraReports.UI.XRTableRow() {Me.XrTableRow48, Me.XrTableRow49, Me.XrTableRow50, Me.XrTableRow23, Me.XrTableRow24})
-        Me.XrTable6.SizeF = New System.Drawing.SizeF(360.6754!, 125.0!)
+        Me.XrTable6.Rows.AddRange(New DevExpress.XtraReports.UI.XRTableRow() {Me.XrTableRow48, Me.XrTableRow49, Me.XrTableRow50})
+        Me.XrTable6.SizeF = New System.Drawing.SizeF(360.6754!, 75.0!)
         Me.XrTable6.StylePriority.UseFont = False
         Me.XrTable6.StylePriority.UseTextAlignment = False
         Me.XrTable6.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleLeft
@@ -2492,7 +2439,7 @@ Partial Public Class xtraMedicalCheckUp
         '
         'XrTableCell228
         '
-        Me.XrTableCell228.Font = New System.Drawing.Font("Arial", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.XrTableCell228.Font = New System.Drawing.Font("Times New Roman", 10.0!, System.Drawing.FontStyle.Bold)
         Me.XrTableCell228.Name = "XrTableCell228"
         Me.XrTableCell228.StylePriority.UseFont = False
         Me.XrTableCell228.Text = "Telinga"
@@ -2513,22 +2460,22 @@ Partial Public Class xtraMedicalCheckUp
         'XrCheckBox63
         '
         Me.XrCheckBox63.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox63.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit63")})
-        Me.XrCheckBox63.LocationFloat = New DevExpress.Utils.PointFloat(2.083389!, 1.000061!)
+        Me.XrCheckBox63.LocationFloat = New DevExpress.Utils.PointFloat(18.0!, 1.000061!)
         Me.XrCheckBox63.Name = "XrCheckBox63"
         Me.XrCheckBox63.SizeF = New System.Drawing.SizeF(95.8333!, 23.0!)
         Me.XrCheckBox63.StylePriority.UseBorders = False
+        Me.XrCheckBox63.Tag = "CheckEdit63|CheckEdit64"
         Me.XrCheckBox63.Text = "Normal"
         '
         'XrCheckBox64
         '
         Me.XrCheckBox64.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox64.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit64")})
-        Me.XrCheckBox64.LocationFloat = New DevExpress.Utils.PointFloat(97.91666!, 1.000061!)
+        Me.XrCheckBox64.LocationFloat = New DevExpress.Utils.PointFloat(115.0!, 1.000061!)
         Me.XrCheckBox64.Name = "XrCheckBox64"
         Me.XrCheckBox64.SizeF = New System.Drawing.SizeF(111.2928!, 23.0!)
         Me.XrCheckBox64.StylePriority.UseBorders = False
         Me.XrCheckBox64.Text = "Tidak Normal"
+        Me.XrCheckBox64.Visible = False
         '
         'XrTableRow49
         '
@@ -2547,7 +2494,7 @@ Partial Public Class xtraMedicalCheckUp
         '
         'XrTableCell237
         '
-        Me.XrTableCell237.Font = New System.Drawing.Font("Arial", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.XrTableCell237.Font = New System.Drawing.Font("Times New Roman", 10.0!, System.Drawing.FontStyle.Bold)
         Me.XrTableCell237.Name = "XrTableCell237"
         Me.XrTableCell237.StylePriority.UseFont = False
         Me.XrTableCell237.Text = "Hidung"
@@ -2568,22 +2515,22 @@ Partial Public Class xtraMedicalCheckUp
         'XrCheckBox65
         '
         Me.XrCheckBox65.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox65.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit65")})
-        Me.XrCheckBox65.LocationFloat = New DevExpress.Utils.PointFloat(2.083237!, 0!)
+        Me.XrCheckBox65.LocationFloat = New DevExpress.Utils.PointFloat(18.0!, 0!)
         Me.XrCheckBox65.Name = "XrCheckBox65"
         Me.XrCheckBox65.SizeF = New System.Drawing.SizeF(95.83328!, 23.0!)
         Me.XrCheckBox65.StylePriority.UseBorders = False
+        Me.XrCheckBox65.Tag = "CheckEdit65|CheckEdit66"
         Me.XrCheckBox65.Text = "Normal"
         '
         'XrCheckBox66
         '
         Me.XrCheckBox66.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox66.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit66")})
-        Me.XrCheckBox66.LocationFloat = New DevExpress.Utils.PointFloat(97.91652!, 0!)
+        Me.XrCheckBox66.LocationFloat = New DevExpress.Utils.PointFloat(115.0!, 0!)
         Me.XrCheckBox66.Name = "XrCheckBox66"
         Me.XrCheckBox66.SizeF = New System.Drawing.SizeF(111.2927!, 23.0!)
         Me.XrCheckBox66.StylePriority.UseBorders = False
         Me.XrCheckBox66.Text = "Tidak Normal"
+        Me.XrCheckBox66.Visible = False
         '
         'XrTableRow50
         '
@@ -2602,7 +2549,7 @@ Partial Public Class xtraMedicalCheckUp
         '
         'XrTableCell246
         '
-        Me.XrTableCell246.Font = New System.Drawing.Font("Arial", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.XrTableCell246.Font = New System.Drawing.Font("Times New Roman", 10.0!, System.Drawing.FontStyle.Bold)
         Me.XrTableCell246.Name = "XrTableCell246"
         Me.XrTableCell246.StylePriority.UseFont = False
         Me.XrTableCell246.Text = "KGB"
@@ -2623,57 +2570,27 @@ Partial Public Class xtraMedicalCheckUp
         'XrCheckBox67
         '
         Me.XrCheckBox67.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox67.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit93")})
-        Me.XrCheckBox67.LocationFloat = New DevExpress.Utils.PointFloat(2.083237!, 0!)
+        Me.XrCheckBox67.LocationFloat = New DevExpress.Utils.PointFloat(18.0!, 0!)
         Me.XrCheckBox67.Name = "XrCheckBox67"
         Me.XrCheckBox67.SizeF = New System.Drawing.SizeF(95.83328!, 23.00006!)
         Me.XrCheckBox67.StylePriority.UseBorders = False
+        Me.XrCheckBox67.Tag = "CheckEdit93|CheckEdit94"
         Me.XrCheckBox67.Text = "Normal"
         '
         'XrCheckBox68
         '
         Me.XrCheckBox68.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox68.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit94")})
-        Me.XrCheckBox68.LocationFloat = New DevExpress.Utils.PointFloat(97.91652!, 0!)
+        Me.XrCheckBox68.LocationFloat = New DevExpress.Utils.PointFloat(115.0!, 0!)
         Me.XrCheckBox68.Name = "XrCheckBox68"
         Me.XrCheckBox68.SizeF = New System.Drawing.SizeF(111.2927!, 23.00006!)
         Me.XrCheckBox68.StylePriority.UseBorders = False
         Me.XrCheckBox68.Text = "Tidak Normal"
-        '
-        'XrTableRow23
-        '
-        Me.XrTableRow23.Cells.AddRange(New DevExpress.XtraReports.UI.XRTableCell() {Me.XrTableCell87})
-        Me.XrTableRow23.Name = "XrTableRow23"
-        Me.XrTableRow23.Weight = 1.0R
-        '
-        'XrTableCell87
-        '
-        Me.XrTableCell87.Borders = DevExpress.XtraPrinting.BorderSide.Left
-        Me.XrTableCell87.Name = "XrTableCell87"
-        Me.XrTableCell87.Padding = New DevExpress.XtraPrinting.PaddingInfo(20, 0, 0, 0, 100.0!)
-        Me.XrTableCell87.StylePriority.UseBorders = False
-        Me.XrTableCell87.StylePriority.UsePadding = False
-        Me.XrTableCell87.Weight = 7.10675512821351R
-        '
-        'XrTableRow24
-        '
-        Me.XrTableRow24.Cells.AddRange(New DevExpress.XtraReports.UI.XRTableCell() {Me.XrTableCell126})
-        Me.XrTableRow24.Name = "XrTableRow24"
-        Me.XrTableRow24.Weight = 1.0R
-        '
-        'XrTableCell126
-        '
-        Me.XrTableCell126.Borders = DevExpress.XtraPrinting.BorderSide.Left
-        Me.XrTableCell126.Name = "XrTableCell126"
-        Me.XrTableCell126.Padding = New DevExpress.XtraPrinting.PaddingInfo(20, 0, 0, 0, 100.0!)
-        Me.XrTableCell126.StylePriority.UseBorders = False
-        Me.XrTableCell126.StylePriority.UsePadding = False
-        Me.XrTableCell126.Weight = 7.10675512821351R
+        Me.XrCheckBox68.Visible = False
         '
         'XrTable5
         '
-        Me.XrTable5.Font = New System.Drawing.Font("Arial", 10.0!)
-        Me.XrTable5.LocationFloat = New DevExpress.Utils.PointFloat(0!, 550.0!)
+        Me.XrTable5.Font = New System.Drawing.Font("Times New Roman", 10.0!)
+        Me.XrTable5.LocationFloat = New DevExpress.Utils.PointFloat(0!, 0!)
         Me.XrTable5.Name = "XrTable5"
         Me.XrTable5.Rows.AddRange(New DevExpress.XtraReports.UI.XRTableRow() {Me.XrTableRow68, Me.XrTableRow69, Me.XrTableRow70, Me.XrTableRow22, Me.XrTableRow72, Me.XrTableRow73, Me.XrTableRow19, Me.XrTableRow20})
         Me.XrTable5.SizeF = New System.Drawing.SizeF(789.0001!, 200.0!)
@@ -2690,7 +2607,7 @@ Partial Public Class xtraMedicalCheckUp
         'XrTableCell316
         '
         Me.XrTableCell316.Borders = CType((DevExpress.XtraPrinting.BorderSide.Left Or DevExpress.XtraPrinting.BorderSide.Right), DevExpress.XtraPrinting.BorderSide)
-        Me.XrTableCell316.Font = New System.Drawing.Font("Arial", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.XrTableCell316.Font = New System.Drawing.Font("Times New Roman", 10.0!, System.Drawing.FontStyle.Bold)
         Me.XrTableCell316.Name = "XrTableCell316"
         Me.XrTableCell316.Padding = New DevExpress.XtraPrinting.PaddingInfo(20, 0, 0, 0, 100.0!)
         Me.XrTableCell316.StylePriority.UseBorders = False
@@ -2708,7 +2625,7 @@ Partial Public Class xtraMedicalCheckUp
         'XrTableCell317
         '
         Me.XrTableCell317.Borders = CType((DevExpress.XtraPrinting.BorderSide.Left Or DevExpress.XtraPrinting.BorderSide.Right), DevExpress.XtraPrinting.BorderSide)
-        Me.XrTableCell317.Font = New System.Drawing.Font("Arial", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.XrTableCell317.Font = New System.Drawing.Font("Times New Roman", 10.0!, System.Drawing.FontStyle.Bold)
         Me.XrTableCell317.Name = "XrTableCell317"
         Me.XrTableCell317.Padding = New DevExpress.XtraPrinting.PaddingInfo(20, 0, 0, 0, 100.0!)
         Me.XrTableCell317.StylePriority.UseBorders = False
@@ -2726,7 +2643,7 @@ Partial Public Class xtraMedicalCheckUp
         'XrTableCell318
         '
         Me.XrTableCell318.Borders = DevExpress.XtraPrinting.BorderSide.Left
-        Me.XrTableCell318.Font = New System.Drawing.Font("Arial", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.XrTableCell318.Font = New System.Drawing.Font("Times New Roman", 10.0!, System.Drawing.FontStyle.Bold)
         Me.XrTableCell318.Name = "XrTableCell318"
         Me.XrTableCell318.Padding = New DevExpress.XtraPrinting.PaddingInfo(20, 0, 0, 0, 100.0!)
         Me.XrTableCell318.StylePriority.UseBorders = False
@@ -2737,7 +2654,7 @@ Partial Public Class xtraMedicalCheckUp
         '
         'XrTableCell319
         '
-        Me.XrTableCell319.Font = New System.Drawing.Font("Arial", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.XrTableCell319.Font = New System.Drawing.Font("Times New Roman", 10.0!, System.Drawing.FontStyle.Bold)
         Me.XrTableCell319.Name = "XrTableCell319"
         Me.XrTableCell319.StylePriority.UseFont = False
         Me.XrTableCell319.Text = "Kepala"
@@ -2774,7 +2691,7 @@ Partial Public Class xtraMedicalCheckUp
         '
         'XrTableCell218
         '
-        Me.XrTableCell218.Font = New System.Drawing.Font("Arial", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.XrTableCell218.Font = New System.Drawing.Font("Times New Roman", 10.0!, System.Drawing.FontStyle.Bold)
         Me.XrTableCell218.Name = "XrTableCell218"
         Me.XrTableCell218.StylePriority.UseFont = False
         Me.XrTableCell218.Text = "Mata"
@@ -2788,14 +2705,14 @@ Partial Public Class xtraMedicalCheckUp
         '
         'XrTableCell220
         '
-        Me.XrTableCell220.Font = New System.Drawing.Font("Arial", 10.0!)
+        Me.XrTableCell220.Font = New System.Drawing.Font("Times New Roman", 10.0!)
         Me.XrTableCell220.Name = "XrTableCell220"
         Me.XrTableCell220.StylePriority.UseFont = False
         Me.XrTableCell220.Weight = 4.14060654487973R
         '
         'XrTableCell222
         '
-        Me.XrTableCell222.Font = New System.Drawing.Font("Arial", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.XrTableCell222.Font = New System.Drawing.Font("Times New Roman", 10.0!, System.Drawing.FontStyle.Bold)
         Me.XrTableCell222.Name = "XrTableCell222"
         Me.XrTableCell222.StylePriority.UseFont = False
         Me.XrTableCell222.Text = "Rongga Mulut"
@@ -2856,22 +2773,22 @@ Partial Public Class xtraMedicalCheckUp
         'XrCheckBox51
         '
         Me.XrCheckBox51.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox51.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit51")})
-        Me.XrCheckBox51.LocationFloat = New DevExpress.Utils.PointFloat(2.083389!, 1.0!)
+        Me.XrCheckBox51.LocationFloat = New DevExpress.Utils.PointFloat(18.0!, 1.0!)
         Me.XrCheckBox51.Name = "XrCheckBox51"
         Me.XrCheckBox51.SizeF = New System.Drawing.SizeF(95.83336!, 23.0!)
         Me.XrCheckBox51.StylePriority.UseBorders = False
+        Me.XrCheckBox51.Tag = "CheckEdit51|CheckEdit54"
         Me.XrCheckBox51.Text = "Normal"
         '
         'XrCheckBox52
         '
         Me.XrCheckBox52.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox52.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit54")})
-        Me.XrCheckBox52.LocationFloat = New DevExpress.Utils.PointFloat(97.91672!, 1.0!)
+        Me.XrCheckBox52.LocationFloat = New DevExpress.Utils.PointFloat(115.0!, 1.0!)
         Me.XrCheckBox52.Name = "XrCheckBox52"
         Me.XrCheckBox52.SizeF = New System.Drawing.SizeF(112.2234!, 23.0!)
         Me.XrCheckBox52.StylePriority.UseBorders = False
         Me.XrCheckBox52.Text = "Tidak Normal"
+        Me.XrCheckBox52.Visible = False
         '
         'XrTableCell179
         '
@@ -2902,22 +2819,22 @@ Partial Public Class xtraMedicalCheckUp
         'XrCheckBox57
         '
         Me.XrCheckBox57.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox57.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit57")})
-        Me.XrCheckBox57.LocationFloat = New DevExpress.Utils.PointFloat(4.972164!, 1.000038!)
+        Me.XrCheckBox57.LocationFloat = New DevExpress.Utils.PointFloat(18.0!, 1.000038!)
         Me.XrCheckBox57.Name = "XrCheckBox57"
         Me.XrCheckBox57.SizeF = New System.Drawing.SizeF(95.83!, 23.0!)
         Me.XrCheckBox57.StylePriority.UseBorders = False
+        Me.XrCheckBox57.Tag = "CheckEdit57|CheckEdit60"
         Me.XrCheckBox57.Text = "Normal"
         '
         'XrCheckBox58
         '
         Me.XrCheckBox58.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox58.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit60")})
-        Me.XrCheckBox58.LocationFloat = New DevExpress.Utils.PointFloat(123.9871!, 1.000061!)
+        Me.XrCheckBox58.LocationFloat = New DevExpress.Utils.PointFloat(115.0!, 1.000061!)
         Me.XrCheckBox58.Name = "XrCheckBox58"
         Me.XrCheckBox58.SizeF = New System.Drawing.SizeF(165.5963!, 23.0!)
         Me.XrCheckBox58.StylePriority.UseBorders = False
         Me.XrCheckBox58.Text = "Tidak Normal"
+        Me.XrCheckBox58.Visible = False
         '
         'XrTableRow73
         '
@@ -2961,22 +2878,22 @@ Partial Public Class xtraMedicalCheckUp
         'XrCheckBox53
         '
         Me.XrCheckBox53.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox53.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit52")})
-        Me.XrCheckBox53.LocationFloat = New DevExpress.Utils.PointFloat(2.083313!, 0!)
+        Me.XrCheckBox53.LocationFloat = New DevExpress.Utils.PointFloat(18.0!, 0!)
         Me.XrCheckBox53.Name = "XrCheckBox53"
         Me.XrCheckBox53.SizeF = New System.Drawing.SizeF(95.83334!, 23.0!)
         Me.XrCheckBox53.StylePriority.UseBorders = False
+        Me.XrCheckBox53.Tag = "CheckEdit52|CheckEdit55"
         Me.XrCheckBox53.Text = "Normal"
         '
         'XrCheckBox54
         '
         Me.XrCheckBox54.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox54.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit55")})
-        Me.XrCheckBox54.LocationFloat = New DevExpress.Utils.PointFloat(97.91666!, 0!)
+        Me.XrCheckBox54.LocationFloat = New DevExpress.Utils.PointFloat(115.0!, 0!)
         Me.XrCheckBox54.Name = "XrCheckBox54"
         Me.XrCheckBox54.SizeF = New System.Drawing.SizeF(111.6853!, 23.0!)
         Me.XrCheckBox54.StylePriority.UseBorders = False
         Me.XrCheckBox54.Text = "Tidak Normal"
+        Me.XrCheckBox54.Visible = False
         '
         'XrTableCell180
         '
@@ -3007,22 +2924,22 @@ Partial Public Class xtraMedicalCheckUp
         'XrCheckBox59
         '
         Me.XrCheckBox59.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox59.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit58")})
-        Me.XrCheckBox59.LocationFloat = New DevExpress.Utils.PointFloat(4.972351!, 0!)
+        Me.XrCheckBox59.LocationFloat = New DevExpress.Utils.PointFloat(18.0!, 0!)
         Me.XrCheckBox59.Name = "XrCheckBox59"
         Me.XrCheckBox59.SizeF = New System.Drawing.SizeF(95.82993!, 23.0!)
         Me.XrCheckBox59.StylePriority.UseBorders = False
+        Me.XrCheckBox59.Tag = "CheckEdit58|CheckEdit61"
         Me.XrCheckBox59.Text = "Normal"
         '
         'XrCheckBox60
         '
         Me.XrCheckBox60.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox60.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit61")})
-        Me.XrCheckBox60.LocationFloat = New DevExpress.Utils.PointFloat(123.9872!, 0!)
+        Me.XrCheckBox60.LocationFloat = New DevExpress.Utils.PointFloat(115.0!, 0!)
         Me.XrCheckBox60.Name = "XrCheckBox60"
         Me.XrCheckBox60.SizeF = New System.Drawing.SizeF(165.5964!, 23.0!)
         Me.XrCheckBox60.StylePriority.UseBorders = False
         Me.XrCheckBox60.Text = "Tidak Normal"
+        Me.XrCheckBox60.Visible = False
         '
         'XrTableRow19
         '
@@ -3066,22 +2983,22 @@ Partial Public Class xtraMedicalCheckUp
         'XrCheckBox55
         '
         Me.XrCheckBox55.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox55.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit53")})
-        Me.XrCheckBox55.LocationFloat = New DevExpress.Utils.PointFloat(2.083313!, 0!)
+        Me.XrCheckBox55.LocationFloat = New DevExpress.Utils.PointFloat(18.0!, 0!)
         Me.XrCheckBox55.Name = "XrCheckBox55"
         Me.XrCheckBox55.SizeF = New System.Drawing.SizeF(95.83334!, 23.0!)
         Me.XrCheckBox55.StylePriority.UseBorders = False
+        Me.XrCheckBox55.Tag = "CheckEdit53|CheckEdit56"
         Me.XrCheckBox55.Text = "Normal"
         '
         'XrCheckBox56
         '
         Me.XrCheckBox56.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox56.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit56")})
-        Me.XrCheckBox56.LocationFloat = New DevExpress.Utils.PointFloat(97.91666!, 0!)
+        Me.XrCheckBox56.LocationFloat = New DevExpress.Utils.PointFloat(115.0!, 0!)
         Me.XrCheckBox56.Name = "XrCheckBox56"
         Me.XrCheckBox56.SizeF = New System.Drawing.SizeF(111.2928!, 23.0!)
         Me.XrCheckBox56.StylePriority.UseBorders = False
         Me.XrCheckBox56.Text = "Tidak Normal"
+        Me.XrCheckBox56.Visible = False
         '
         'XrTableCell181
         '
@@ -3173,30 +3090,30 @@ Partial Public Class xtraMedicalCheckUp
         'XrCheckBox61
         '
         Me.XrCheckBox61.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox61.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit59")})
-        Me.XrCheckBox61.LocationFloat = New DevExpress.Utils.PointFloat(4.972351!, 0.00006103516!)
+        Me.XrCheckBox61.LocationFloat = New DevExpress.Utils.PointFloat(18.0!, 0.00006103516!)
         Me.XrCheckBox61.Name = "XrCheckBox61"
         Me.XrCheckBox61.SizeF = New System.Drawing.SizeF(95.82993!, 23.0!)
         Me.XrCheckBox61.StylePriority.UseBorders = False
+        Me.XrCheckBox61.Tag = "CheckEdit59|CheckEdit62"
         Me.XrCheckBox61.Text = "Normal"
         '
         'XrCheckBox62
         '
         Me.XrCheckBox62.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox62.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit62")})
-        Me.XrCheckBox62.LocationFloat = New DevExpress.Utils.PointFloat(123.9872!, 0.00006103516!)
+        Me.XrCheckBox62.LocationFloat = New DevExpress.Utils.PointFloat(115.0!, 0.00006103516!)
         Me.XrCheckBox62.Name = "XrCheckBox62"
         Me.XrCheckBox62.SizeF = New System.Drawing.SizeF(165.5963!, 23.0!)
         Me.XrCheckBox62.StylePriority.UseBorders = False
         Me.XrCheckBox62.Text = "Tidak Normal"
+        Me.XrCheckBox62.Visible = False
         '
         'XrTable3
         '
-        Me.XrTable3.Font = New System.Drawing.Font("Arial", 10.0!)
-        Me.XrTable3.LocationFloat = New DevExpress.Utils.PointFloat(0!, 874.9999!)
+        Me.XrTable3.Font = New System.Drawing.Font("Times New Roman", 10.0!)
+        Me.XrTable3.LocationFloat = New DevExpress.Utils.PointFloat(0!, 274.9999!)
         Me.XrTable3.Name = "XrTable3"
-        Me.XrTable3.Rows.AddRange(New DevExpress.XtraReports.UI.XRTableRow() {Me.XrTableRow21, Me.XrTableRow25, Me.XrTableRow26, Me.XrTableRow27, Me.XrTableRow28, Me.XrTableRow33, Me.XrTableRow47, Me.XrTableRow51, Me.XrTableRow52, Me.XrTableRow53, Me.XrTableRow29, Me.XrTableRow30, Me.XrTableRow31, Me.XrTableRow54, Me.XrTableRow32, Me.XrTableRow34, Me.XrTableRow35, Me.XrTableRow36, Me.XrTableRow38, Me.XrTableRow37, Me.XrTableRow39, Me.XrTableRow55, Me.XrTableRow57, Me.XrTableRow56, Me.XrTableRow58, Me.XrTableRow59, Me.XrTableRow60})
-        Me.XrTable3.SizeF = New System.Drawing.SizeF(789.0001!, 675.0!)
+        Me.XrTable3.Rows.AddRange(New DevExpress.XtraReports.UI.XRTableRow() {Me.XrTableRow21, Me.XrTableRow25, Me.XrTableRow26, Me.XrTableRow27})
+        Me.XrTable3.SizeF = New System.Drawing.SizeF(789.0001!, 100.0!)
         Me.XrTable3.StylePriority.UseFont = False
         Me.XrTable3.StylePriority.UseTextAlignment = False
         Me.XrTable3.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleLeft
@@ -3211,7 +3128,7 @@ Partial Public Class xtraMedicalCheckUp
         'XrTableCell68
         '
         Me.XrTableCell68.Borders = DevExpress.XtraPrinting.BorderSide.Left
-        Me.XrTableCell68.Font = New System.Drawing.Font("Arial", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.XrTableCell68.Font = New System.Drawing.Font("Times New Roman", 10.0!, System.Drawing.FontStyle.Bold)
         Me.XrTableCell68.Name = "XrTableCell68"
         Me.XrTableCell68.Padding = New DevExpress.XtraPrinting.PaddingInfo(20, 0, 0, 0, 100.0!)
         Me.XrTableCell68.StylePriority.UseBorders = False
@@ -3222,7 +3139,7 @@ Partial Public Class xtraMedicalCheckUp
         '
         'XrTableCell69
         '
-        Me.XrTableCell69.Font = New System.Drawing.Font("Arial", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.XrTableCell69.Font = New System.Drawing.Font("Times New Roman", 10.0!, System.Drawing.FontStyle.Bold)
         Me.XrTableCell69.Name = "XrTableCell69"
         Me.XrTableCell69.StylePriority.UseBorders = False
         Me.XrTableCell69.StylePriority.UseFont = False
@@ -3247,22 +3164,22 @@ Partial Public Class xtraMedicalCheckUp
         'XrCheckBox69
         '
         Me.XrCheckBox69.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox69.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit67")})
-        Me.XrCheckBox69.LocationFloat = New DevExpress.Utils.PointFloat(0.0001678467!, 0!)
+        Me.XrCheckBox69.LocationFloat = New DevExpress.Utils.PointFloat(18.0!, 0!)
         Me.XrCheckBox69.Name = "XrCheckBox69"
         Me.XrCheckBox69.SizeF = New System.Drawing.SizeF(97.91638!, 23.0!)
         Me.XrCheckBox69.StylePriority.UseBorders = False
+        Me.XrCheckBox69.Tag = "CheckEdit67|CheckEdit68"
         Me.XrCheckBox69.Text = "Normal"
         '
         'XrCheckBox70
         '
         Me.XrCheckBox70.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox70.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit68")})
-        Me.XrCheckBox70.LocationFloat = New DevExpress.Utils.PointFloat(97.91652!, 0!)
+        Me.XrCheckBox70.LocationFloat = New DevExpress.Utils.PointFloat(115.0!, 0!)
         Me.XrCheckBox70.Name = "XrCheckBox70"
         Me.XrCheckBox70.SizeF = New System.Drawing.SizeF(111.2927!, 23.0!)
         Me.XrCheckBox70.StylePriority.UseBorders = False
         Me.XrCheckBox70.Text = "Tidak Normal"
+        Me.XrCheckBox70.Visible = False
         '
         'XrTableRow25
         '
@@ -3273,7 +3190,7 @@ Partial Public Class xtraMedicalCheckUp
         'XrTableCell73
         '
         Me.XrTableCell73.Borders = DevExpress.XtraPrinting.BorderSide.Left
-        Me.XrTableCell73.Font = New System.Drawing.Font("Arial", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.XrTableCell73.Font = New System.Drawing.Font("Times New Roman", 10.0!, System.Drawing.FontStyle.Bold)
         Me.XrTableCell73.Name = "XrTableCell73"
         Me.XrTableCell73.Padding = New DevExpress.XtraPrinting.PaddingInfo(20, 0, 0, 0, 100.0!)
         Me.XrTableCell73.StylePriority.UseBorders = False
@@ -3284,7 +3201,7 @@ Partial Public Class xtraMedicalCheckUp
         '
         'XrTableCell74
         '
-        Me.XrTableCell74.Font = New System.Drawing.Font("Arial", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.XrTableCell74.Font = New System.Drawing.Font("Times New Roman", 10.0!, System.Drawing.FontStyle.Bold)
         Me.XrTableCell74.Name = "XrTableCell74"
         Me.XrTableCell74.StylePriority.UseFont = False
         Me.XrTableCell74.Text = "Thorax"
@@ -3320,7 +3237,7 @@ Partial Public Class xtraMedicalCheckUp
         '
         'XrTableCell91
         '
-        Me.XrTableCell91.Font = New System.Drawing.Font("Arial", 10.0!)
+        Me.XrTableCell91.Font = New System.Drawing.Font("Times New Roman", 10.0!)
         Me.XrTableCell91.Name = "XrTableCell91"
         Me.XrTableCell91.StylePriority.UseFont = False
         Me.XrTableCell91.Text = "Cor"
@@ -3343,22 +3260,22 @@ Partial Public Class xtraMedicalCheckUp
         'XrCheckBox71
         '
         Me.XrCheckBox71.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox71.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit69")})
-        Me.XrCheckBox71.LocationFloat = New DevExpress.Utils.PointFloat(0.0001678467!, 0.0001220703!)
+        Me.XrCheckBox71.LocationFloat = New DevExpress.Utils.PointFloat(18.0!, 0.0001220703!)
         Me.XrCheckBox71.Name = "XrCheckBox71"
         Me.XrCheckBox71.SizeF = New System.Drawing.SizeF(97.91638!, 22.99994!)
         Me.XrCheckBox71.StylePriority.UseBorders = False
+        Me.XrCheckBox71.Tag = "CheckEdit69|CheckEdit70"
         Me.XrCheckBox71.Text = "Normal"
         '
         'XrCheckBox72
         '
         Me.XrCheckBox72.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox72.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit70")})
-        Me.XrCheckBox72.LocationFloat = New DevExpress.Utils.PointFloat(97.91652!, 0.0001220703!)
+        Me.XrCheckBox72.LocationFloat = New DevExpress.Utils.PointFloat(115.0!, 0.0001220703!)
         Me.XrCheckBox72.Name = "XrCheckBox72"
         Me.XrCheckBox72.SizeF = New System.Drawing.SizeF(111.2927!, 22.99994!)
         Me.XrCheckBox72.StylePriority.UseBorders = False
         Me.XrCheckBox72.Text = "Tidak Normal"
+        Me.XrCheckBox72.Visible = False
         '
         'XrTableRow27
         '
@@ -3378,7 +3295,7 @@ Partial Public Class xtraMedicalCheckUp
         'XrTableCell100
         '
         Me.XrTableCell100.Borders = DevExpress.XtraPrinting.BorderSide.Bottom
-        Me.XrTableCell100.Font = New System.Drawing.Font("Arial", 10.0!)
+        Me.XrTableCell100.Font = New System.Drawing.Font("Times New Roman", 10.0!)
         Me.XrTableCell100.Name = "XrTableCell100"
         Me.XrTableCell100.StylePriority.UseBorders = False
         Me.XrTableCell100.StylePriority.UseFont = False
@@ -3404,22 +3321,49 @@ Partial Public Class xtraMedicalCheckUp
         'XrCheckBox73
         '
         Me.XrCheckBox73.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox73.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit71")})
-        Me.XrCheckBox73.LocationFloat = New DevExpress.Utils.PointFloat(0.0001678467!, 0!)
+        Me.XrCheckBox73.LocationFloat = New DevExpress.Utils.PointFloat(18.0!, 0!)
         Me.XrCheckBox73.Name = "XrCheckBox73"
         Me.XrCheckBox73.SizeF = New System.Drawing.SizeF(97.91638!, 23.0!)
         Me.XrCheckBox73.StylePriority.UseBorders = False
+        Me.XrCheckBox73.Tag = "CheckEdit71|CheckEdit72"
         Me.XrCheckBox73.Text = "Normal"
         '
         'XrCheckBox74
         '
         Me.XrCheckBox74.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox74.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit72")})
-        Me.XrCheckBox74.LocationFloat = New DevExpress.Utils.PointFloat(97.91652!, 0!)
+        Me.XrCheckBox74.LocationFloat = New DevExpress.Utils.PointFloat(115.0!, 0!)
         Me.XrCheckBox74.Name = "XrCheckBox74"
         Me.XrCheckBox74.SizeF = New System.Drawing.SizeF(111.2927!, 23.0!)
         Me.XrCheckBox74.StylePriority.UseBorders = False
         Me.XrCheckBox74.Text = "Tidak Normal"
+        Me.XrCheckBox74.Visible = False
+        '
+        'XrPictureBox2
+        '
+        Me.XrPictureBox2.Borders = DevExpress.XtraPrinting.BorderSide.Right
+        Me.XrPictureBox2.LocationFloat = New DevExpress.Utils.PointFloat(360.6754!, 200.0!)
+        Me.XrPictureBox2.Name = "XrPictureBox2"
+        Me.XrPictureBox2.SizeF = New System.Drawing.SizeF(428.3248!, 75.0!)
+        Me.XrPictureBox2.Sizing = DevExpress.XtraPrinting.ImageSizeMode.StretchImage
+        Me.XrPictureBox2.StylePriority.UseBorders = False
+        '
+        'SubBand1
+        '
+        Me.SubBand1.Controls.AddRange(New DevExpress.XtraReports.UI.XRControl() {Me.XrTable7, Me.XrTable4, Me.XrPictureBox3, Me.XrPictureBox5, Me.lblNamaDokter})
+        Me.SubBand1.HeightF = 786.444!
+        Me.SubBand1.Name = "SubBand1"
+        Me.SubBand1.PageBreak = DevExpress.XtraReports.UI.PageBreak.BeforeBand
+        '
+        'XrTable7
+        '
+        Me.XrTable7.Font = New System.Drawing.Font("Times New Roman", 10.0!)
+        Me.XrTable7.LocationFloat = New DevExpress.Utils.PointFloat(0!, 0!)
+        Me.XrTable7.Name = "XrTable7"
+        Me.XrTable7.Rows.AddRange(New DevExpress.XtraReports.UI.XRTableRow() {Me.XrTableRow28, Me.XrTableRow33, Me.XrTableRow47, Me.XrTableRow51, Me.XrTableRow52, Me.XrTableRow53, Me.XrTableRow29, Me.XrTableRow30, Me.XrTableRow31, Me.XrTableRow54, Me.XrTableRow32, Me.XrTableRow34, Me.XrTableRow35, Me.XrTableRow36, Me.XrTableRow38, Me.XrTableRow37, Me.XrTableRow39, Me.XrTableRow55, Me.XrTableRow57, Me.XrTableRow56, Me.XrTableRow58, Me.XrTableRow59, Me.XrTableRow60})
+        Me.XrTable7.SizeF = New System.Drawing.SizeF(789.0001!, 575.0!)
+        Me.XrTable7.StylePriority.UseFont = False
+        Me.XrTable7.StylePriority.UseTextAlignment = False
+        Me.XrTable7.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleLeft
         '
         'XrTableRow28
         '
@@ -3430,7 +3374,7 @@ Partial Public Class xtraMedicalCheckUp
         'XrTableCell106
         '
         Me.XrTableCell106.Borders = CType((DevExpress.XtraPrinting.BorderSide.Left Or DevExpress.XtraPrinting.BorderSide.Top), DevExpress.XtraPrinting.BorderSide)
-        Me.XrTableCell106.Font = New System.Drawing.Font("Arial", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.XrTableCell106.Font = New System.Drawing.Font("Times New Roman", 10.0!, System.Drawing.FontStyle.Bold)
         Me.XrTableCell106.Name = "XrTableCell106"
         Me.XrTableCell106.Padding = New DevExpress.XtraPrinting.PaddingInfo(20, 0, 0, 0, 100.0!)
         Me.XrTableCell106.StylePriority.UseBorders = False
@@ -3442,7 +3386,7 @@ Partial Public Class xtraMedicalCheckUp
         'XrTableCell107
         '
         Me.XrTableCell107.Borders = DevExpress.XtraPrinting.BorderSide.Top
-        Me.XrTableCell107.Font = New System.Drawing.Font("Arial", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.XrTableCell107.Font = New System.Drawing.Font("Times New Roman", 10.0!, System.Drawing.FontStyle.Bold)
         Me.XrTableCell107.Name = "XrTableCell107"
         Me.XrTableCell107.StylePriority.UseBorders = False
         Me.XrTableCell107.StylePriority.UseFont = False
@@ -3483,7 +3427,7 @@ Partial Public Class xtraMedicalCheckUp
         '
         'XrTableCell221
         '
-        Me.XrTableCell221.Font = New System.Drawing.Font("Arial", 10.0!)
+        Me.XrTableCell221.Font = New System.Drawing.Font("Times New Roman", 10.0!)
         Me.XrTableCell221.Name = "XrTableCell221"
         Me.XrTableCell221.StylePriority.UseFont = False
         Me.XrTableCell221.Text = "- Liver"
@@ -3506,22 +3450,22 @@ Partial Public Class xtraMedicalCheckUp
         'XrCheckBox75
         '
         Me.XrCheckBox75.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox75.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit73")})
-        Me.XrCheckBox75.LocationFloat = New DevExpress.Utils.PointFloat(0.0001678467!, 0!)
+        Me.XrCheckBox75.LocationFloat = New DevExpress.Utils.PointFloat(18.0!, 0!)
         Me.XrCheckBox75.Name = "XrCheckBox75"
         Me.XrCheckBox75.SizeF = New System.Drawing.SizeF(97.91638!, 23.0!)
         Me.XrCheckBox75.StylePriority.UseBorders = False
+        Me.XrCheckBox75.Tag = "CheckEdit73|CheckEdit74"
         Me.XrCheckBox75.Text = "Normal"
         '
         'XrCheckBox76
         '
         Me.XrCheckBox76.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox76.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit74")})
-        Me.XrCheckBox76.LocationFloat = New DevExpress.Utils.PointFloat(97.91652!, 0!)
+        Me.XrCheckBox76.LocationFloat = New DevExpress.Utils.PointFloat(115.0!, 0!)
         Me.XrCheckBox76.Name = "XrCheckBox76"
         Me.XrCheckBox76.SizeF = New System.Drawing.SizeF(111.2927!, 23.0!)
         Me.XrCheckBox76.StylePriority.UseBorders = False
         Me.XrCheckBox76.Text = "Tidak Normal"
+        Me.XrCheckBox76.Visible = False
         '
         'XrTableRow47
         '
@@ -3542,7 +3486,7 @@ Partial Public Class xtraMedicalCheckUp
         '
         'XrTableCell232
         '
-        Me.XrTableCell232.Font = New System.Drawing.Font("Arial", 10.0!)
+        Me.XrTableCell232.Font = New System.Drawing.Font("Times New Roman", 10.0!)
         Me.XrTableCell232.Name = "XrTableCell232"
         Me.XrTableCell232.StylePriority.UseFont = False
         Me.XrTableCell232.Text = "- Spleen"
@@ -3565,22 +3509,22 @@ Partial Public Class xtraMedicalCheckUp
         'XrCheckBox77
         '
         Me.XrCheckBox77.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox77.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit75")})
-        Me.XrCheckBox77.LocationFloat = New DevExpress.Utils.PointFloat(0.0001678467!, 0!)
+        Me.XrCheckBox77.LocationFloat = New DevExpress.Utils.PointFloat(18.0!, 0!)
         Me.XrCheckBox77.Name = "XrCheckBox77"
         Me.XrCheckBox77.SizeF = New System.Drawing.SizeF(97.91638!, 23.0!)
         Me.XrCheckBox77.StylePriority.UseBorders = False
+        Me.XrCheckBox77.Tag = "CheckEdit75|CheckEdit76"
         Me.XrCheckBox77.Text = "Normal"
         '
         'XrCheckBox78
         '
         Me.XrCheckBox78.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox78.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit76")})
-        Me.XrCheckBox78.LocationFloat = New DevExpress.Utils.PointFloat(97.91652!, 0!)
+        Me.XrCheckBox78.LocationFloat = New DevExpress.Utils.PointFloat(115.0!, 0!)
         Me.XrCheckBox78.Name = "XrCheckBox78"
         Me.XrCheckBox78.SizeF = New System.Drawing.SizeF(111.2927!, 23.0!)
         Me.XrCheckBox78.StylePriority.UseBorders = False
         Me.XrCheckBox78.Text = "Tidak Normal"
+        Me.XrCheckBox78.Visible = False
         '
         'XrTableRow51
         '
@@ -3601,7 +3545,7 @@ Partial Public Class xtraMedicalCheckUp
         '
         'XrTableCell240
         '
-        Me.XrTableCell240.Font = New System.Drawing.Font("Arial", 10.0!)
+        Me.XrTableCell240.Font = New System.Drawing.Font("Times New Roman", 10.0!)
         Me.XrTableCell240.Name = "XrTableCell240"
         Me.XrTableCell240.StylePriority.UseFont = False
         Me.XrTableCell240.Text = "- Inguinal"
@@ -3624,22 +3568,22 @@ Partial Public Class xtraMedicalCheckUp
         'XrCheckBox79
         '
         Me.XrCheckBox79.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox79.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit77")})
-        Me.XrCheckBox79.LocationFloat = New DevExpress.Utils.PointFloat(0.0001678467!, 0!)
+        Me.XrCheckBox79.LocationFloat = New DevExpress.Utils.PointFloat(18.0!, 0!)
         Me.XrCheckBox79.Name = "XrCheckBox79"
         Me.XrCheckBox79.SizeF = New System.Drawing.SizeF(97.91638!, 23.0!)
         Me.XrCheckBox79.StylePriority.UseBorders = False
+        Me.XrCheckBox79.Tag = "CheckEdit77|CheckEdit78"
         Me.XrCheckBox79.Text = "Normal"
         '
         'XrCheckBox80
         '
         Me.XrCheckBox80.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox80.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit78")})
-        Me.XrCheckBox80.LocationFloat = New DevExpress.Utils.PointFloat(97.91652!, 0!)
+        Me.XrCheckBox80.LocationFloat = New DevExpress.Utils.PointFloat(115.0!, 0!)
         Me.XrCheckBox80.Name = "XrCheckBox80"
         Me.XrCheckBox80.SizeF = New System.Drawing.SizeF(111.2927!, 23.0!)
         Me.XrCheckBox80.StylePriority.UseBorders = False
         Me.XrCheckBox80.Text = "Tidak Normal"
+        Me.XrCheckBox80.Visible = False
         '
         'XrTableRow52
         '
@@ -3660,7 +3604,7 @@ Partial Public Class xtraMedicalCheckUp
         '
         'XrTableCell245
         '
-        Me.XrTableCell245.Font = New System.Drawing.Font("Arial", 10.0!)
+        Me.XrTableCell245.Font = New System.Drawing.Font("Times New Roman", 10.0!)
         Me.XrTableCell245.Name = "XrTableCell245"
         Me.XrTableCell245.StylePriority.UseFont = False
         Me.XrTableCell245.Text = "- Ginjal"
@@ -3683,22 +3627,22 @@ Partial Public Class xtraMedicalCheckUp
         'XrCheckBox81
         '
         Me.XrCheckBox81.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox81.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit79")})
-        Me.XrCheckBox81.LocationFloat = New DevExpress.Utils.PointFloat(0.0001678467!, 0!)
+        Me.XrCheckBox81.LocationFloat = New DevExpress.Utils.PointFloat(18.0!, 0!)
         Me.XrCheckBox81.Name = "XrCheckBox81"
         Me.XrCheckBox81.SizeF = New System.Drawing.SizeF(97.91638!, 23.0!)
         Me.XrCheckBox81.StylePriority.UseBorders = False
+        Me.XrCheckBox81.Tag = "CheckEdit79|CheckEdit80"
         Me.XrCheckBox81.Text = "Normal"
         '
         'XrCheckBox82
         '
         Me.XrCheckBox82.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox82.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit80")})
-        Me.XrCheckBox82.LocationFloat = New DevExpress.Utils.PointFloat(97.91652!, 0!)
+        Me.XrCheckBox82.LocationFloat = New DevExpress.Utils.PointFloat(115.0!, 0!)
         Me.XrCheckBox82.Name = "XrCheckBox82"
         Me.XrCheckBox82.SizeF = New System.Drawing.SizeF(111.2927!, 23.0!)
         Me.XrCheckBox82.StylePriority.UseBorders = False
         Me.XrCheckBox82.Text = "Tidak Normal"
+        Me.XrCheckBox82.Visible = False
         '
         'XrTableRow53
         '
@@ -3719,7 +3663,7 @@ Partial Public Class xtraMedicalCheckUp
         '
         'XrTableCell252
         '
-        Me.XrTableCell252.Font = New System.Drawing.Font("Arial", 10.0!)
+        Me.XrTableCell252.Font = New System.Drawing.Font("Times New Roman", 10.0!)
         Me.XrTableCell252.Name = "XrTableCell252"
         Me.XrTableCell252.StylePriority.UseFont = False
         Me.XrTableCell252.Text = "- Lain-lain"
@@ -3742,22 +3686,22 @@ Partial Public Class xtraMedicalCheckUp
         'XrCheckBox83
         '
         Me.XrCheckBox83.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox83.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit81")})
-        Me.XrCheckBox83.LocationFloat = New DevExpress.Utils.PointFloat(0.0001678467!, 0!)
+        Me.XrCheckBox83.LocationFloat = New DevExpress.Utils.PointFloat(18.0!, 0!)
         Me.XrCheckBox83.Name = "XrCheckBox83"
         Me.XrCheckBox83.SizeF = New System.Drawing.SizeF(97.91638!, 23.0!)
         Me.XrCheckBox83.StylePriority.UseBorders = False
+        Me.XrCheckBox83.Tag = "CheckEdit81|CheckEdit82"
         Me.XrCheckBox83.Text = "Normal"
         '
         'XrCheckBox84
         '
         Me.XrCheckBox84.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox84.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit82")})
-        Me.XrCheckBox84.LocationFloat = New DevExpress.Utils.PointFloat(97.91652!, 0!)
+        Me.XrCheckBox84.LocationFloat = New DevExpress.Utils.PointFloat(115.0!, 0!)
         Me.XrCheckBox84.Name = "XrCheckBox84"
         Me.XrCheckBox84.SizeF = New System.Drawing.SizeF(111.2927!, 23.0!)
         Me.XrCheckBox84.StylePriority.UseBorders = False
         Me.XrCheckBox84.Text = "Tidak Normal"
+        Me.XrCheckBox84.Visible = False
         '
         'XrTableRow29
         '
@@ -3768,7 +3712,7 @@ Partial Public Class xtraMedicalCheckUp
         'XrTableCell110
         '
         Me.XrTableCell110.Borders = DevExpress.XtraPrinting.BorderSide.Left
-        Me.XrTableCell110.Font = New System.Drawing.Font("Arial", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.XrTableCell110.Font = New System.Drawing.Font("Times New Roman", 10.0!, System.Drawing.FontStyle.Bold)
         Me.XrTableCell110.Name = "XrTableCell110"
         Me.XrTableCell110.Padding = New DevExpress.XtraPrinting.PaddingInfo(20, 0, 0, 0, 100.0!)
         Me.XrTableCell110.StylePriority.UseBorders = False
@@ -3779,7 +3723,7 @@ Partial Public Class xtraMedicalCheckUp
         '
         'XrTableCell111
         '
-        Me.XrTableCell111.Font = New System.Drawing.Font("Arial", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.XrTableCell111.Font = New System.Drawing.Font("Times New Roman", 10.0!, System.Drawing.FontStyle.Bold)
         Me.XrTableCell111.Name = "XrTableCell111"
         Me.XrTableCell111.StylePriority.UseFont = False
         Me.XrTableCell111.Text = "Ekstremitas"
@@ -3802,22 +3746,22 @@ Partial Public Class xtraMedicalCheckUp
         'XrCheckBox85
         '
         Me.XrCheckBox85.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox85.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit83")})
-        Me.XrCheckBox85.LocationFloat = New DevExpress.Utils.PointFloat(0.0001678467!, 0!)
+        Me.XrCheckBox85.LocationFloat = New DevExpress.Utils.PointFloat(18.0!, 0!)
         Me.XrCheckBox85.Name = "XrCheckBox85"
         Me.XrCheckBox85.SizeF = New System.Drawing.SizeF(97.91638!, 23.0!)
         Me.XrCheckBox85.StylePriority.UseBorders = False
+        Me.XrCheckBox85.Tag = "CheckEdit83|CheckEdit84"
         Me.XrCheckBox85.Text = "Normal"
         '
         'XrCheckBox86
         '
         Me.XrCheckBox86.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox86.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit84")})
-        Me.XrCheckBox86.LocationFloat = New DevExpress.Utils.PointFloat(97.91652!, 0!)
+        Me.XrCheckBox86.LocationFloat = New DevExpress.Utils.PointFloat(115.0!, 0!)
         Me.XrCheckBox86.Name = "XrCheckBox86"
         Me.XrCheckBox86.SizeF = New System.Drawing.SizeF(111.2927!, 23.0!)
         Me.XrCheckBox86.StylePriority.UseBorders = False
         Me.XrCheckBox86.Text = "Tidak Normal"
+        Me.XrCheckBox86.Visible = False
         '
         'XrTableRow30
         '
@@ -3828,7 +3772,7 @@ Partial Public Class xtraMedicalCheckUp
         'XrTableCell114
         '
         Me.XrTableCell114.Borders = DevExpress.XtraPrinting.BorderSide.Left
-        Me.XrTableCell114.Font = New System.Drawing.Font("Arial", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.XrTableCell114.Font = New System.Drawing.Font("Times New Roman", 10.0!, System.Drawing.FontStyle.Bold)
         Me.XrTableCell114.Name = "XrTableCell114"
         Me.XrTableCell114.Padding = New DevExpress.XtraPrinting.PaddingInfo(20, 0, 0, 0, 100.0!)
         Me.XrTableCell114.StylePriority.UseBorders = False
@@ -3839,7 +3783,7 @@ Partial Public Class xtraMedicalCheckUp
         '
         'XrTableCell115
         '
-        Me.XrTableCell115.Font = New System.Drawing.Font("Arial", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.XrTableCell115.Font = New System.Drawing.Font("Times New Roman", 10.0!, System.Drawing.FontStyle.Bold)
         Me.XrTableCell115.Name = "XrTableCell115"
         Me.XrTableCell115.StylePriority.UseFont = False
         Me.XrTableCell115.Text = "Kulit"
@@ -3862,22 +3806,22 @@ Partial Public Class xtraMedicalCheckUp
         'XrCheckBox87
         '
         Me.XrCheckBox87.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox87.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit85")})
-        Me.XrCheckBox87.LocationFloat = New DevExpress.Utils.PointFloat(0.0001678467!, 0!)
+        Me.XrCheckBox87.LocationFloat = New DevExpress.Utils.PointFloat(18.0!, 0!)
         Me.XrCheckBox87.Name = "XrCheckBox87"
         Me.XrCheckBox87.SizeF = New System.Drawing.SizeF(97.91638!, 23.0!)
         Me.XrCheckBox87.StylePriority.UseBorders = False
+        Me.XrCheckBox87.Tag = "CheckEdit85|CheckEdit86"
         Me.XrCheckBox87.Text = "Normal"
         '
         'XrCheckBox88
         '
         Me.XrCheckBox88.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox88.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit86")})
-        Me.XrCheckBox88.LocationFloat = New DevExpress.Utils.PointFloat(97.91652!, 0!)
+        Me.XrCheckBox88.LocationFloat = New DevExpress.Utils.PointFloat(115.0!, 0!)
         Me.XrCheckBox88.Name = "XrCheckBox88"
         Me.XrCheckBox88.SizeF = New System.Drawing.SizeF(111.2927!, 23.0!)
         Me.XrCheckBox88.StylePriority.UseBorders = False
         Me.XrCheckBox88.Text = "Tidak Normal"
+        Me.XrCheckBox88.Visible = False
         '
         'XrTableRow31
         '
@@ -3888,7 +3832,7 @@ Partial Public Class xtraMedicalCheckUp
         'XrTableCell118
         '
         Me.XrTableCell118.Borders = DevExpress.XtraPrinting.BorderSide.Left
-        Me.XrTableCell118.Font = New System.Drawing.Font("Arial", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.XrTableCell118.Font = New System.Drawing.Font("Times New Roman", 10.0!, System.Drawing.FontStyle.Bold)
         Me.XrTableCell118.Name = "XrTableCell118"
         Me.XrTableCell118.Padding = New DevExpress.XtraPrinting.PaddingInfo(20, 0, 0, 0, 100.0!)
         Me.XrTableCell118.StylePriority.UseBorders = False
@@ -3899,7 +3843,7 @@ Partial Public Class xtraMedicalCheckUp
         '
         'XrTableCell119
         '
-        Me.XrTableCell119.Font = New System.Drawing.Font("Arial", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.XrTableCell119.Font = New System.Drawing.Font("Times New Roman", 10.0!, System.Drawing.FontStyle.Bold)
         Me.XrTableCell119.Name = "XrTableCell119"
         Me.XrTableCell119.StylePriority.UseFont = False
         Me.XrTableCell119.Text = "Flour Albus"
@@ -3922,22 +3866,22 @@ Partial Public Class xtraMedicalCheckUp
         'XrCheckBox89
         '
         Me.XrCheckBox89.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox89.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit87")})
-        Me.XrCheckBox89.LocationFloat = New DevExpress.Utils.PointFloat(0.0001678467!, 0!)
+        Me.XrCheckBox89.LocationFloat = New DevExpress.Utils.PointFloat(18.0!, 0!)
         Me.XrCheckBox89.Name = "XrCheckBox89"
         Me.XrCheckBox89.SizeF = New System.Drawing.SizeF(97.91638!, 23.0!)
         Me.XrCheckBox89.StylePriority.UseBorders = False
+        Me.XrCheckBox89.Tag = "CheckEdit87|CheckEdit88"
         Me.XrCheckBox89.Text = "Normal"
         '
         'XrCheckBox90
         '
         Me.XrCheckBox90.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox90.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit88")})
-        Me.XrCheckBox90.LocationFloat = New DevExpress.Utils.PointFloat(97.91644!, 0!)
+        Me.XrCheckBox90.LocationFloat = New DevExpress.Utils.PointFloat(115.0!, 0!)
         Me.XrCheckBox90.Name = "XrCheckBox90"
         Me.XrCheckBox90.SizeF = New System.Drawing.SizeF(111.2927!, 23.0!)
         Me.XrCheckBox90.StylePriority.UseBorders = False
         Me.XrCheckBox90.Text = "Tidak Normal"
+        Me.XrCheckBox90.Visible = False
         '
         'XrTableRow54
         '
@@ -3948,7 +3892,7 @@ Partial Public Class xtraMedicalCheckUp
         'XrTableCell255
         '
         Me.XrTableCell255.Borders = DevExpress.XtraPrinting.BorderSide.Left
-        Me.XrTableCell255.Font = New System.Drawing.Font("Arial", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.XrTableCell255.Font = New System.Drawing.Font("Times New Roman", 10.0!, System.Drawing.FontStyle.Bold)
         Me.XrTableCell255.Name = "XrTableCell255"
         Me.XrTableCell255.Padding = New DevExpress.XtraPrinting.PaddingInfo(20, 0, 0, 0, 100.0!)
         Me.XrTableCell255.StylePriority.UseBorders = False
@@ -3959,7 +3903,7 @@ Partial Public Class xtraMedicalCheckUp
         '
         'XrTableCell256
         '
-        Me.XrTableCell256.Font = New System.Drawing.Font("Arial", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.XrTableCell256.Font = New System.Drawing.Font("Times New Roman", 10.0!, System.Drawing.FontStyle.Bold)
         Me.XrTableCell256.Name = "XrTableCell256"
         Me.XrTableCell256.StylePriority.UseFont = False
         Me.XrTableCell256.Text = "Neurologis"
@@ -3982,22 +3926,22 @@ Partial Public Class xtraMedicalCheckUp
         'XrCheckBox91
         '
         Me.XrCheckBox91.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox91.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit89")})
-        Me.XrCheckBox91.LocationFloat = New DevExpress.Utils.PointFloat(0.0001678467!, 0!)
+        Me.XrCheckBox91.LocationFloat = New DevExpress.Utils.PointFloat(18.0!, 0!)
         Me.XrCheckBox91.Name = "XrCheckBox91"
         Me.XrCheckBox91.SizeF = New System.Drawing.SizeF(97.91638!, 23.0!)
         Me.XrCheckBox91.StylePriority.UseBorders = False
+        Me.XrCheckBox91.Tag = "CheckEdit89|CheckEdit90"
         Me.XrCheckBox91.Text = "Normal"
         '
         'XrCheckBox92
         '
         Me.XrCheckBox92.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox92.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit90")})
-        Me.XrCheckBox92.LocationFloat = New DevExpress.Utils.PointFloat(97.91652!, 0!)
+        Me.XrCheckBox92.LocationFloat = New DevExpress.Utils.PointFloat(115.0!, 0!)
         Me.XrCheckBox92.Name = "XrCheckBox92"
         Me.XrCheckBox92.SizeF = New System.Drawing.SizeF(111.2927!, 23.0!)
         Me.XrCheckBox92.StylePriority.UseBorders = False
         Me.XrCheckBox92.Text = "Tidak Normal"
+        Me.XrCheckBox92.Visible = False
         '
         'XrTableRow32
         '
@@ -4008,7 +3952,7 @@ Partial Public Class xtraMedicalCheckUp
         'XrTableCell122
         '
         Me.XrTableCell122.Borders = DevExpress.XtraPrinting.BorderSide.Left
-        Me.XrTableCell122.Font = New System.Drawing.Font("Arial", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.XrTableCell122.Font = New System.Drawing.Font("Times New Roman", 10.0!, System.Drawing.FontStyle.Bold)
         Me.XrTableCell122.Name = "XrTableCell122"
         Me.XrTableCell122.Padding = New DevExpress.XtraPrinting.PaddingInfo(20, 0, 0, 0, 100.0!)
         Me.XrTableCell122.StylePriority.UseBorders = False
@@ -4019,7 +3963,7 @@ Partial Public Class xtraMedicalCheckUp
         '
         'XrTableCell123
         '
-        Me.XrTableCell123.Font = New System.Drawing.Font("Arial", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.XrTableCell123.Font = New System.Drawing.Font("Times New Roman", 10.0!, System.Drawing.FontStyle.Bold)
         Me.XrTableCell123.Name = "XrTableCell123"
         Me.XrTableCell123.StylePriority.UseFont = False
         Me.XrTableCell123.Text = "Lain-lain"
@@ -4042,22 +3986,22 @@ Partial Public Class xtraMedicalCheckUp
         'XrCheckBox93
         '
         Me.XrCheckBox93.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox93.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit91")})
-        Me.XrCheckBox93.LocationFloat = New DevExpress.Utils.PointFloat(0.0001678467!, 0!)
+        Me.XrCheckBox93.LocationFloat = New DevExpress.Utils.PointFloat(18.0!, 0!)
         Me.XrCheckBox93.Name = "XrCheckBox93"
         Me.XrCheckBox93.SizeF = New System.Drawing.SizeF(97.91638!, 23.0!)
         Me.XrCheckBox93.StylePriority.UseBorders = False
+        Me.XrCheckBox93.Tag = "CheckEdit91|CheckEdit92"
         Me.XrCheckBox93.Text = "Normal"
         '
         'XrCheckBox94
         '
         Me.XrCheckBox94.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox94.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit92")})
-        Me.XrCheckBox94.LocationFloat = New DevExpress.Utils.PointFloat(97.91652!, 0!)
+        Me.XrCheckBox94.LocationFloat = New DevExpress.Utils.PointFloat(115.0!, 0!)
         Me.XrCheckBox94.Name = "XrCheckBox94"
         Me.XrCheckBox94.SizeF = New System.Drawing.SizeF(111.2927!, 23.0!)
         Me.XrCheckBox94.StylePriority.UseBorders = False
         Me.XrCheckBox94.Text = "Tidak Normal"
+        Me.XrCheckBox94.Visible = False
         '
         'XrTableRow34
         '
@@ -4070,7 +4014,7 @@ Partial Public Class xtraMedicalCheckUp
         Me.XrTableCell54.Borders = CType((((DevExpress.XtraPrinting.BorderSide.Left Or DevExpress.XtraPrinting.BorderSide.Top) _
             Or DevExpress.XtraPrinting.BorderSide.Right) _
             Or DevExpress.XtraPrinting.BorderSide.Bottom), DevExpress.XtraPrinting.BorderSide)
-        Me.XrTableCell54.Font = New System.Drawing.Font("Arial", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.XrTableCell54.Font = New System.Drawing.Font("Times New Roman", 10.0!, System.Drawing.FontStyle.Bold)
         Me.XrTableCell54.Name = "XrTableCell54"
         Me.XrTableCell54.Padding = New DevExpress.XtraPrinting.PaddingInfo(5, 0, 0, 0, 100.0!)
         Me.XrTableCell54.StylePriority.UseBorders = False
@@ -4226,32 +4170,31 @@ Partial Public Class xtraMedicalCheckUp
         'XrCheckBox18
         '
         Me.XrCheckBox18.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox18.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit18")})
         Me.XrCheckBox18.LocationFloat = New DevExpress.Utils.PointFloat(282.3436!, 0.00005779844!)
         Me.XrCheckBox18.Name = "XrCheckBox18"
         Me.XrCheckBox18.SizeF = New System.Drawing.SizeF(140.4719!, 24.99988!)
         Me.XrCheckBox18.StylePriority.UseBorders = False
         Me.XrCheckBox18.Text = "Buta Warna Parsial"
+        Me.XrCheckBox18.Visible = False
         '
         'XrCheckBox17
         '
         Me.XrCheckBox17.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox17.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit17")})
         Me.XrCheckBox17.LocationFloat = New DevExpress.Utils.PointFloat(141.8717!, 0!)
         Me.XrCheckBox17.Name = "XrCheckBox17"
         Me.XrCheckBox17.SizeF = New System.Drawing.SizeF(140.4719!, 24.99988!)
         Me.XrCheckBox17.StylePriority.UseBorders = False
-        Me.XrCheckBox17.Text = "Buta Warna Total /"
+        Me.XrCheckBox17.Text = "Buta Warna Total"
+        Me.XrCheckBox17.Visible = False
         '
         'XrCheckBox16
         '
         Me.XrCheckBox16.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox16.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit16")})
         Me.XrCheckBox16.LocationFloat = New DevExpress.Utils.PointFloat(0.00001525879!, 0.00006103516!)
         Me.XrCheckBox16.Name = "XrCheckBox16"
-        Me.XrCheckBox16.SizeF = New System.Drawing.SizeF(140.4719!, 24.99988!)
+        Me.XrCheckBox16.SizeF = New System.Drawing.SizeF(422.8155!, 24.99988!)
         Me.XrCheckBox16.StylePriority.UseBorders = False
-        Me.XrCheckBox16.Text = "Tidak Buta Warna / "
+        Me.XrCheckBox16.Text = "Tidak Buta Warna"
         '
         'XrTableRow39
         '
@@ -4303,7 +4246,7 @@ Partial Public Class xtraMedicalCheckUp
         'XrTableCell259
         '
         Me.XrTableCell259.Borders = CType((DevExpress.XtraPrinting.BorderSide.Left Or DevExpress.XtraPrinting.BorderSide.Right), DevExpress.XtraPrinting.BorderSide)
-        Me.XrTableCell259.Font = New System.Drawing.Font("Arial", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.XrTableCell259.Font = New System.Drawing.Font("Times New Roman", 10.0!, System.Drawing.FontStyle.Bold)
         Me.XrTableCell259.Name = "XrTableCell259"
         Me.XrTableCell259.Padding = New DevExpress.XtraPrinting.PaddingInfo(5, 0, 0, 0, 100.0!)
         Me.XrTableCell259.StylePriority.UseBorders = False
@@ -4334,35 +4277,34 @@ Partial Public Class xtraMedicalCheckUp
         'XrCheckBox97
         '
         Me.XrCheckBox97.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox97.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit95")})
-        Me.XrCheckBox97.Font = New System.Drawing.Font("Arial", 10.0!)
+        Me.XrCheckBox97.Font = New System.Drawing.Font("Times New Roman", 10.0!)
         Me.XrCheckBox97.LocationFloat = New DevExpress.Utils.PointFloat(336.4387!, 0!)
         Me.XrCheckBox97.Name = "XrCheckBox97"
         Me.XrCheckBox97.SizeF = New System.Drawing.SizeF(163.2193!, 23.0!)
         Me.XrCheckBox97.StylePriority.UseBorders = False
         Me.XrCheckBox97.StylePriority.UseFont = False
         Me.XrCheckBox97.Text = "Fit With Note"
+        Me.XrCheckBox97.Visible = False
         '
         'XrCheckBox96
         '
         Me.XrCheckBox96.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox96.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit94")})
-        Me.XrCheckBox96.Font = New System.Drawing.Font("Arial", 10.0!)
+        Me.XrCheckBox96.Font = New System.Drawing.Font("Times New Roman", 10.0!)
         Me.XrCheckBox96.LocationFloat = New DevExpress.Utils.PointFloat(173.2194!, 0!)
         Me.XrCheckBox96.Name = "XrCheckBox96"
         Me.XrCheckBox96.SizeF = New System.Drawing.SizeF(163.2193!, 23.0!)
         Me.XrCheckBox96.StylePriority.UseBorders = False
         Me.XrCheckBox96.StylePriority.UseFont = False
         Me.XrCheckBox96.Text = "Unfit To Work"
+        Me.XrCheckBox96.Visible = False
         '
         'XrCheckBox95
         '
         Me.XrCheckBox95.Borders = DevExpress.XtraPrinting.BorderSide.None
-        Me.XrCheckBox95.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("CheckState", Nothing, "CheckEdit93")})
-        Me.XrCheckBox95.Font = New System.Drawing.Font("Arial", 10.0!)
+        Me.XrCheckBox95.Font = New System.Drawing.Font("Times New Roman", 10.0!)
         Me.XrCheckBox95.LocationFloat = New DevExpress.Utils.PointFloat(10.00001!, 0!)
         Me.XrCheckBox95.Name = "XrCheckBox95"
-        Me.XrCheckBox95.SizeF = New System.Drawing.SizeF(163.2193!, 23.0!)
+        Me.XrCheckBox95.SizeF = New System.Drawing.SizeF(489.658!, 23.0!)
         Me.XrCheckBox95.StylePriority.UseBorders = False
         Me.XrCheckBox95.StylePriority.UseFont = False
         Me.XrCheckBox95.Text = "Fit To Work"
@@ -4376,7 +4318,7 @@ Partial Public Class xtraMedicalCheckUp
         'XrTableCell261
         '
         Me.XrTableCell261.Borders = CType((DevExpress.XtraPrinting.BorderSide.Left Or DevExpress.XtraPrinting.BorderSide.Right), DevExpress.XtraPrinting.BorderSide)
-        Me.XrTableCell261.Font = New System.Drawing.Font("Arial", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.XrTableCell261.Font = New System.Drawing.Font("Times New Roman", 10.0!, System.Drawing.FontStyle.Bold)
         Me.XrTableCell261.Name = "XrTableCell261"
         Me.XrTableCell261.Padding = New DevExpress.XtraPrinting.PaddingInfo(5, 0, 0, 0, 100.0!)
         Me.XrTableCell261.StylePriority.UseBorders = False
@@ -4396,7 +4338,7 @@ Partial Public Class xtraMedicalCheckUp
         Me.XrTableCell262.Borders = CType(((DevExpress.XtraPrinting.BorderSide.Left Or DevExpress.XtraPrinting.BorderSide.Right) _
             Or DevExpress.XtraPrinting.BorderSide.Bottom), DevExpress.XtraPrinting.BorderSide)
         Me.XrTableCell262.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("Text", Nothing, "MemoEdit13")})
-        Me.XrTableCell262.Font = New System.Drawing.Font("Arial", 10.0!)
+        Me.XrTableCell262.Font = New System.Drawing.Font("Times New Roman", 10.0!)
         Me.XrTableCell262.Name = "XrTableCell262"
         Me.XrTableCell262.Padding = New DevExpress.XtraPrinting.PaddingInfo(20, 0, 0, 0, 100.0!)
         Me.XrTableCell262.StylePriority.UseBorders = False
@@ -4413,7 +4355,7 @@ Partial Public Class xtraMedicalCheckUp
         'XrTableCell263
         '
         Me.XrTableCell263.Borders = CType((DevExpress.XtraPrinting.BorderSide.Left Or DevExpress.XtraPrinting.BorderSide.Right), DevExpress.XtraPrinting.BorderSide)
-        Me.XrTableCell263.Font = New System.Drawing.Font("Arial", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.XrTableCell263.Font = New System.Drawing.Font("Times New Roman", 10.0!, System.Drawing.FontStyle.Bold)
         Me.XrTableCell263.Name = "XrTableCell263"
         Me.XrTableCell263.Padding = New DevExpress.XtraPrinting.PaddingInfo(5, 0, 0, 0, 100.0!)
         Me.XrTableCell263.StylePriority.UseBorders = False
@@ -4433,7 +4375,7 @@ Partial Public Class xtraMedicalCheckUp
         Me.XrTableCell264.Borders = CType(((DevExpress.XtraPrinting.BorderSide.Left Or DevExpress.XtraPrinting.BorderSide.Right) _
             Or DevExpress.XtraPrinting.BorderSide.Bottom), DevExpress.XtraPrinting.BorderSide)
         Me.XrTableCell264.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("Text", Nothing, "MemoEdit14")})
-        Me.XrTableCell264.Font = New System.Drawing.Font("Arial", 10.0!)
+        Me.XrTableCell264.Font = New System.Drawing.Font("Times New Roman", 10.0!)
         Me.XrTableCell264.Name = "XrTableCell264"
         Me.XrTableCell264.Padding = New DevExpress.XtraPrinting.PaddingInfo(20, 0, 0, 0, 100.0!)
         Me.XrTableCell264.StylePriority.UseBorders = False
@@ -4441,14 +4383,107 @@ Partial Public Class xtraMedicalCheckUp
         Me.XrTableCell264.StylePriority.UsePadding = False
         Me.XrTableCell264.Weight = 7.89000122070312R
         '
-        'XrPictureBox2
+        'XrTable4
         '
-        Me.XrPictureBox2.Borders = DevExpress.XtraPrinting.BorderSide.Right
-        Me.XrPictureBox2.LocationFloat = New DevExpress.Utils.PointFloat(360.6754!, 750.0!)
-        Me.XrPictureBox2.Name = "XrPictureBox2"
-        Me.XrPictureBox2.SizeF = New System.Drawing.SizeF(428.3248!, 124.9999!)
-        Me.XrPictureBox2.Sizing = DevExpress.XtraPrinting.ImageSizeMode.StretchImage
-        Me.XrPictureBox2.StylePriority.UseBorders = False
+        Me.XrTable4.Font = New System.Drawing.Font("Times New Roman", 10.0!)
+        Me.XrTable4.LocationFloat = New DevExpress.Utils.PointFloat(0.0002034505!, 590.0!)
+        Me.XrTable4.Name = "XrTable4"
+        Me.XrTable4.Rows.AddRange(New DevExpress.XtraReports.UI.XRTableRow() {Me.XrTableRow62, Me.XrTableRow63})
+        Me.XrTable4.SizeF = New System.Drawing.SizeF(787.9999!, 36.51965!)
+        Me.XrTable4.StylePriority.UseFont = False
+        Me.XrTable4.StylePriority.UseTextAlignment = False
+        Me.XrTable4.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter
+        '
+        'XrTableRow62
+        '
+        Me.XrTableRow62.Cells.AddRange(New DevExpress.XtraReports.UI.XRTableCell() {Me.XrTableCell274, Me.lblTANGGAL})
+        Me.XrTableRow62.Name = "XrTableRow62"
+        Me.XrTableRow62.Weight = 1.0R
+        '
+        'XrTableCell274
+        '
+        Me.XrTableCell274.Name = "XrTableCell274"
+        Me.XrTableCell274.Weight = 1.38050033817671R
+        '
+        'lblTANGGAL
+        '
+        Me.lblTANGGAL.Name = "lblTANGGAL"
+        Me.lblTANGGAL.Weight = 1.50195919540433R
+        '
+        'XrTableRow63
+        '
+        Me.XrTableRow63.Cells.AddRange(New DevExpress.XtraReports.UI.XRTableCell() {Me.XrTableCell275, Me.XrTableCell276})
+        Me.XrTableRow63.Name = "XrTableRow63"
+        Me.XrTableRow63.Weight = 1.0R
+        '
+        'XrTableCell275
+        '
+        Me.XrTableCell275.Name = "XrTableCell275"
+        Me.XrTableCell275.Weight = 1.38050033817671R
+        '
+        'XrTableCell276
+        '
+        Me.XrTableCell276.Name = "XrTableCell276"
+        Me.XrTableCell276.Text = "Dokter Penanggung Jawab Pelayanan,"
+        Me.XrTableCell276.Weight = 1.50195919540433R
+        '
+        'XrPictureBox3
+        '
+        Me.XrPictureBox3.Borders = DevExpress.XtraPrinting.BorderSide.None
+        Me.XrPictureBox3.LocationFloat = New DevExpress.Utils.PointFloat(531.3948!, 643.187!)
+        Me.XrPictureBox3.Name = "XrPictureBox3"
+        Me.XrPictureBox3.SizeF = New System.Drawing.SizeF(115.3621!, 90.4659!)
+        Me.XrPictureBox3.Sizing = DevExpress.XtraPrinting.ImageSizeMode.StretchImage
+        Me.XrPictureBox3.StylePriority.UseBorders = False
+        '
+        'XrPictureBox5
+        '
+        Me.XrPictureBox5.Borders = DevExpress.XtraPrinting.BorderSide.None
+        Me.XrPictureBox5.LocationFloat = New DevExpress.Utils.PointFloat(377.3979!, 701.986!)
+        Me.XrPictureBox5.Name = "XrPictureBox5"
+        Me.XrPictureBox5.SizeF = New System.Drawing.SizeF(410.6018!, 64.45825!)
+        Me.XrPictureBox5.Sizing = DevExpress.XtraPrinting.ImageSizeMode.StretchImage
+        Me.XrPictureBox5.StylePriority.UseBorders = False
+        '
+        'lblNamaDokter
+        '
+        Me.lblNamaDokter.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("Text", Nothing, "NAMADOKTER")})
+        Me.lblNamaDokter.Font = New System.Drawing.Font("Times New Roman", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.lblNamaDokter.LocationFloat = New DevExpress.Utils.PointFloat(377.3979!, 746.444!)
+        Me.lblNamaDokter.Name = "lblNamaDokter"
+        Me.lblNamaDokter.Padding = New DevExpress.XtraPrinting.PaddingInfo(2, 2, 0, 0, 100.0!)
+        Me.lblNamaDokter.SizeF = New System.Drawing.SizeF(410.6018!, 20.0!)
+        Me.lblNamaDokter.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter
+        '
+        'XrTableRow23
+        '
+        Me.XrTableRow23.Cells.AddRange(New DevExpress.XtraReports.UI.XRTableCell() {Me.XrTableCell87})
+        Me.XrTableRow23.Name = "XrTableRow23"
+        Me.XrTableRow23.Weight = 1.0R
+        '
+        'XrTableCell87
+        '
+        Me.XrTableCell87.Borders = DevExpress.XtraPrinting.BorderSide.Left
+        Me.XrTableCell87.Name = "XrTableCell87"
+        Me.XrTableCell87.Padding = New DevExpress.XtraPrinting.PaddingInfo(20, 0, 0, 0, 100.0!)
+        Me.XrTableCell87.StylePriority.UseBorders = False
+        Me.XrTableCell87.StylePriority.UsePadding = False
+        Me.XrTableCell87.Weight = 7.10675512821351R
+        '
+        'XrTableRow24
+        '
+        Me.XrTableRow24.Cells.AddRange(New DevExpress.XtraReports.UI.XRTableCell() {Me.XrTableCell126})
+        Me.XrTableRow24.Name = "XrTableRow24"
+        Me.XrTableRow24.Weight = 1.0R
+        '
+        'XrTableCell126
+        '
+        Me.XrTableCell126.Borders = DevExpress.XtraPrinting.BorderSide.Left
+        Me.XrTableCell126.Name = "XrTableCell126"
+        Me.XrTableCell126.Padding = New DevExpress.XtraPrinting.PaddingInfo(20, 0, 0, 0, 100.0!)
+        Me.XrTableCell126.StylePriority.UseBorders = False
+        Me.XrTableCell126.StylePriority.UsePadding = False
+        Me.XrTableCell126.Weight = 7.10675512821351R
         '
         'sBB
         '
@@ -4487,8 +4522,14 @@ Partial Public Class xtraMedicalCheckUp
         '
         'sTanggalLahir
         '
-        Me.sTanggalLahir.Expression = "[MemoEdit38] + ' Umur ' +[MemoEdit40]"
+        Me.sTanggalLahir.Expression = "[MemoEdit38] + ' , Umur : ' +[MemoEdit40]"
         Me.sTanggalLahir.Name = "sTanggalLahir"
+        '
+        'sNamaPasien
+        '
+        Me.sNamaPasien.Expression = "[NAMAPASIEN] + Iif([MemoEdit39] = 'Laki-laki', ' (L)', Iif([MemoEdit39] = 'Peremp" &
+    "uan', ' (P)', ''))"
+        Me.sNamaPasien.Name = "sNamaPasien"
         '
         'bindingSource
         '
@@ -4502,7 +4543,7 @@ Partial Public Class xtraMedicalCheckUp
         'xtraMedicalCheckUp
         '
         Me.Bands.AddRange(New DevExpress.XtraReports.UI.Band() {Me.Detail, Me.TopMargin, Me.BottomMargin, Me.ReportHeader, Me.GroupHeader1})
-        Me.CalculatedFields.AddRange(New DevExpress.XtraReports.UI.CalculatedField() {Me.sBB, Me.sBMI, Me.sTB, Me.sVital, Me.sN, Me.sS, Me.sR, Me.sTanggalLahir, Me.sDataS})
+        Me.CalculatedFields.AddRange(New DevExpress.XtraReports.UI.CalculatedField() {Me.sBB, Me.sBMI, Me.sTB, Me.sVital, Me.sN, Me.sS, Me.sR, Me.sTanggalLahir, Me.sNamaPasien, Me.sDataS})
         Me.DataSource = Me.bindingSource
         Me.Margins = New System.Drawing.Printing.Margins(22, 16, 20, 24)
         Me.PageHeight = 1169
@@ -4515,10 +4556,11 @@ Partial Public Class xtraMedicalCheckUp
         Me.Watermark.ImageTransparency = 195
         CType(Me.XrTable1, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.XrTable2, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Me.XrTable4, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.XrTable6, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.XrTable5, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.XrTable3, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.XrTable7, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.XrTable4, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.bindingSource, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me, System.ComponentModel.ISupportInitialize).EndInit()
 
@@ -4566,20 +4608,20 @@ Partial Public Class xtraMedicalCheckUp
     Friend WithEvents XrTableCell23 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell24 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrCheckBox2 As DevExpress.XtraReports.UI.XRCheckBox
-    Friend WithEvents XrCheckBox1 As DevExpress.XtraReports.UI.XRCheckBox
+    Friend WithEvents XrCheckBox1 As DevExpress.XtraReports.UI.XRLabel
     Friend WithEvents XrTableCell48 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableRow9 As DevExpress.XtraReports.UI.XRTableRow
     Friend WithEvents XrTableCell25 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell26 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell27 As DevExpress.XtraReports.UI.XRTableCell
-    Friend WithEvents XrCheckBox3 As DevExpress.XtraReports.UI.XRCheckBox
+    Friend WithEvents XrCheckBox3 As DevExpress.XtraReports.UI.XRLabel
     Friend WithEvents XrCheckBox4 As DevExpress.XtraReports.UI.XRCheckBox
     Friend WithEvents XrTableCell49 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableRow10 As DevExpress.XtraReports.UI.XRTableRow
     Friend WithEvents XrTableCell28 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell29 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell30 As DevExpress.XtraReports.UI.XRTableCell
-    Friend WithEvents XrCheckBox5 As DevExpress.XtraReports.UI.XRCheckBox
+    Friend WithEvents XrCheckBox5 As DevExpress.XtraReports.UI.XRLabel
     Friend WithEvents XrCheckBox6 As DevExpress.XtraReports.UI.XRCheckBox
     Friend WithEvents XrTableCell50 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableRow11 As DevExpress.XtraReports.UI.XRTableRow
@@ -4588,20 +4630,20 @@ Partial Public Class xtraMedicalCheckUp
     Friend WithEvents XrTableCell33 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell51 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrCheckBox8 As DevExpress.XtraReports.UI.XRCheckBox
-    Friend WithEvents XrCheckBox7 As DevExpress.XtraReports.UI.XRCheckBox
+    Friend WithEvents XrCheckBox7 As DevExpress.XtraReports.UI.XRLabel
     Friend WithEvents XrTableRow12 As DevExpress.XtraReports.UI.XRTableRow
     Friend WithEvents XrTableCell21 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell34 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell35 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell38 As DevExpress.XtraReports.UI.XRTableCell
-    Friend WithEvents XrCheckBox9 As DevExpress.XtraReports.UI.XRCheckBox
+    Friend WithEvents XrCheckBox9 As DevExpress.XtraReports.UI.XRLabel
     Friend WithEvents XrCheckBox10 As DevExpress.XtraReports.UI.XRCheckBox
     Friend WithEvents XrTableRow13 As DevExpress.XtraReports.UI.XRTableRow
     Friend WithEvents XrTableCell40 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell41 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell42 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell46 As DevExpress.XtraReports.UI.XRTableCell
-    Friend WithEvents XrCheckBox11 As DevExpress.XtraReports.UI.XRCheckBox
+    Friend WithEvents XrCheckBox11 As DevExpress.XtraReports.UI.XRLabel
     Friend WithEvents XrCheckBox12 As DevExpress.XtraReports.UI.XRCheckBox
     Friend WithEvents XrTableRow14 As DevExpress.XtraReports.UI.XRTableRow
     Friend WithEvents XrTableCell52 As DevExpress.XtraReports.UI.XRTableCell
@@ -4637,7 +4679,9 @@ Partial Public Class xtraMedicalCheckUp
     Friend WithEvents XrTableCell65 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell66 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents GroupHeader1 As DevExpress.XtraReports.UI.GroupHeaderBand
+    Friend WithEvents SubBand1 As DevExpress.XtraReports.UI.SubBand
     Friend WithEvents XrTable3 As DevExpress.XtraReports.UI.XRTable
+    Friend WithEvents XrTable7 As DevExpress.XtraReports.UI.XRTable
     Friend WithEvents XrTableRow21 As DevExpress.XtraReports.UI.XRTableRow
     Friend WithEvents XrTableCell68 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell69 As DevExpress.XtraReports.UI.XRTableCell
@@ -4707,7 +4751,7 @@ Partial Public Class xtraMedicalCheckUp
     Friend WithEvents XrTableCell137 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrCheckBox18 As DevExpress.XtraReports.UI.XRCheckBox
     Friend WithEvents XrCheckBox17 As DevExpress.XtraReports.UI.XRCheckBox
-    Friend WithEvents XrCheckBox16 As DevExpress.XtraReports.UI.XRCheckBox
+    Friend WithEvents XrCheckBox16 As DevExpress.XtraReports.UI.XRLabel
     Friend WithEvents XrTableRow39 As DevExpress.XtraReports.UI.XRTableRow
     Friend WithEvents XrTableCell142 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell143 As DevExpress.XtraReports.UI.XRTableCell
@@ -4722,6 +4766,7 @@ Partial Public Class xtraMedicalCheckUp
     Friend WithEvents sS As DevExpress.XtraReports.UI.CalculatedField
     Friend WithEvents sR As DevExpress.XtraReports.UI.CalculatedField
     Friend WithEvents sTanggalLahir As DevExpress.XtraReports.UI.CalculatedField
+    Friend WithEvents sNamaPasien As DevExpress.XtraReports.UI.CalculatedField
     Friend WithEvents XrTableRow40 As DevExpress.XtraReports.UI.XRTableRow
     Friend WithEvents XrTableCell146 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell147 As DevExpress.XtraReports.UI.XRTableCell
@@ -4824,8 +4869,8 @@ Partial Public Class xtraMedicalCheckUp
     Friend WithEvents XrTableCell228 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell229 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell230 As DevExpress.XtraReports.UI.XRTableCell
-    Friend WithEvents XrCheckBox63 As DevExpress.XtraReports.UI.XRCheckBox
-    Friend WithEvents XrCheckBox64 As DevExpress.XtraReports.UI.XRCheckBox
+    Friend WithEvents XrCheckBox63 As DevExpress.XtraReports.UI.XRLabel
+    Friend WithEvents XrCheckBox64 As DevExpress.XtraReports.UI.XRLabel
     Friend WithEvents XrTableRow49 As DevExpress.XtraReports.UI.XRTableRow
     Friend WithEvents XrTableCell235 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell237 As DevExpress.XtraReports.UI.XRTableCell
@@ -4864,36 +4909,36 @@ Partial Public Class xtraMedicalCheckUp
     Friend WithEvents XrTableCell328 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell88 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell95 As DevExpress.XtraReports.UI.XRTableCell
-    Friend WithEvents XrCheckBox51 As DevExpress.XtraReports.UI.XRCheckBox
-    Friend WithEvents XrCheckBox52 As DevExpress.XtraReports.UI.XRCheckBox
+    Friend WithEvents XrCheckBox51 As DevExpress.XtraReports.UI.XRLabel
+    Friend WithEvents XrCheckBox52 As DevExpress.XtraReports.UI.XRLabel
     Friend WithEvents XrTableCell179 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell190 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell200 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell329 As DevExpress.XtraReports.UI.XRTableCell
-    Friend WithEvents XrCheckBox57 As DevExpress.XtraReports.UI.XRCheckBox
-    Friend WithEvents XrCheckBox58 As DevExpress.XtraReports.UI.XRCheckBox
+    Friend WithEvents XrCheckBox57 As DevExpress.XtraReports.UI.XRLabel
+    Friend WithEvents XrCheckBox58 As DevExpress.XtraReports.UI.XRLabel
     Friend WithEvents XrTableRow73 As DevExpress.XtraReports.UI.XRTableRow
     Friend WithEvents XrTableCell330 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell331 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell332 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell89 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell97 As DevExpress.XtraReports.UI.XRTableCell
-    Friend WithEvents XrCheckBox53 As DevExpress.XtraReports.UI.XRCheckBox
-    Friend WithEvents XrCheckBox54 As DevExpress.XtraReports.UI.XRCheckBox
+    Friend WithEvents XrCheckBox53 As DevExpress.XtraReports.UI.XRLabel
+    Friend WithEvents XrCheckBox54 As DevExpress.XtraReports.UI.XRLabel
     Friend WithEvents XrTableCell180 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell191 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell207 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell333 As DevExpress.XtraReports.UI.XRTableCell
-    Friend WithEvents XrCheckBox59 As DevExpress.XtraReports.UI.XRCheckBox
-    Friend WithEvents XrCheckBox60 As DevExpress.XtraReports.UI.XRCheckBox
+    Friend WithEvents XrCheckBox59 As DevExpress.XtraReports.UI.XRLabel
+    Friend WithEvents XrCheckBox60 As DevExpress.XtraReports.UI.XRLabel
     Friend WithEvents XrTableRow19 As DevExpress.XtraReports.UI.XRTableRow
     Friend WithEvents XrTableCell67 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell76 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell77 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell90 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell98 As DevExpress.XtraReports.UI.XRTableCell
-    Friend WithEvents XrCheckBox55 As DevExpress.XtraReports.UI.XRCheckBox
-    Friend WithEvents XrCheckBox56 As DevExpress.XtraReports.UI.XRCheckBox
+    Friend WithEvents XrCheckBox55 As DevExpress.XtraReports.UI.XRLabel
+    Friend WithEvents XrCheckBox56 As DevExpress.XtraReports.UI.XRLabel
     Friend WithEvents XrTableCell181 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell198 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell208 As DevExpress.XtraReports.UI.XRTableCell
@@ -4908,8 +4953,8 @@ Partial Public Class xtraMedicalCheckUp
     Friend WithEvents XrTableCell199 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell209 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell83 As DevExpress.XtraReports.UI.XRTableCell
-    Friend WithEvents XrCheckBox61 As DevExpress.XtraReports.UI.XRCheckBox
-    Friend WithEvents XrCheckBox62 As DevExpress.XtraReports.UI.XRCheckBox
+    Friend WithEvents XrCheckBox61 As DevExpress.XtraReports.UI.XRLabel
+    Friend WithEvents XrCheckBox62 As DevExpress.XtraReports.UI.XRLabel
     Friend WithEvents XrTableRow33 As DevExpress.XtraReports.UI.XRTableRow
     Friend WithEvents XrTableCell217 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell221 As DevExpress.XtraReports.UI.XRTableCell
@@ -4940,43 +4985,43 @@ Partial Public Class xtraMedicalCheckUp
     Friend WithEvents XrTableCell256 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell257 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell258 As DevExpress.XtraReports.UI.XRTableCell
-    Friend WithEvents XrCheckBox65 As DevExpress.XtraReports.UI.XRCheckBox
-    Friend WithEvents XrCheckBox66 As DevExpress.XtraReports.UI.XRCheckBox
-    Friend WithEvents XrCheckBox67 As DevExpress.XtraReports.UI.XRCheckBox
-    Friend WithEvents XrCheckBox68 As DevExpress.XtraReports.UI.XRCheckBox
-    Friend WithEvents XrCheckBox69 As DevExpress.XtraReports.UI.XRCheckBox
-    Friend WithEvents XrCheckBox70 As DevExpress.XtraReports.UI.XRCheckBox
-    Friend WithEvents XrCheckBox71 As DevExpress.XtraReports.UI.XRCheckBox
-    Friend WithEvents XrCheckBox72 As DevExpress.XtraReports.UI.XRCheckBox
-    Friend WithEvents XrCheckBox73 As DevExpress.XtraReports.UI.XRCheckBox
-    Friend WithEvents XrCheckBox74 As DevExpress.XtraReports.UI.XRCheckBox
-    Friend WithEvents XrCheckBox75 As DevExpress.XtraReports.UI.XRCheckBox
-    Friend WithEvents XrCheckBox76 As DevExpress.XtraReports.UI.XRCheckBox
-    Friend WithEvents XrCheckBox77 As DevExpress.XtraReports.UI.XRCheckBox
-    Friend WithEvents XrCheckBox78 As DevExpress.XtraReports.UI.XRCheckBox
-    Friend WithEvents XrCheckBox79 As DevExpress.XtraReports.UI.XRCheckBox
-    Friend WithEvents XrCheckBox80 As DevExpress.XtraReports.UI.XRCheckBox
-    Friend WithEvents XrCheckBox81 As DevExpress.XtraReports.UI.XRCheckBox
-    Friend WithEvents XrCheckBox82 As DevExpress.XtraReports.UI.XRCheckBox
-    Friend WithEvents XrCheckBox83 As DevExpress.XtraReports.UI.XRCheckBox
-    Friend WithEvents XrCheckBox84 As DevExpress.XtraReports.UI.XRCheckBox
-    Friend WithEvents XrCheckBox85 As DevExpress.XtraReports.UI.XRCheckBox
-    Friend WithEvents XrCheckBox86 As DevExpress.XtraReports.UI.XRCheckBox
-    Friend WithEvents XrCheckBox87 As DevExpress.XtraReports.UI.XRCheckBox
-    Friend WithEvents XrCheckBox88 As DevExpress.XtraReports.UI.XRCheckBox
-    Friend WithEvents XrCheckBox89 As DevExpress.XtraReports.UI.XRCheckBox
-    Friend WithEvents XrCheckBox90 As DevExpress.XtraReports.UI.XRCheckBox
-    Friend WithEvents XrCheckBox91 As DevExpress.XtraReports.UI.XRCheckBox
-    Friend WithEvents XrCheckBox92 As DevExpress.XtraReports.UI.XRCheckBox
-    Friend WithEvents XrCheckBox93 As DevExpress.XtraReports.UI.XRCheckBox
-    Friend WithEvents XrCheckBox94 As DevExpress.XtraReports.UI.XRCheckBox
+    Friend WithEvents XrCheckBox65 As DevExpress.XtraReports.UI.XRLabel
+    Friend WithEvents XrCheckBox66 As DevExpress.XtraReports.UI.XRLabel
+    Friend WithEvents XrCheckBox67 As DevExpress.XtraReports.UI.XRLabel
+    Friend WithEvents XrCheckBox68 As DevExpress.XtraReports.UI.XRLabel
+    Friend WithEvents XrCheckBox69 As DevExpress.XtraReports.UI.XRLabel
+    Friend WithEvents XrCheckBox70 As DevExpress.XtraReports.UI.XRLabel
+    Friend WithEvents XrCheckBox71 As DevExpress.XtraReports.UI.XRLabel
+    Friend WithEvents XrCheckBox72 As DevExpress.XtraReports.UI.XRLabel
+    Friend WithEvents XrCheckBox73 As DevExpress.XtraReports.UI.XRLabel
+    Friend WithEvents XrCheckBox74 As DevExpress.XtraReports.UI.XRLabel
+    Friend WithEvents XrCheckBox75 As DevExpress.XtraReports.UI.XRLabel
+    Friend WithEvents XrCheckBox76 As DevExpress.XtraReports.UI.XRLabel
+    Friend WithEvents XrCheckBox77 As DevExpress.XtraReports.UI.XRLabel
+    Friend WithEvents XrCheckBox78 As DevExpress.XtraReports.UI.XRLabel
+    Friend WithEvents XrCheckBox79 As DevExpress.XtraReports.UI.XRLabel
+    Friend WithEvents XrCheckBox80 As DevExpress.XtraReports.UI.XRLabel
+    Friend WithEvents XrCheckBox81 As DevExpress.XtraReports.UI.XRLabel
+    Friend WithEvents XrCheckBox82 As DevExpress.XtraReports.UI.XRLabel
+    Friend WithEvents XrCheckBox83 As DevExpress.XtraReports.UI.XRLabel
+    Friend WithEvents XrCheckBox84 As DevExpress.XtraReports.UI.XRLabel
+    Friend WithEvents XrCheckBox85 As DevExpress.XtraReports.UI.XRLabel
+    Friend WithEvents XrCheckBox86 As DevExpress.XtraReports.UI.XRLabel
+    Friend WithEvents XrCheckBox87 As DevExpress.XtraReports.UI.XRLabel
+    Friend WithEvents XrCheckBox88 As DevExpress.XtraReports.UI.XRLabel
+    Friend WithEvents XrCheckBox89 As DevExpress.XtraReports.UI.XRLabel
+    Friend WithEvents XrCheckBox90 As DevExpress.XtraReports.UI.XRLabel
+    Friend WithEvents XrCheckBox91 As DevExpress.XtraReports.UI.XRLabel
+    Friend WithEvents XrCheckBox92 As DevExpress.XtraReports.UI.XRLabel
+    Friend WithEvents XrCheckBox93 As DevExpress.XtraReports.UI.XRLabel
+    Friend WithEvents XrCheckBox94 As DevExpress.XtraReports.UI.XRLabel
     Friend WithEvents XrTableRow55 As DevExpress.XtraReports.UI.XRTableRow
     Friend WithEvents XrTableCell259 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableRow57 As DevExpress.XtraReports.UI.XRTableRow
     Friend WithEvents XrTableCell260 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrCheckBox97 As DevExpress.XtraReports.UI.XRCheckBox
     Friend WithEvents XrCheckBox96 As DevExpress.XtraReports.UI.XRCheckBox
-    Friend WithEvents XrCheckBox95 As DevExpress.XtraReports.UI.XRCheckBox
+    Friend WithEvents XrCheckBox95 As DevExpress.XtraReports.UI.XRLabel
     Friend WithEvents XrTableRow56 As DevExpress.XtraReports.UI.XRTableRow
     Friend WithEvents XrTableCell261 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableRow58 As DevExpress.XtraReports.UI.XRTableRow
@@ -5003,7 +5048,7 @@ Partial Public Class xtraMedicalCheckUp
     Friend WithEvents XrTableCell275 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell276 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrPictureBox3 As DevExpress.XtraReports.UI.XRPictureBox
-    Friend WithEvents XrPictureBox5 As DevExpress.XtraReports.UI.XRPictureBox
+    Friend WithEvents lblNamaDokter As DevExpress.XtraReports.UI.XRLabel
     Friend WithEvents XrTableRow64 As DevExpress.XtraReports.UI.XRTableRow
     Friend WithEvents XrTableCell277 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell278 As DevExpress.XtraReports.UI.XRTableCell
@@ -5019,4 +5064,5 @@ Partial Public Class xtraMedicalCheckUp
     Friend WithEvents XrTableCell281 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents XrTableCell282 As DevExpress.XtraReports.UI.XRTableCell
     Friend WithEvents sDataS As DevExpress.XtraReports.UI.CalculatedField
+    Friend WithEvents XrPictureBox5 As DevExpress.XtraReports.UI.XRPictureBox
 End Class

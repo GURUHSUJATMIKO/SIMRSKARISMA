@@ -1,7 +1,11 @@
 Imports DataAccess
+Imports System.Globalization
+Imports System.Collections.Generic
+Imports Newtonsoft.Json
 
 Public Class xtraMedicalCheckUp
     Private watermarkImage As Bitmap
+    Private ReadOnly physicalStatusLabelWidths As New Dictionary(Of String, Single)(StringComparer.Ordinal)
 
     Private Sub xtra_BeforePrint(ByVal sender As System.Object, ByVal e As System.Drawing.Printing.PrintEventArgs) Handles MyBase.BeforePrint
         'Me.Watermark.Text = String.Empty
@@ -105,6 +109,127 @@ Public Class xtraMedicalCheckUp
 
         End Try
     End Sub
+
+    Private Sub XrTableCell15_BeforePrint(ByVal sender As Object, ByVal e As System.Drawing.Printing.PrintEventArgs) Handles XrTableCell15.BeforePrint
+        Dim examinationDate As Object = GetCurrentColumnValue("DATE")
+        If examinationDate Is Nothing OrElse Convert.IsDBNull(examinationDate) Then
+            XrTableCell15.Text = String.Empty
+            Return
+        End If
+
+        XrTableCell15.Text = Convert.ToDateTime(examinationDate).ToString("d MMMM yyyy", CultureInfo.GetCultureInfo("id-ID"))
+    End Sub
+
+    Private Sub AnamnesisStatus_BeforePrint(ByVal sender As Object, ByVal e As System.Drawing.Printing.PrintEventArgs) _
+        Handles XrCheckBox1.BeforePrint, XrCheckBox3.BeforePrint, XrCheckBox5.BeforePrint, XrCheckBox7.BeforePrint,
+                XrCheckBox9.BeforePrint, XrCheckBox11.BeforePrint
+        Dim statusLabel As DevExpress.XtraReports.UI.XRLabel = DirectCast(sender, DevExpress.XtraReports.UI.XRLabel)
+        Dim values As String() = Convert.ToString(statusLabel.Tag).Split("|"c)
+        If values.Length <> 4 Then
+            Throw New InvalidOperationException("Pasangan field status anamnesis tidak valid.")
+        End If
+
+        If IsSelected(GetCurrentColumnValue(values(0))) Then
+            statusLabel.Text = values(2)
+        ElseIf IsSelected(GetCurrentColumnValue(values(1))) Then
+            statusLabel.Text = values(3)
+        Else
+            statusLabel.Text = "-"
+        End If
+    End Sub
+
+    Private Sub ConclusionStatus_BeforePrint(ByVal sender As Object, ByVal e As System.Drawing.Printing.PrintEventArgs) Handles XrCheckBox95.BeforePrint
+        Dim selectedValues As New System.Collections.Generic.List(Of String)()
+        If IsSelected(GetCurrentColumnValue("CheckEdit93")) Then selectedValues.Add("Fit To Work")
+        If IsSelected(GetCurrentColumnValue("CheckEdit94")) Then selectedValues.Add("Unfit To Work")
+        If IsSelected(GetCurrentColumnValue("CheckEdit95")) Then selectedValues.Add("Fit With Note")
+
+        If selectedValues.Count = 0 Then
+            XrCheckBox95.Text = "-"
+        Else
+            XrCheckBox95.Text = String.Join(", ", selectedValues.ToArray())
+        End If
+    End Sub
+
+    Private Sub ColorBlindnessStatus_BeforePrint(ByVal sender As Object, ByVal e As System.Drawing.Printing.PrintEventArgs) Handles XrCheckBox16.BeforePrint
+        Dim selectedValues As New System.Collections.Generic.List(Of String)()
+        If IsSelected(GetCurrentColumnValue("CheckEdit16")) Then selectedValues.Add("Tidak Buta Warna")
+        If IsSelected(GetCurrentColumnValue("CheckEdit17")) Then selectedValues.Add("Buta Warna Total")
+        If IsSelected(GetCurrentColumnValue("CheckEdit18")) Then selectedValues.Add("Buta Warna Parsial")
+
+        If selectedValues.Count = 0 Then
+            XrCheckBox16.Text = "-"
+        Else
+            XrCheckBox16.Text = String.Join(", ", selectedValues.ToArray())
+        End If
+    End Sub
+
+    Private Sub CurrentIllnessHistoryText_BeforePrint(ByVal sender As Object, ByVal e As System.Drawing.Printing.PrintEventArgs) Handles XrTableCell48.BeforePrint
+        SetConditionalMemoText(XrTableCell48, "MemoEdit2", "CheckEdit2", "CheckEdit1")
+    End Sub
+
+    Private Sub FamilyHistoryText_BeforePrint(ByVal sender As Object, ByVal e As System.Drawing.Printing.PrintEventArgs) Handles XrTableCell50.BeforePrint
+        SetConditionalMemoText(XrTableCell50, "MemoEdit4", "CheckEdit6", "CheckEdit5")
+    End Sub
+
+    Private Sub SetConditionalMemoText(ByVal cell As DevExpress.XtraReports.UI.XRTableCell, ByVal memoField As String, ByVal selectedField As String, ByVal unselectedField As String)
+        Dim memoValue As Object = GetCurrentColumnValue(memoField)
+        If Not IsSelected(GetCurrentColumnValue(selectedField)) OrElse _
+            IsSelected(GetCurrentColumnValue(unselectedField)) OrElse _
+            memoValue Is Nothing OrElse Convert.IsDBNull(memoValue) Then
+            cell.Text = String.Empty
+        Else
+            cell.Text = Convert.ToString(memoValue)
+        End If
+    End Sub
+
+    Private Sub PhysicalStatus_BeforePrint(ByVal sender As Object, ByVal e As System.Drawing.Printing.PrintEventArgs) _
+        Handles XrCheckBox51.BeforePrint, XrCheckBox53.BeforePrint, XrCheckBox55.BeforePrint, XrCheckBox57.BeforePrint,
+                XrCheckBox59.BeforePrint, XrCheckBox61.BeforePrint, XrCheckBox63.BeforePrint, XrCheckBox65.BeforePrint,
+                XrCheckBox67.BeforePrint, XrCheckBox69.BeforePrint, XrCheckBox71.BeforePrint, XrCheckBox73.BeforePrint,
+                XrCheckBox75.BeforePrint, XrCheckBox77.BeforePrint, XrCheckBox79.BeforePrint, XrCheckBox81.BeforePrint,
+                XrCheckBox83.BeforePrint, XrCheckBox85.BeforePrint, XrCheckBox87.BeforePrint, XrCheckBox89.BeforePrint,
+                XrCheckBox91.BeforePrint, XrCheckBox93.BeforePrint
+        Dim statusLabel As DevExpress.XtraReports.UI.XRLabel = DirectCast(sender, DevExpress.XtraReports.UI.XRLabel)
+        Dim fields As String() = Convert.ToString(statusLabel.Tag).Split("|"c)
+        If fields.Length <> 2 Then
+            Throw New InvalidOperationException("Pasangan field status pemeriksaan fisik tidak valid.")
+        End If
+
+        If Not physicalStatusLabelWidths.ContainsKey(statusLabel.Name) Then
+            physicalStatusLabelWidths(statusLabel.Name) = statusLabel.WidthF
+        End If
+        statusLabel.WidthF = physicalStatusLabelWidths(statusLabel.Name)
+        statusLabel.CanGrow = False
+        statusLabel.Multiline = False
+        statusLabel.WordWrap = False
+
+        If IsSelected(GetCurrentColumnValue(fields(0))) Then
+            statusLabel.Text = "Normal"
+        ElseIf IsSelected(GetCurrentColumnValue(fields(1))) Then
+            statusLabel.Text = "Tidak Normal"
+            Dim serializedNotes As Object = GetCurrentColumnValue("HEADTOE_NOTES")
+            If serializedNotes IsNot Nothing AndAlso Not Convert.IsDBNull(serializedNotes) AndAlso _
+                Not String.IsNullOrWhiteSpace(Convert.ToString(serializedNotes)) Then
+                Dim notes As Dictionary(Of String, String) =
+                    JsonConvert.DeserializeObject(Of Dictionary(Of String, String))(Convert.ToString(serializedNotes))
+                Dim note As String = Nothing
+                If notes IsNot Nothing AndAlso notes.TryGetValue(fields(1), note) AndAlso Not String.IsNullOrWhiteSpace(note) Then
+                    statusLabel.Text &= ": " & note
+                    statusLabel.CanGrow = True
+                    statusLabel.Multiline = True
+                    statusLabel.WordWrap = True
+                    statusLabel.WidthF = statusLabel.Parent.WidthF - statusLabel.LocationFloat.X - 5
+                End If
+            End If
+        Else
+            statusLabel.Text = "-"
+        End If
+    End Sub
+
+    Private Function IsSelected(ByVal value As Object) As Boolean
+        Return value IsNot Nothing AndAlso Not Convert.IsDBNull(value) AndAlso Convert.ToBoolean(value)
+    End Function
 
     Private Sub xtra_Disposed(ByVal sender As Object, ByVal e As EventArgs) Handles MyBase.Disposed
         If watermarkImage IsNot Nothing Then
