@@ -4,12 +4,19 @@ Imports System.Linq
 Imports System.Data.SqlClient
 
 Public Class frmKonsulDokter
+    Private _kdDoctorDari As String
+    Private _kdDoctorKepada As String
+    Private _isMembuatKonsul As Boolean = True
+
     Public Sub fn_LoadMe(ByVal sRegister As String, ByVal KDDOCTOR As String, ByVal KDDOCTORKEPADA As String, ByVal SEQ As String, ByVal ISIKONSUL As String, ByVal JAWABKOSNUL As String, ByVal tanggal_isi As String, ByVal tanggal_jawab As String)
         txtKDREG.Text = sRegister
-        grdDPJPUtama.Text = KDDOCTOR
-        grdDPJP.Text = KDDOCTORKEPADA
+        _kdDoctorDari = KDDOCTOR
+        _kdDoctorKepada = KDDOCTORKEPADA
         txtKONSUL.Text = ISIKONSUL
+        _isMembuatKonsul = String.IsNullOrWhiteSpace(ISIKONSUL)
+        txtKONSUL.Properties.ReadOnly = Not _isMembuatKonsul
         txtJAWABKONSUL.Text = JAWABKOSNUL
+        txtJAWABKONSUL.Properties.ReadOnly = _isMembuatKonsul
         cboSEQ.Text = SEQ
 
         If tanggal_isi = "" Then
@@ -25,6 +32,10 @@ Public Class frmKonsulDokter
     End Sub
     Private Sub Form_Load(ByVal sender As Object, ByVal e As System.EventArgs) Handles Me.Load
         fn_LoadDokter()
+        grdDPJPUtama.EditValue = _kdDoctorDari
+        grdDPJP.EditValue = _kdDoctorKepada
+        grdDPJPUtama.Properties.ReadOnly = Not _isMembuatKonsul
+        grdDPJP.Properties.ReadOnly = Not _isMembuatKonsul
         sKONSULTASI = ""
     End Sub
     Private Sub Form_Closing(ByVal sender As Object, ByVal e As System.Windows.Forms.FormClosingEventArgs) Handles Me.FormClosing
