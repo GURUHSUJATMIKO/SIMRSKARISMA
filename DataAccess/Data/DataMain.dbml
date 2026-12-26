@@ -10165,56 +10165,6 @@
       <Association Name="M_DOCTOR_S_REQ_BHP_H" Member="M_DOCTOR" ThisKey="KDDOCTOR" OtherKey="KDDOCTOR" Type="M_DOCTOR" IsForeignKey="true" />
     </Type>
   </Table>
-  <Table Name="dbo.S_REQ_CPPT" Member="S_REQ_CPPTs">
-    <Type Name="S_REQ_CPPT">
-      <Column Name="DATECREATED" Type="System.DateTime" DbType="SmallDateTime NOT NULL" CanBeNull="false" />
-      <Column Name="DATEUPDATED" Type="System.DateTime" DbType="SmallDateTime NOT NULL" CanBeNull="false" />
-      <Column Name="DATE" Type="System.DateTime" DbType="SmallDateTime NOT NULL" CanBeNull="false" />
-      <Column Name="KDCPPT" Type="System.String" DbType="NVarChar(50) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
-      <Column Name="KDCUSTOMER" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
-      <Column Name="KDPENDAFTARAN" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
-      <Column Name="PROFESI" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
-      <Column Name="NAMAPASIEN" Type="System.String" DbType="NVarChar(MAX) NOT NULL" CanBeNull="false" />
-      <Column Name="JK" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
-      <Column Name="NIK" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
-      <Column Name="TEMPATLAHIR" Type="System.String" DbType="NVarChar(MAX) NOT NULL" CanBeNull="false" />
-      <Column Name="TANGGALLAHIR" Type="System.DateTime" DbType="SmallDateTime NOT NULL" CanBeNull="false" />
-      <Column Name="AGAMA" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
-      <Column Name="PENJAMIN" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
-      <Column Name="NOTELEPON" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
-      <Column Name="SUKU" Type="System.String" DbType="NVarChar(MAX) NOT NULL" CanBeNull="false" />
-      <Column Name="ALAMAT" Type="System.String" DbType="NVarChar(MAX) NOT NULL" CanBeNull="false" />
-      <Column Name="SUBJEKTIF" Type="System.String" DbType="NVarChar(MAX) NOT NULL" CanBeNull="false" />
-      <Column Name="OBJEKTIF" Type="System.String" DbType="NVarChar(MAX) NOT NULL" CanBeNull="false" />
-      <Column Name="ASSEMENT" Type="System.String" DbType="NVarChar(MAX) NOT NULL" CanBeNull="false" />
-      <Column Name="PLANNING" Type="System.String" DbType="NVarChar(MAX) NOT NULL" CanBeNull="false" />
-      <Column Name="KDUSER" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
-      <Column Name="ISCHEKED" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
-      <Column Name="HANDOVERPEMBERI_TANGGAL" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
-      <Column Name="HANDOVERPEMBERI_KDUSER" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
-      <Column Name="HANDOVERPENERIMA_TANGGAL" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
-      <Column Name="HANDOVERPENERIMA_KDUSER" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
-      <Column Name="NILAIKRITISPEMBERI_TANGGAL" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
-      <Column Name="NILAIKRITISPEMBERI_KDUSER" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
-      <Column Name="NILAIKRITISPENERIMA_TANGGAL" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
-      <Column Name="NILAIKRITISPENERIMA_KDUSER" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
-      <Column Name="SBARPEMBERI_TANGGAL" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
-      <Column Name="SBARPEMBERI_KDUSER" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
-      <Column Name="SBARPENERIMA_TANGGAL" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
-      <Column Name="SBARPENERIMA_KDUSER" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
-      <Column Name="KETERANGAN_1" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
-      <Column Name="KETERANGAN_2" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
-      <Column Name="KETERANGAN_3" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
-      <Association Name="S_REQ_CPPT_S_REQ_CPPT_ACCPERAWAT" Member="S_REQ_CPPT_ACCPERAWATs" ThisKey="KDCPPT" OtherKey="KDCPPT" Type="S_REQ_CPPT_ACCPERAWAT" />
-      <Association Name="S_REQ_CPPT_S_REQ_CPPT_DIAGNOSA" Member="S_REQ_CPPT_DIAGNOSAs" ThisKey="KDCPPT" OtherKey="KDCPPT" Type="S_REQ_CPPT_DIAGNOSA" />
-      <Association Name="S_REQ_CPPT_S_REQ_CPPT_LAINNYA" Member="S_REQ_CPPT_LAINNYA" ThisKey="KDCPPT" OtherKey="KDCPPT" Type="S_REQ_CPPT_LAINNYA" Cardinality="One" />
-      <Association Name="S_REQ_CPPT_S_REQ_CPPT_LAINNYA_TAMBAH" Member="S_REQ_CPPT_LAINNYA_TAMBAH" ThisKey="KDCPPT" OtherKey="KDCPPT" Type="S_REQ_CPPT_LAINNYA_TAMBAH" Cardinality="One" />
-      <Association Name="S_REQ_CPPT_S_REQ_CPPT_OBATRAWATINAP" Member="S_REQ_CPPT_OBATRAWATINAPs" ThisKey="KDCPPT" OtherKey="KDCPPT" Type="S_REQ_CPPT_OBATRAWATINAP" />
-      <Association Name="S_REQ_CPPT_S_REQ_CPPT_PENUNJANGRAWATINAP" Member="S_REQ_CPPT_PENUNJANGRAWATINAPs" ThisKey="KDCPPT" OtherKey="KDCPPT" Type="S_REQ_CPPT_PENUNJANGRAWATINAP" />
-      <Association Name="S_REQ_CPPT_S_REQ_CPPT_PROSEDUR" Member="S_REQ_CPPT_PROSEDURs" ThisKey="KDCPPT" OtherKey="KDCPPT" Type="S_REQ_CPPT_PROSEDUR" />
-      <Association Name="S_REQ_CPPT_S_REQ_CPPT_TINDAKANRAWATINAP" Member="S_REQ_CPPT_TINDAKANRAWATINAPs" ThisKey="KDCPPT" OtherKey="KDCPPT" Type="S_REQ_CPPT_TINDAKANRAWATINAP" />
-    </Type>
-  </Table>
   <Table Name="dbo.S_REQ_CPPT_ACCPERAWAT" Member="S_REQ_CPPT_ACCPERAWATs">
     <Type Name="S_REQ_CPPT_ACCPERAWAT">
       <Column Name="DATECREATED" Type="System.DateTime" DbType="SmallDateTime NOT NULL" CanBeNull="false" />
@@ -12129,6 +12079,56 @@
       <Column Name="TEXTEDIT28" Type="System.String" DbType="NVarChar(255) NOT NULL" CanBeNull="false" />
       <Column Name="TEXTEDIT29" Type="System.String" DbType="NVarChar(255) NOT NULL" CanBeNull="false" />
       <Column Name="TEXTEDIT30" Type="System.String" DbType="NVarChar(255) NOT NULL" CanBeNull="false" />
+    </Type>
+  </Table>
+  <Table Name="dbo.S_REQ_CPPT" Member="S_REQ_CPPTs">
+    <Type Name="S_REQ_CPPT">
+      <Column Name="DATECREATED" Type="System.DateTime" DbType="SmallDateTime NOT NULL" CanBeNull="false" />
+      <Column Name="DATEUPDATED" Type="System.DateTime" DbType="SmallDateTime NOT NULL" CanBeNull="false" />
+      <Column Name="DATE" Type="System.DateTime" DbType="SmallDateTime NOT NULL" CanBeNull="false" />
+      <Column Name="KDCPPT" Type="System.String" DbType="NVarChar(50) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="KDCUSTOMER" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="KDPENDAFTARAN" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="PROFESI" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="NAMAPASIEN" Type="System.String" DbType="NVarChar(MAX) NOT NULL" CanBeNull="false" />
+      <Column Name="JK" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="NIK" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="TEMPATLAHIR" Type="System.String" DbType="NVarChar(MAX) NOT NULL" CanBeNull="false" />
+      <Column Name="TANGGALLAHIR" Type="System.DateTime" DbType="SmallDateTime NOT NULL" CanBeNull="false" />
+      <Column Name="AGAMA" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="PENJAMIN" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="NOTELEPON" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="SUKU" Type="System.String" DbType="NVarChar(MAX) NOT NULL" CanBeNull="false" />
+      <Column Name="ALAMAT" Type="System.String" DbType="NVarChar(MAX) NOT NULL" CanBeNull="false" />
+      <Column Name="SUBJEKTIF" Type="System.String" DbType="NVarChar(MAX) NOT NULL" CanBeNull="false" />
+      <Column Name="OBJEKTIF" Type="System.String" DbType="NVarChar(MAX) NOT NULL" CanBeNull="false" />
+      <Column Name="ASSEMENT" Type="System.String" DbType="NVarChar(MAX) NOT NULL" CanBeNull="false" />
+      <Column Name="PLANNING" Type="System.String" DbType="NVarChar(MAX) NOT NULL" CanBeNull="false" />
+      <Column Name="KDUSER" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="ISCHEKED" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+      <Column Name="HANDOVERPEMBERI_TANGGAL" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="HANDOVERPEMBERI_KDUSER" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="HANDOVERPENERIMA_TANGGAL" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="HANDOVERPENERIMA_KDUSER" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="NILAIKRITISPEMBERI_TANGGAL" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="NILAIKRITISPEMBERI_KDUSER" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="NILAIKRITISPENERIMA_TANGGAL" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="NILAIKRITISPENERIMA_KDUSER" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="SBARPEMBERI_TANGGAL" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="SBARPEMBERI_KDUSER" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="SBARPENERIMA_TANGGAL" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="SBARPENERIMA_KDUSER" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="KETERANGAN_1" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="KETERANGAN_2" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="KETERANGAN_3" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Association Name="S_REQ_CPPT_S_REQ_CPPT_ACCPERAWAT" Member="S_REQ_CPPT_ACCPERAWATs" ThisKey="KDCPPT" OtherKey="KDCPPT" Type="S_REQ_CPPT_ACCPERAWAT" />
+      <Association Name="S_REQ_CPPT_S_REQ_CPPT_DIAGNOSA" Member="S_REQ_CPPT_DIAGNOSAs" ThisKey="KDCPPT" OtherKey="KDCPPT" Type="S_REQ_CPPT_DIAGNOSA" />
+      <Association Name="S_REQ_CPPT_S_REQ_CPPT_LAINNYA" Member="S_REQ_CPPT_LAINNYA" ThisKey="KDCPPT" OtherKey="KDCPPT" Type="S_REQ_CPPT_LAINNYA" Cardinality="One" />
+      <Association Name="S_REQ_CPPT_S_REQ_CPPT_LAINNYA_TAMBAH" Member="S_REQ_CPPT_LAINNYA_TAMBAH" ThisKey="KDCPPT" OtherKey="KDCPPT" Type="S_REQ_CPPT_LAINNYA_TAMBAH" Cardinality="One" />
+      <Association Name="S_REQ_CPPT_S_REQ_CPPT_OBATRAWATINAP" Member="S_REQ_CPPT_OBATRAWATINAPs" ThisKey="KDCPPT" OtherKey="KDCPPT" Type="S_REQ_CPPT_OBATRAWATINAP" />
+      <Association Name="S_REQ_CPPT_S_REQ_CPPT_PENUNJANGRAWATINAP" Member="S_REQ_CPPT_PENUNJANGRAWATINAPs" ThisKey="KDCPPT" OtherKey="KDCPPT" Type="S_REQ_CPPT_PENUNJANGRAWATINAP" />
+      <Association Name="S_REQ_CPPT_S_REQ_CPPT_PROSEDUR" Member="S_REQ_CPPT_PROSEDURs" ThisKey="KDCPPT" OtherKey="KDCPPT" Type="S_REQ_CPPT_PROSEDUR" />
+      <Association Name="S_REQ_CPPT_S_REQ_CPPT_TINDAKANRAWATINAP" Member="S_REQ_CPPT_TINDAKANRAWATINAPs" ThisKey="KDCPPT" OtherKey="KDCPPT" Type="S_REQ_CPPT_TINDAKANRAWATINAP" />
     </Type>
   </Table>
 </Database>

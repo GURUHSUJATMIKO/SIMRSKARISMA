@@ -1405,12 +1405,6 @@ Partial Public Class DataMainDataContext
     End Sub
   Partial Private Sub DeleteS_REQ_BHP_H(instance As S_REQ_BHP_H)
     End Sub
-  Partial Private Sub InsertS_REQ_CPPT(instance As S_REQ_CPPT)
-    End Sub
-  Partial Private Sub UpdateS_REQ_CPPT(instance As S_REQ_CPPT)
-    End Sub
-  Partial Private Sub DeleteS_REQ_CPPT(instance As S_REQ_CPPT)
-    End Sub
   Partial Private Sub InsertS_REQ_CPPT_ACCPERAWAT(instance As S_REQ_CPPT_ACCPERAWAT)
     End Sub
   Partial Private Sub UpdateS_REQ_CPPT_ACCPERAWAT(instance As S_REQ_CPPT_ACCPERAWAT)
@@ -1758,6 +1752,12 @@ Partial Public Class DataMainDataContext
   Partial Private Sub UpdateS_DIGITAL_MEDICALCHECKUP(instance As S_DIGITAL_MEDICALCHECKUP)
     End Sub
   Partial Private Sub DeleteS_DIGITAL_MEDICALCHECKUP(instance As S_DIGITAL_MEDICALCHECKUP)
+    End Sub
+  Partial Private Sub InsertS_REQ_CPPT(instance As S_REQ_CPPT)
+    End Sub
+  Partial Private Sub UpdateS_REQ_CPPT(instance As S_REQ_CPPT)
+    End Sub
+  Partial Private Sub DeleteS_REQ_CPPT(instance As S_REQ_CPPT)
     End Sub
   #End Region
 	
@@ -3160,12 +3160,6 @@ Partial Public Class DataMainDataContext
 		End Get
 	End Property
 	
-	Public ReadOnly Property S_REQ_CPPTs() As System.Data.Linq.Table(Of S_REQ_CPPT)
-		Get
-			Return Me.GetTable(Of S_REQ_CPPT)
-		End Get
-	End Property
-	
 	Public ReadOnly Property S_REQ_CPPT_ACCPERAWATs() As System.Data.Linq.Table(Of S_REQ_CPPT_ACCPERAWAT)
 		Get
 			Return Me.GetTable(Of S_REQ_CPPT_ACCPERAWAT)
@@ -3511,6 +3505,12 @@ Partial Public Class DataMainDataContext
 	Public ReadOnly Property S_DIGITAL_MEDICALCHECKUPs() As System.Data.Linq.Table(Of S_DIGITAL_MEDICALCHECKUP)
 		Get
 			Return Me.GetTable(Of S_DIGITAL_MEDICALCHECKUP)
+		End Get
+	End Property
+	
+	Public ReadOnly Property S_REQ_CPPTs() As System.Data.Linq.Table(Of S_REQ_CPPT)
+		Get
+			Return Me.GetTable(Of S_REQ_CPPT)
 		End Get
 	End Property
 End Class
@@ -223149,1078 +223149,6 @@ Partial Public Class S_REQ_BHP_H
 	End Sub
 End Class
 
-<Global.System.Data.Linq.Mapping.TableAttribute(Name:="dbo.S_REQ_CPPT")>  _
-Partial Public Class S_REQ_CPPT
-	Implements System.ComponentModel.INotifyPropertyChanging, System.ComponentModel.INotifyPropertyChanged
-	
-	Private Shared emptyChangingEventArgs As PropertyChangingEventArgs = New PropertyChangingEventArgs(String.Empty)
-	
-	Private _DATECREATED As Date
-	
-	Private _DATEUPDATED As Date
-	
-	Private _DATE As Date
-	
-	Private _KDCPPT As String
-	
-	Private _KDCUSTOMER As String
-	
-	Private _KDPENDAFTARAN As String
-	
-	Private _PROFESI As String
-	
-	Private _NAMAPASIEN As String
-	
-	Private _JK As String
-	
-	Private _NIK As String
-	
-	Private _TEMPATLAHIR As String
-	
-	Private _TANGGALLAHIR As Date
-	
-	Private _AGAMA As String
-	
-	Private _PENJAMIN As String
-	
-	Private _NOTELEPON As String
-	
-	Private _SUKU As String
-	
-	Private _ALAMAT As String
-	
-	Private _SUBJEKTIF As String
-	
-	Private _OBJEKTIF As String
-	
-	Private _ASSEMENT As String
-	
-	Private _PLANNING As String
-	
-	Private _KDUSER As String
-	
-	Private _ISCHEKED As Boolean
-	
-	Private _HANDOVERPEMBERI_TANGGAL As String
-	
-	Private _HANDOVERPEMBERI_KDUSER As String
-	
-	Private _HANDOVERPENERIMA_TANGGAL As String
-	
-	Private _HANDOVERPENERIMA_KDUSER As String
-	
-	Private _NILAIKRITISPEMBERI_TANGGAL As String
-	
-	Private _NILAIKRITISPEMBERI_KDUSER As String
-	
-	Private _NILAIKRITISPENERIMA_TANGGAL As String
-	
-	Private _NILAIKRITISPENERIMA_KDUSER As String
-	
-	Private _SBARPEMBERI_TANGGAL As String
-	
-	Private _SBARPEMBERI_KDUSER As String
-	
-	Private _SBARPENERIMA_TANGGAL As String
-	
-	Private _SBARPENERIMA_KDUSER As String
-	
-	Private _KETERANGAN_1 As String
-	
-	Private _KETERANGAN_2 As String
-	
-	Private _KETERANGAN_3 As String
-	
-	Private _S_REQ_CPPT_ACCPERAWATs As EntitySet(Of S_REQ_CPPT_ACCPERAWAT)
-	
-	Private _S_REQ_CPPT_DIAGNOSAs As EntitySet(Of S_REQ_CPPT_DIAGNOSA)
-	
-	Private _S_REQ_CPPT_LAINNYA As EntityRef(Of S_REQ_CPPT_LAINNYA)
-	
-	Private _S_REQ_CPPT_LAINNYA_TAMBAH As EntityRef(Of S_REQ_CPPT_LAINNYA_TAMBAH)
-	
-	Private _S_REQ_CPPT_OBATRAWATINAPs As EntitySet(Of S_REQ_CPPT_OBATRAWATINAP)
-	
-	Private _S_REQ_CPPT_PENUNJANGRAWATINAPs As EntitySet(Of S_REQ_CPPT_PENUNJANGRAWATINAP)
-	
-	Private _S_REQ_CPPT_PROSEDURs As EntitySet(Of S_REQ_CPPT_PROSEDUR)
-	
-	Private _S_REQ_CPPT_TINDAKANRAWATINAPs As EntitySet(Of S_REQ_CPPT_TINDAKANRAWATINAP)
-	
-    #Region "Extensibility Method Definitions"
-    Partial Private Sub OnLoaded()
-    End Sub
-    Partial Private Sub OnValidate(action As System.Data.Linq.ChangeAction)
-    End Sub
-    Partial Private Sub OnCreated()
-    End Sub
-    Partial Private Sub OnDATECREATEDChanging(value As Date)
-    End Sub
-    Partial Private Sub OnDATECREATEDChanged()
-    End Sub
-    Partial Private Sub OnDATEUPDATEDChanging(value As Date)
-    End Sub
-    Partial Private Sub OnDATEUPDATEDChanged()
-    End Sub
-    Partial Private Sub OnDATEChanging(value As Date)
-    End Sub
-    Partial Private Sub OnDATEChanged()
-    End Sub
-    Partial Private Sub OnKDCPPTChanging(value As String)
-    End Sub
-    Partial Private Sub OnKDCPPTChanged()
-    End Sub
-    Partial Private Sub OnKDCUSTOMERChanging(value As String)
-    End Sub
-    Partial Private Sub OnKDCUSTOMERChanged()
-    End Sub
-    Partial Private Sub OnKDPENDAFTARANChanging(value As String)
-    End Sub
-    Partial Private Sub OnKDPENDAFTARANChanged()
-    End Sub
-    Partial Private Sub OnPROFESIChanging(value As String)
-    End Sub
-    Partial Private Sub OnPROFESIChanged()
-    End Sub
-    Partial Private Sub OnNAMAPASIENChanging(value As String)
-    End Sub
-    Partial Private Sub OnNAMAPASIENChanged()
-    End Sub
-    Partial Private Sub OnJKChanging(value As String)
-    End Sub
-    Partial Private Sub OnJKChanged()
-    End Sub
-    Partial Private Sub OnNIKChanging(value As String)
-    End Sub
-    Partial Private Sub OnNIKChanged()
-    End Sub
-    Partial Private Sub OnTEMPATLAHIRChanging(value As String)
-    End Sub
-    Partial Private Sub OnTEMPATLAHIRChanged()
-    End Sub
-    Partial Private Sub OnTANGGALLAHIRChanging(value As Date)
-    End Sub
-    Partial Private Sub OnTANGGALLAHIRChanged()
-    End Sub
-    Partial Private Sub OnAGAMAChanging(value As String)
-    End Sub
-    Partial Private Sub OnAGAMAChanged()
-    End Sub
-    Partial Private Sub OnPENJAMINChanging(value As String)
-    End Sub
-    Partial Private Sub OnPENJAMINChanged()
-    End Sub
-    Partial Private Sub OnNOTELEPONChanging(value As String)
-    End Sub
-    Partial Private Sub OnNOTELEPONChanged()
-    End Sub
-    Partial Private Sub OnSUKUChanging(value As String)
-    End Sub
-    Partial Private Sub OnSUKUChanged()
-    End Sub
-    Partial Private Sub OnALAMATChanging(value As String)
-    End Sub
-    Partial Private Sub OnALAMATChanged()
-    End Sub
-    Partial Private Sub OnSUBJEKTIFChanging(value As String)
-    End Sub
-    Partial Private Sub OnSUBJEKTIFChanged()
-    End Sub
-    Partial Private Sub OnOBJEKTIFChanging(value As String)
-    End Sub
-    Partial Private Sub OnOBJEKTIFChanged()
-    End Sub
-    Partial Private Sub OnASSEMENTChanging(value As String)
-    End Sub
-    Partial Private Sub OnASSEMENTChanged()
-    End Sub
-    Partial Private Sub OnPLANNINGChanging(value As String)
-    End Sub
-    Partial Private Sub OnPLANNINGChanged()
-    End Sub
-    Partial Private Sub OnKDUSERChanging(value As String)
-    End Sub
-    Partial Private Sub OnKDUSERChanged()
-    End Sub
-    Partial Private Sub OnISCHEKEDChanging(value As Boolean)
-    End Sub
-    Partial Private Sub OnISCHEKEDChanged()
-    End Sub
-    Partial Private Sub OnHANDOVERPEMBERI_TANGGALChanging(value As String)
-    End Sub
-    Partial Private Sub OnHANDOVERPEMBERI_TANGGALChanged()
-    End Sub
-    Partial Private Sub OnHANDOVERPEMBERI_KDUSERChanging(value As String)
-    End Sub
-    Partial Private Sub OnHANDOVERPEMBERI_KDUSERChanged()
-    End Sub
-    Partial Private Sub OnHANDOVERPENERIMA_TANGGALChanging(value As String)
-    End Sub
-    Partial Private Sub OnHANDOVERPENERIMA_TANGGALChanged()
-    End Sub
-    Partial Private Sub OnHANDOVERPENERIMA_KDUSERChanging(value As String)
-    End Sub
-    Partial Private Sub OnHANDOVERPENERIMA_KDUSERChanged()
-    End Sub
-    Partial Private Sub OnNILAIKRITISPEMBERI_TANGGALChanging(value As String)
-    End Sub
-    Partial Private Sub OnNILAIKRITISPEMBERI_TANGGALChanged()
-    End Sub
-    Partial Private Sub OnNILAIKRITISPEMBERI_KDUSERChanging(value As String)
-    End Sub
-    Partial Private Sub OnNILAIKRITISPEMBERI_KDUSERChanged()
-    End Sub
-    Partial Private Sub OnNILAIKRITISPENERIMA_TANGGALChanging(value As String)
-    End Sub
-    Partial Private Sub OnNILAIKRITISPENERIMA_TANGGALChanged()
-    End Sub
-    Partial Private Sub OnNILAIKRITISPENERIMA_KDUSERChanging(value As String)
-    End Sub
-    Partial Private Sub OnNILAIKRITISPENERIMA_KDUSERChanged()
-    End Sub
-    Partial Private Sub OnSBARPEMBERI_TANGGALChanging(value As String)
-    End Sub
-    Partial Private Sub OnSBARPEMBERI_TANGGALChanged()
-    End Sub
-    Partial Private Sub OnSBARPEMBERI_KDUSERChanging(value As String)
-    End Sub
-    Partial Private Sub OnSBARPEMBERI_KDUSERChanged()
-    End Sub
-    Partial Private Sub OnSBARPENERIMA_TANGGALChanging(value As String)
-    End Sub
-    Partial Private Sub OnSBARPENERIMA_TANGGALChanged()
-    End Sub
-    Partial Private Sub OnSBARPENERIMA_KDUSERChanging(value As String)
-    End Sub
-    Partial Private Sub OnSBARPENERIMA_KDUSERChanged()
-    End Sub
-    Partial Private Sub OnKETERANGAN_1Changing(value As String)
-    End Sub
-    Partial Private Sub OnKETERANGAN_1Changed()
-    End Sub
-    Partial Private Sub OnKETERANGAN_2Changing(value As String)
-    End Sub
-    Partial Private Sub OnKETERANGAN_2Changed()
-    End Sub
-    Partial Private Sub OnKETERANGAN_3Changing(value As String)
-    End Sub
-    Partial Private Sub OnKETERANGAN_3Changed()
-    End Sub
-    #End Region
-	
-	Public Sub New()
-		MyBase.New
-		Me._S_REQ_CPPT_ACCPERAWATs = New EntitySet(Of S_REQ_CPPT_ACCPERAWAT)(AddressOf Me.attach_S_REQ_CPPT_ACCPERAWATs, AddressOf Me.detach_S_REQ_CPPT_ACCPERAWATs)
-		Me._S_REQ_CPPT_DIAGNOSAs = New EntitySet(Of S_REQ_CPPT_DIAGNOSA)(AddressOf Me.attach_S_REQ_CPPT_DIAGNOSAs, AddressOf Me.detach_S_REQ_CPPT_DIAGNOSAs)
-		Me._S_REQ_CPPT_LAINNYA = CType(Nothing, EntityRef(Of S_REQ_CPPT_LAINNYA))
-		Me._S_REQ_CPPT_LAINNYA_TAMBAH = CType(Nothing, EntityRef(Of S_REQ_CPPT_LAINNYA_TAMBAH))
-		Me._S_REQ_CPPT_OBATRAWATINAPs = New EntitySet(Of S_REQ_CPPT_OBATRAWATINAP)(AddressOf Me.attach_S_REQ_CPPT_OBATRAWATINAPs, AddressOf Me.detach_S_REQ_CPPT_OBATRAWATINAPs)
-		Me._S_REQ_CPPT_PENUNJANGRAWATINAPs = New EntitySet(Of S_REQ_CPPT_PENUNJANGRAWATINAP)(AddressOf Me.attach_S_REQ_CPPT_PENUNJANGRAWATINAPs, AddressOf Me.detach_S_REQ_CPPT_PENUNJANGRAWATINAPs)
-		Me._S_REQ_CPPT_PROSEDURs = New EntitySet(Of S_REQ_CPPT_PROSEDUR)(AddressOf Me.attach_S_REQ_CPPT_PROSEDURs, AddressOf Me.detach_S_REQ_CPPT_PROSEDURs)
-		Me._S_REQ_CPPT_TINDAKANRAWATINAPs = New EntitySet(Of S_REQ_CPPT_TINDAKANRAWATINAP)(AddressOf Me.attach_S_REQ_CPPT_TINDAKANRAWATINAPs, AddressOf Me.detach_S_REQ_CPPT_TINDAKANRAWATINAPs)
-		OnCreated
-	End Sub
-	
-	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_DATECREATED", DbType:="SmallDateTime NOT NULL")>  _
-	Public Property DATECREATED() As Date
-		Get
-			Return Me._DATECREATED
-		End Get
-		Set
-			If ((Me._DATECREATED = value)  _
-						= false) Then
-				Me.OnDATECREATEDChanging(value)
-				Me.SendPropertyChanging
-				Me._DATECREATED = value
-				Me.SendPropertyChanged("DATECREATED")
-				Me.OnDATECREATEDChanged
-			End If
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_DATEUPDATED", DbType:="SmallDateTime NOT NULL")>  _
-	Public Property DATEUPDATED() As Date
-		Get
-			Return Me._DATEUPDATED
-		End Get
-		Set
-			If ((Me._DATEUPDATED = value)  _
-						= false) Then
-				Me.OnDATEUPDATEDChanging(value)
-				Me.SendPropertyChanging
-				Me._DATEUPDATED = value
-				Me.SendPropertyChanged("DATEUPDATED")
-				Me.OnDATEUPDATEDChanged
-			End If
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.ColumnAttribute(Name:="DATE", Storage:="_DATE", DbType:="SmallDateTime NOT NULL")>  _
-	Public Property [DATE]() As Date
-		Get
-			Return Me._DATE
-		End Get
-		Set
-			If ((Me._DATE = value)  _
-						= false) Then
-				Me.OnDATEChanging(value)
-				Me.SendPropertyChanging
-				Me._DATE = value
-				Me.SendPropertyChanged("[DATE]")
-				Me.OnDATEChanged
-			End If
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_KDCPPT", DbType:="NVarChar(50) NOT NULL", CanBeNull:=false, IsPrimaryKey:=true)>  _
-	Public Property KDCPPT() As String
-		Get
-			Return Me._KDCPPT
-		End Get
-		Set
-			If (String.Equals(Me._KDCPPT, value) = false) Then
-				Me.OnKDCPPTChanging(value)
-				Me.SendPropertyChanging
-				Me._KDCPPT = value
-				Me.SendPropertyChanged("KDCPPT")
-				Me.OnKDCPPTChanged
-			End If
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_KDCUSTOMER", DbType:="NVarChar(50) NOT NULL", CanBeNull:=false)>  _
-	Public Property KDCUSTOMER() As String
-		Get
-			Return Me._KDCUSTOMER
-		End Get
-		Set
-			If (String.Equals(Me._KDCUSTOMER, value) = false) Then
-				Me.OnKDCUSTOMERChanging(value)
-				Me.SendPropertyChanging
-				Me._KDCUSTOMER = value
-				Me.SendPropertyChanged("KDCUSTOMER")
-				Me.OnKDCUSTOMERChanged
-			End If
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_KDPENDAFTARAN", DbType:="NVarChar(50) NOT NULL", CanBeNull:=false)>  _
-	Public Property KDPENDAFTARAN() As String
-		Get
-			Return Me._KDPENDAFTARAN
-		End Get
-		Set
-			If (String.Equals(Me._KDPENDAFTARAN, value) = false) Then
-				Me.OnKDPENDAFTARANChanging(value)
-				Me.SendPropertyChanging
-				Me._KDPENDAFTARAN = value
-				Me.SendPropertyChanged("KDPENDAFTARAN")
-				Me.OnKDPENDAFTARANChanged
-			End If
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_PROFESI", DbType:="NVarChar(100) NOT NULL", CanBeNull:=false)>  _
-	Public Property PROFESI() As String
-		Get
-			Return Me._PROFESI
-		End Get
-		Set
-			If (String.Equals(Me._PROFESI, value) = false) Then
-				Me.OnPROFESIChanging(value)
-				Me.SendPropertyChanging
-				Me._PROFESI = value
-				Me.SendPropertyChanged("PROFESI")
-				Me.OnPROFESIChanged
-			End If
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_NAMAPASIEN", DbType:="NVarChar(MAX) NOT NULL", CanBeNull:=false)>  _
-	Public Property NAMAPASIEN() As String
-		Get
-			Return Me._NAMAPASIEN
-		End Get
-		Set
-			If (String.Equals(Me._NAMAPASIEN, value) = false) Then
-				Me.OnNAMAPASIENChanging(value)
-				Me.SendPropertyChanging
-				Me._NAMAPASIEN = value
-				Me.SendPropertyChanged("NAMAPASIEN")
-				Me.OnNAMAPASIENChanged
-			End If
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_JK", DbType:="NVarChar(50) NOT NULL", CanBeNull:=false)>  _
-	Public Property JK() As String
-		Get
-			Return Me._JK
-		End Get
-		Set
-			If (String.Equals(Me._JK, value) = false) Then
-				Me.OnJKChanging(value)
-				Me.SendPropertyChanging
-				Me._JK = value
-				Me.SendPropertyChanged("JK")
-				Me.OnJKChanged
-			End If
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_NIK", DbType:="NVarChar(50) NOT NULL", CanBeNull:=false)>  _
-	Public Property NIK() As String
-		Get
-			Return Me._NIK
-		End Get
-		Set
-			If (String.Equals(Me._NIK, value) = false) Then
-				Me.OnNIKChanging(value)
-				Me.SendPropertyChanging
-				Me._NIK = value
-				Me.SendPropertyChanged("NIK")
-				Me.OnNIKChanged
-			End If
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_TEMPATLAHIR", DbType:="NVarChar(MAX) NOT NULL", CanBeNull:=false)>  _
-	Public Property TEMPATLAHIR() As String
-		Get
-			Return Me._TEMPATLAHIR
-		End Get
-		Set
-			If (String.Equals(Me._TEMPATLAHIR, value) = false) Then
-				Me.OnTEMPATLAHIRChanging(value)
-				Me.SendPropertyChanging
-				Me._TEMPATLAHIR = value
-				Me.SendPropertyChanged("TEMPATLAHIR")
-				Me.OnTEMPATLAHIRChanged
-			End If
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_TANGGALLAHIR", DbType:="SmallDateTime NOT NULL")>  _
-	Public Property TANGGALLAHIR() As Date
-		Get
-			Return Me._TANGGALLAHIR
-		End Get
-		Set
-			If ((Me._TANGGALLAHIR = value)  _
-						= false) Then
-				Me.OnTANGGALLAHIRChanging(value)
-				Me.SendPropertyChanging
-				Me._TANGGALLAHIR = value
-				Me.SendPropertyChanged("TANGGALLAHIR")
-				Me.OnTANGGALLAHIRChanged
-			End If
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_AGAMA", DbType:="NVarChar(MAX)")>  _
-	Public Property AGAMA() As String
-		Get
-			Return Me._AGAMA
-		End Get
-		Set
-			If (String.Equals(Me._AGAMA, value) = false) Then
-				Me.OnAGAMAChanging(value)
-				Me.SendPropertyChanging
-				Me._AGAMA = value
-				Me.SendPropertyChanged("AGAMA")
-				Me.OnAGAMAChanged
-			End If
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_PENJAMIN", DbType:="NVarChar(50) NOT NULL", CanBeNull:=false)>  _
-	Public Property PENJAMIN() As String
-		Get
-			Return Me._PENJAMIN
-		End Get
-		Set
-			If (String.Equals(Me._PENJAMIN, value) = false) Then
-				Me.OnPENJAMINChanging(value)
-				Me.SendPropertyChanging
-				Me._PENJAMIN = value
-				Me.SendPropertyChanged("PENJAMIN")
-				Me.OnPENJAMINChanged
-			End If
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_NOTELEPON", DbType:="NVarChar(50) NOT NULL", CanBeNull:=false)>  _
-	Public Property NOTELEPON() As String
-		Get
-			Return Me._NOTELEPON
-		End Get
-		Set
-			If (String.Equals(Me._NOTELEPON, value) = false) Then
-				Me.OnNOTELEPONChanging(value)
-				Me.SendPropertyChanging
-				Me._NOTELEPON = value
-				Me.SendPropertyChanged("NOTELEPON")
-				Me.OnNOTELEPONChanged
-			End If
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_SUKU", DbType:="NVarChar(MAX) NOT NULL", CanBeNull:=false)>  _
-	Public Property SUKU() As String
-		Get
-			Return Me._SUKU
-		End Get
-		Set
-			If (String.Equals(Me._SUKU, value) = false) Then
-				Me.OnSUKUChanging(value)
-				Me.SendPropertyChanging
-				Me._SUKU = value
-				Me.SendPropertyChanged("SUKU")
-				Me.OnSUKUChanged
-			End If
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_ALAMAT", DbType:="NVarChar(MAX) NOT NULL", CanBeNull:=false)>  _
-	Public Property ALAMAT() As String
-		Get
-			Return Me._ALAMAT
-		End Get
-		Set
-			If (String.Equals(Me._ALAMAT, value) = false) Then
-				Me.OnALAMATChanging(value)
-				Me.SendPropertyChanging
-				Me._ALAMAT = value
-				Me.SendPropertyChanged("ALAMAT")
-				Me.OnALAMATChanged
-			End If
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_SUBJEKTIF", DbType:="NVarChar(MAX) NOT NULL", CanBeNull:=false)>  _
-	Public Property SUBJEKTIF() As String
-		Get
-			Return Me._SUBJEKTIF
-		End Get
-		Set
-			If (String.Equals(Me._SUBJEKTIF, value) = false) Then
-				Me.OnSUBJEKTIFChanging(value)
-				Me.SendPropertyChanging
-				Me._SUBJEKTIF = value
-				Me.SendPropertyChanged("SUBJEKTIF")
-				Me.OnSUBJEKTIFChanged
-			End If
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_OBJEKTIF", DbType:="NVarChar(MAX) NOT NULL", CanBeNull:=false)>  _
-	Public Property OBJEKTIF() As String
-		Get
-			Return Me._OBJEKTIF
-		End Get
-		Set
-			If (String.Equals(Me._OBJEKTIF, value) = false) Then
-				Me.OnOBJEKTIFChanging(value)
-				Me.SendPropertyChanging
-				Me._OBJEKTIF = value
-				Me.SendPropertyChanged("OBJEKTIF")
-				Me.OnOBJEKTIFChanged
-			End If
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_ASSEMENT", DbType:="NVarChar(MAX) NOT NULL", CanBeNull:=false)>  _
-	Public Property ASSEMENT() As String
-		Get
-			Return Me._ASSEMENT
-		End Get
-		Set
-			If (String.Equals(Me._ASSEMENT, value) = false) Then
-				Me.OnASSEMENTChanging(value)
-				Me.SendPropertyChanging
-				Me._ASSEMENT = value
-				Me.SendPropertyChanged("ASSEMENT")
-				Me.OnASSEMENTChanged
-			End If
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_PLANNING", DbType:="NVarChar(MAX) NOT NULL", CanBeNull:=false)>  _
-	Public Property PLANNING() As String
-		Get
-			Return Me._PLANNING
-		End Get
-		Set
-			If (String.Equals(Me._PLANNING, value) = false) Then
-				Me.OnPLANNINGChanging(value)
-				Me.SendPropertyChanging
-				Me._PLANNING = value
-				Me.SendPropertyChanged("PLANNING")
-				Me.OnPLANNINGChanged
-			End If
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_KDUSER", DbType:="NVarChar(50) NOT NULL", CanBeNull:=false)>  _
-	Public Property KDUSER() As String
-		Get
-			Return Me._KDUSER
-		End Get
-		Set
-			If (String.Equals(Me._KDUSER, value) = false) Then
-				Me.OnKDUSERChanging(value)
-				Me.SendPropertyChanging
-				Me._KDUSER = value
-				Me.SendPropertyChanged("KDUSER")
-				Me.OnKDUSERChanged
-			End If
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_ISCHEKED", DbType:="Bit NOT NULL")>  _
-	Public Property ISCHEKED() As Boolean
-		Get
-			Return Me._ISCHEKED
-		End Get
-		Set
-			If ((Me._ISCHEKED = value)  _
-						= false) Then
-				Me.OnISCHEKEDChanging(value)
-				Me.SendPropertyChanging
-				Me._ISCHEKED = value
-				Me.SendPropertyChanged("ISCHEKED")
-				Me.OnISCHEKEDChanged
-			End If
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_HANDOVERPEMBERI_TANGGAL", DbType:="NVarChar(50) NOT NULL", CanBeNull:=false)>  _
-	Public Property HANDOVERPEMBERI_TANGGAL() As String
-		Get
-			Return Me._HANDOVERPEMBERI_TANGGAL
-		End Get
-		Set
-			If (String.Equals(Me._HANDOVERPEMBERI_TANGGAL, value) = false) Then
-				Me.OnHANDOVERPEMBERI_TANGGALChanging(value)
-				Me.SendPropertyChanging
-				Me._HANDOVERPEMBERI_TANGGAL = value
-				Me.SendPropertyChanged("HANDOVERPEMBERI_TANGGAL")
-				Me.OnHANDOVERPEMBERI_TANGGALChanged
-			End If
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_HANDOVERPEMBERI_KDUSER", DbType:="NVarChar(50) NOT NULL", CanBeNull:=false)>  _
-	Public Property HANDOVERPEMBERI_KDUSER() As String
-		Get
-			Return Me._HANDOVERPEMBERI_KDUSER
-		End Get
-		Set
-			If (String.Equals(Me._HANDOVERPEMBERI_KDUSER, value) = false) Then
-				Me.OnHANDOVERPEMBERI_KDUSERChanging(value)
-				Me.SendPropertyChanging
-				Me._HANDOVERPEMBERI_KDUSER = value
-				Me.SendPropertyChanged("HANDOVERPEMBERI_KDUSER")
-				Me.OnHANDOVERPEMBERI_KDUSERChanged
-			End If
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_HANDOVERPENERIMA_TANGGAL", DbType:="NVarChar(50) NOT NULL", CanBeNull:=false)>  _
-	Public Property HANDOVERPENERIMA_TANGGAL() As String
-		Get
-			Return Me._HANDOVERPENERIMA_TANGGAL
-		End Get
-		Set
-			If (String.Equals(Me._HANDOVERPENERIMA_TANGGAL, value) = false) Then
-				Me.OnHANDOVERPENERIMA_TANGGALChanging(value)
-				Me.SendPropertyChanging
-				Me._HANDOVERPENERIMA_TANGGAL = value
-				Me.SendPropertyChanged("HANDOVERPENERIMA_TANGGAL")
-				Me.OnHANDOVERPENERIMA_TANGGALChanged
-			End If
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_HANDOVERPENERIMA_KDUSER", DbType:="NVarChar(50) NOT NULL", CanBeNull:=false)>  _
-	Public Property HANDOVERPENERIMA_KDUSER() As String
-		Get
-			Return Me._HANDOVERPENERIMA_KDUSER
-		End Get
-		Set
-			If (String.Equals(Me._HANDOVERPENERIMA_KDUSER, value) = false) Then
-				Me.OnHANDOVERPENERIMA_KDUSERChanging(value)
-				Me.SendPropertyChanging
-				Me._HANDOVERPENERIMA_KDUSER = value
-				Me.SendPropertyChanged("HANDOVERPENERIMA_KDUSER")
-				Me.OnHANDOVERPENERIMA_KDUSERChanged
-			End If
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_NILAIKRITISPEMBERI_TANGGAL", DbType:="NVarChar(50) NOT NULL", CanBeNull:=false)>  _
-	Public Property NILAIKRITISPEMBERI_TANGGAL() As String
-		Get
-			Return Me._NILAIKRITISPEMBERI_TANGGAL
-		End Get
-		Set
-			If (String.Equals(Me._NILAIKRITISPEMBERI_TANGGAL, value) = false) Then
-				Me.OnNILAIKRITISPEMBERI_TANGGALChanging(value)
-				Me.SendPropertyChanging
-				Me._NILAIKRITISPEMBERI_TANGGAL = value
-				Me.SendPropertyChanged("NILAIKRITISPEMBERI_TANGGAL")
-				Me.OnNILAIKRITISPEMBERI_TANGGALChanged
-			End If
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_NILAIKRITISPEMBERI_KDUSER", DbType:="NVarChar(50) NOT NULL", CanBeNull:=false)>  _
-	Public Property NILAIKRITISPEMBERI_KDUSER() As String
-		Get
-			Return Me._NILAIKRITISPEMBERI_KDUSER
-		End Get
-		Set
-			If (String.Equals(Me._NILAIKRITISPEMBERI_KDUSER, value) = false) Then
-				Me.OnNILAIKRITISPEMBERI_KDUSERChanging(value)
-				Me.SendPropertyChanging
-				Me._NILAIKRITISPEMBERI_KDUSER = value
-				Me.SendPropertyChanged("NILAIKRITISPEMBERI_KDUSER")
-				Me.OnNILAIKRITISPEMBERI_KDUSERChanged
-			End If
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_NILAIKRITISPENERIMA_TANGGAL", DbType:="NVarChar(50) NOT NULL", CanBeNull:=false)>  _
-	Public Property NILAIKRITISPENERIMA_TANGGAL() As String
-		Get
-			Return Me._NILAIKRITISPENERIMA_TANGGAL
-		End Get
-		Set
-			If (String.Equals(Me._NILAIKRITISPENERIMA_TANGGAL, value) = false) Then
-				Me.OnNILAIKRITISPENERIMA_TANGGALChanging(value)
-				Me.SendPropertyChanging
-				Me._NILAIKRITISPENERIMA_TANGGAL = value
-				Me.SendPropertyChanged("NILAIKRITISPENERIMA_TANGGAL")
-				Me.OnNILAIKRITISPENERIMA_TANGGALChanged
-			End If
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_NILAIKRITISPENERIMA_KDUSER", DbType:="NVarChar(50) NOT NULL", CanBeNull:=false)>  _
-	Public Property NILAIKRITISPENERIMA_KDUSER() As String
-		Get
-			Return Me._NILAIKRITISPENERIMA_KDUSER
-		End Get
-		Set
-			If (String.Equals(Me._NILAIKRITISPENERIMA_KDUSER, value) = false) Then
-				Me.OnNILAIKRITISPENERIMA_KDUSERChanging(value)
-				Me.SendPropertyChanging
-				Me._NILAIKRITISPENERIMA_KDUSER = value
-				Me.SendPropertyChanged("NILAIKRITISPENERIMA_KDUSER")
-				Me.OnNILAIKRITISPENERIMA_KDUSERChanged
-			End If
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_SBARPEMBERI_TANGGAL", DbType:="NVarChar(50) NOT NULL", CanBeNull:=false)>  _
-	Public Property SBARPEMBERI_TANGGAL() As String
-		Get
-			Return Me._SBARPEMBERI_TANGGAL
-		End Get
-		Set
-			If (String.Equals(Me._SBARPEMBERI_TANGGAL, value) = false) Then
-				Me.OnSBARPEMBERI_TANGGALChanging(value)
-				Me.SendPropertyChanging
-				Me._SBARPEMBERI_TANGGAL = value
-				Me.SendPropertyChanged("SBARPEMBERI_TANGGAL")
-				Me.OnSBARPEMBERI_TANGGALChanged
-			End If
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_SBARPEMBERI_KDUSER", DbType:="NVarChar(50) NOT NULL", CanBeNull:=false)>  _
-	Public Property SBARPEMBERI_KDUSER() As String
-		Get
-			Return Me._SBARPEMBERI_KDUSER
-		End Get
-		Set
-			If (String.Equals(Me._SBARPEMBERI_KDUSER, value) = false) Then
-				Me.OnSBARPEMBERI_KDUSERChanging(value)
-				Me.SendPropertyChanging
-				Me._SBARPEMBERI_KDUSER = value
-				Me.SendPropertyChanged("SBARPEMBERI_KDUSER")
-				Me.OnSBARPEMBERI_KDUSERChanged
-			End If
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_SBARPENERIMA_TANGGAL", DbType:="NVarChar(50) NOT NULL", CanBeNull:=false)>  _
-	Public Property SBARPENERIMA_TANGGAL() As String
-		Get
-			Return Me._SBARPENERIMA_TANGGAL
-		End Get
-		Set
-			If (String.Equals(Me._SBARPENERIMA_TANGGAL, value) = false) Then
-				Me.OnSBARPENERIMA_TANGGALChanging(value)
-				Me.SendPropertyChanging
-				Me._SBARPENERIMA_TANGGAL = value
-				Me.SendPropertyChanged("SBARPENERIMA_TANGGAL")
-				Me.OnSBARPENERIMA_TANGGALChanged
-			End If
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_SBARPENERIMA_KDUSER", DbType:="NVarChar(50) NOT NULL", CanBeNull:=false)>  _
-	Public Property SBARPENERIMA_KDUSER() As String
-		Get
-			Return Me._SBARPENERIMA_KDUSER
-		End Get
-		Set
-			If (String.Equals(Me._SBARPENERIMA_KDUSER, value) = false) Then
-				Me.OnSBARPENERIMA_KDUSERChanging(value)
-				Me.SendPropertyChanging
-				Me._SBARPENERIMA_KDUSER = value
-				Me.SendPropertyChanged("SBARPENERIMA_KDUSER")
-				Me.OnSBARPENERIMA_KDUSERChanged
-			End If
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_KETERANGAN_1", DbType:="NVarChar(100) NOT NULL", CanBeNull:=false)>  _
-	Public Property KETERANGAN_1() As String
-		Get
-			Return Me._KETERANGAN_1
-		End Get
-		Set
-			If (String.Equals(Me._KETERANGAN_1, value) = false) Then
-				Me.OnKETERANGAN_1Changing(value)
-				Me.SendPropertyChanging
-				Me._KETERANGAN_1 = value
-				Me.SendPropertyChanged("KETERANGAN_1")
-				Me.OnKETERANGAN_1Changed
-			End If
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_KETERANGAN_2", DbType:="NVarChar(100) NOT NULL", CanBeNull:=false)>  _
-	Public Property KETERANGAN_2() As String
-		Get
-			Return Me._KETERANGAN_2
-		End Get
-		Set
-			If (String.Equals(Me._KETERANGAN_2, value) = false) Then
-				Me.OnKETERANGAN_2Changing(value)
-				Me.SendPropertyChanging
-				Me._KETERANGAN_2 = value
-				Me.SendPropertyChanged("KETERANGAN_2")
-				Me.OnKETERANGAN_2Changed
-			End If
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_KETERANGAN_3", DbType:="NVarChar(100) NOT NULL", CanBeNull:=false)>  _
-	Public Property KETERANGAN_3() As String
-		Get
-			Return Me._KETERANGAN_3
-		End Get
-		Set
-			If (String.Equals(Me._KETERANGAN_3, value) = false) Then
-				Me.OnKETERANGAN_3Changing(value)
-				Me.SendPropertyChanging
-				Me._KETERANGAN_3 = value
-				Me.SendPropertyChanged("KETERANGAN_3")
-				Me.OnKETERANGAN_3Changed
-			End If
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.AssociationAttribute(Name:="S_REQ_CPPT_S_REQ_CPPT_ACCPERAWAT", Storage:="_S_REQ_CPPT_ACCPERAWATs", ThisKey:="KDCPPT", OtherKey:="KDCPPT")>  _
-	Public Property S_REQ_CPPT_ACCPERAWATs() As EntitySet(Of S_REQ_CPPT_ACCPERAWAT)
-		Get
-			Return Me._S_REQ_CPPT_ACCPERAWATs
-		End Get
-		Set
-			Me._S_REQ_CPPT_ACCPERAWATs.Assign(value)
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.AssociationAttribute(Name:="S_REQ_CPPT_S_REQ_CPPT_DIAGNOSA", Storage:="_S_REQ_CPPT_DIAGNOSAs", ThisKey:="KDCPPT", OtherKey:="KDCPPT")>  _
-	Public Property S_REQ_CPPT_DIAGNOSAs() As EntitySet(Of S_REQ_CPPT_DIAGNOSA)
-		Get
-			Return Me._S_REQ_CPPT_DIAGNOSAs
-		End Get
-		Set
-			Me._S_REQ_CPPT_DIAGNOSAs.Assign(value)
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.AssociationAttribute(Name:="S_REQ_CPPT_S_REQ_CPPT_LAINNYA", Storage:="_S_REQ_CPPT_LAINNYA", ThisKey:="KDCPPT", OtherKey:="KDCPPT", IsUnique:=true, IsForeignKey:=false)>  _
-	Public Property S_REQ_CPPT_LAINNYA() As S_REQ_CPPT_LAINNYA
-		Get
-			Return Me._S_REQ_CPPT_LAINNYA.Entity
-		End Get
-		Set
-			Dim previousValue As S_REQ_CPPT_LAINNYA = Me._S_REQ_CPPT_LAINNYA.Entity
-			If ((Object.Equals(previousValue, value) = false)  _
-						OrElse (Me._S_REQ_CPPT_LAINNYA.HasLoadedOrAssignedValue = false)) Then
-				Me.SendPropertyChanging
-				If ((previousValue Is Nothing)  _
-							= false) Then
-					Me._S_REQ_CPPT_LAINNYA.Entity = Nothing
-					previousValue.S_REQ_CPPT = Nothing
-				End If
-				Me._S_REQ_CPPT_LAINNYA.Entity = value
-				If (Object.Equals(value, Nothing) = false) Then
-					value.S_REQ_CPPT = Me
-				End If
-				Me.SendPropertyChanged("S_REQ_CPPT_LAINNYA")
-			End If
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.AssociationAttribute(Name:="S_REQ_CPPT_S_REQ_CPPT_LAINNYA_TAMBAH", Storage:="_S_REQ_CPPT_LAINNYA_TAMBAH", ThisKey:="KDCPPT", OtherKey:="KDCPPT", IsUnique:=true, IsForeignKey:=false)>  _
-	Public Property S_REQ_CPPT_LAINNYA_TAMBAH() As S_REQ_CPPT_LAINNYA_TAMBAH
-		Get
-			Return Me._S_REQ_CPPT_LAINNYA_TAMBAH.Entity
-		End Get
-		Set
-			Dim previousValue As S_REQ_CPPT_LAINNYA_TAMBAH = Me._S_REQ_CPPT_LAINNYA_TAMBAH.Entity
-			If ((Object.Equals(previousValue, value) = false)  _
-						OrElse (Me._S_REQ_CPPT_LAINNYA_TAMBAH.HasLoadedOrAssignedValue = false)) Then
-				Me.SendPropertyChanging
-				If ((previousValue Is Nothing)  _
-							= false) Then
-					Me._S_REQ_CPPT_LAINNYA_TAMBAH.Entity = Nothing
-					previousValue.S_REQ_CPPT = Nothing
-				End If
-				Me._S_REQ_CPPT_LAINNYA_TAMBAH.Entity = value
-				If (Object.Equals(value, Nothing) = false) Then
-					value.S_REQ_CPPT = Me
-				End If
-				Me.SendPropertyChanged("S_REQ_CPPT_LAINNYA_TAMBAH")
-			End If
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.AssociationAttribute(Name:="S_REQ_CPPT_S_REQ_CPPT_OBATRAWATINAP", Storage:="_S_REQ_CPPT_OBATRAWATINAPs", ThisKey:="KDCPPT", OtherKey:="KDCPPT")>  _
-	Public Property S_REQ_CPPT_OBATRAWATINAPs() As EntitySet(Of S_REQ_CPPT_OBATRAWATINAP)
-		Get
-			Return Me._S_REQ_CPPT_OBATRAWATINAPs
-		End Get
-		Set
-			Me._S_REQ_CPPT_OBATRAWATINAPs.Assign(value)
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.AssociationAttribute(Name:="S_REQ_CPPT_S_REQ_CPPT_PENUNJANGRAWATINAP", Storage:="_S_REQ_CPPT_PENUNJANGRAWATINAPs", ThisKey:="KDCPPT", OtherKey:="KDCPPT")>  _
-	Public Property S_REQ_CPPT_PENUNJANGRAWATINAPs() As EntitySet(Of S_REQ_CPPT_PENUNJANGRAWATINAP)
-		Get
-			Return Me._S_REQ_CPPT_PENUNJANGRAWATINAPs
-		End Get
-		Set
-			Me._S_REQ_CPPT_PENUNJANGRAWATINAPs.Assign(value)
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.AssociationAttribute(Name:="S_REQ_CPPT_S_REQ_CPPT_PROSEDUR", Storage:="_S_REQ_CPPT_PROSEDURs", ThisKey:="KDCPPT", OtherKey:="KDCPPT")>  _
-	Public Property S_REQ_CPPT_PROSEDURs() As EntitySet(Of S_REQ_CPPT_PROSEDUR)
-		Get
-			Return Me._S_REQ_CPPT_PROSEDURs
-		End Get
-		Set
-			Me._S_REQ_CPPT_PROSEDURs.Assign(value)
-		End Set
-	End Property
-	
-	<Global.System.Data.Linq.Mapping.AssociationAttribute(Name:="S_REQ_CPPT_S_REQ_CPPT_TINDAKANRAWATINAP", Storage:="_S_REQ_CPPT_TINDAKANRAWATINAPs", ThisKey:="KDCPPT", OtherKey:="KDCPPT")>  _
-	Public Property S_REQ_CPPT_TINDAKANRAWATINAPs() As EntitySet(Of S_REQ_CPPT_TINDAKANRAWATINAP)
-		Get
-			Return Me._S_REQ_CPPT_TINDAKANRAWATINAPs
-		End Get
-		Set
-			Me._S_REQ_CPPT_TINDAKANRAWATINAPs.Assign(value)
-		End Set
-	End Property
-	
-	Public Event PropertyChanging As PropertyChangingEventHandler Implements System.ComponentModel.INotifyPropertyChanging.PropertyChanging
-	
-	Public Event PropertyChanged As PropertyChangedEventHandler Implements System.ComponentModel.INotifyPropertyChanged.PropertyChanged
-	
-	Protected Overridable Sub SendPropertyChanging()
-		If ((Me.PropertyChangingEvent Is Nothing)  _
-					= false) Then
-			RaiseEvent PropertyChanging(Me, emptyChangingEventArgs)
-		End If
-	End Sub
-	
-	Protected Overridable Sub SendPropertyChanged(ByVal propertyName As [String])
-		If ((Me.PropertyChangedEvent Is Nothing)  _
-					= false) Then
-			RaiseEvent PropertyChanged(Me, New PropertyChangedEventArgs(propertyName))
-		End If
-	End Sub
-	
-	Private Sub attach_S_REQ_CPPT_ACCPERAWATs(ByVal entity As S_REQ_CPPT_ACCPERAWAT)
-		Me.SendPropertyChanging
-		entity.S_REQ_CPPT = Me
-	End Sub
-	
-	Private Sub detach_S_REQ_CPPT_ACCPERAWATs(ByVal entity As S_REQ_CPPT_ACCPERAWAT)
-		Me.SendPropertyChanging
-		entity.S_REQ_CPPT = Nothing
-	End Sub
-	
-	Private Sub attach_S_REQ_CPPT_DIAGNOSAs(ByVal entity As S_REQ_CPPT_DIAGNOSA)
-		Me.SendPropertyChanging
-		entity.S_REQ_CPPT = Me
-	End Sub
-	
-	Private Sub detach_S_REQ_CPPT_DIAGNOSAs(ByVal entity As S_REQ_CPPT_DIAGNOSA)
-		Me.SendPropertyChanging
-		entity.S_REQ_CPPT = Nothing
-	End Sub
-	
-	Private Sub attach_S_REQ_CPPT_OBATRAWATINAPs(ByVal entity As S_REQ_CPPT_OBATRAWATINAP)
-		Me.SendPropertyChanging
-		entity.S_REQ_CPPT = Me
-	End Sub
-	
-	Private Sub detach_S_REQ_CPPT_OBATRAWATINAPs(ByVal entity As S_REQ_CPPT_OBATRAWATINAP)
-		Me.SendPropertyChanging
-		entity.S_REQ_CPPT = Nothing
-	End Sub
-	
-	Private Sub attach_S_REQ_CPPT_PENUNJANGRAWATINAPs(ByVal entity As S_REQ_CPPT_PENUNJANGRAWATINAP)
-		Me.SendPropertyChanging
-		entity.S_REQ_CPPT = Me
-	End Sub
-	
-	Private Sub detach_S_REQ_CPPT_PENUNJANGRAWATINAPs(ByVal entity As S_REQ_CPPT_PENUNJANGRAWATINAP)
-		Me.SendPropertyChanging
-		entity.S_REQ_CPPT = Nothing
-	End Sub
-	
-	Private Sub attach_S_REQ_CPPT_PROSEDURs(ByVal entity As S_REQ_CPPT_PROSEDUR)
-		Me.SendPropertyChanging
-		entity.S_REQ_CPPT = Me
-	End Sub
-	
-	Private Sub detach_S_REQ_CPPT_PROSEDURs(ByVal entity As S_REQ_CPPT_PROSEDUR)
-		Me.SendPropertyChanging
-		entity.S_REQ_CPPT = Nothing
-	End Sub
-	
-	Private Sub attach_S_REQ_CPPT_TINDAKANRAWATINAPs(ByVal entity As S_REQ_CPPT_TINDAKANRAWATINAP)
-		Me.SendPropertyChanging
-		entity.S_REQ_CPPT = Me
-	End Sub
-	
-	Private Sub detach_S_REQ_CPPT_TINDAKANRAWATINAPs(ByVal entity As S_REQ_CPPT_TINDAKANRAWATINAP)
-		Me.SendPropertyChanging
-		entity.S_REQ_CPPT = Nothing
-	End Sub
-End Class
-
 <Global.System.Data.Linq.Mapping.TableAttribute(Name:="dbo.S_REQ_CPPT_ACCPERAWAT")>  _
 Partial Public Class S_REQ_CPPT_ACCPERAWAT
 	Implements System.ComponentModel.INotifyPropertyChanging, System.ComponentModel.INotifyPropertyChanged
@@ -264697,5 +263625,1077 @@ Partial Public Class S_DIGITAL_MEDICALCHECKUP
 					= false) Then
 			RaiseEvent PropertyChanged(Me, New PropertyChangedEventArgs(propertyName))
 		End If
+	End Sub
+End Class
+
+<Global.System.Data.Linq.Mapping.TableAttribute(Name:="dbo.S_REQ_CPPT")>  _
+Partial Public Class S_REQ_CPPT
+	Implements System.ComponentModel.INotifyPropertyChanging, System.ComponentModel.INotifyPropertyChanged
+	
+	Private Shared emptyChangingEventArgs As PropertyChangingEventArgs = New PropertyChangingEventArgs(String.Empty)
+	
+	Private _DATECREATED As Date
+	
+	Private _DATEUPDATED As Date
+	
+	Private _DATE As Date
+	
+	Private _KDCPPT As String
+	
+	Private _KDCUSTOMER As String
+	
+	Private _KDPENDAFTARAN As String
+	
+	Private _PROFESI As String
+	
+	Private _NAMAPASIEN As String
+	
+	Private _JK As String
+	
+	Private _NIK As String
+	
+	Private _TEMPATLAHIR As String
+	
+	Private _TANGGALLAHIR As Date
+	
+	Private _AGAMA As String
+	
+	Private _PENJAMIN As String
+	
+	Private _NOTELEPON As String
+	
+	Private _SUKU As String
+	
+	Private _ALAMAT As String
+	
+	Private _SUBJEKTIF As String
+	
+	Private _OBJEKTIF As String
+	
+	Private _ASSEMENT As String
+	
+	Private _PLANNING As String
+	
+	Private _KDUSER As String
+	
+	Private _ISCHEKED As Boolean
+	
+	Private _HANDOVERPEMBERI_TANGGAL As String
+	
+	Private _HANDOVERPEMBERI_KDUSER As String
+	
+	Private _HANDOVERPENERIMA_TANGGAL As String
+	
+	Private _HANDOVERPENERIMA_KDUSER As String
+	
+	Private _NILAIKRITISPEMBERI_TANGGAL As String
+	
+	Private _NILAIKRITISPEMBERI_KDUSER As String
+	
+	Private _NILAIKRITISPENERIMA_TANGGAL As String
+	
+	Private _NILAIKRITISPENERIMA_KDUSER As String
+	
+	Private _SBARPEMBERI_TANGGAL As String
+	
+	Private _SBARPEMBERI_KDUSER As String
+	
+	Private _SBARPENERIMA_TANGGAL As String
+	
+	Private _SBARPENERIMA_KDUSER As String
+	
+	Private _KETERANGAN_1 As String
+	
+	Private _KETERANGAN_2 As String
+	
+	Private _KETERANGAN_3 As String
+	
+	Private _S_REQ_CPPT_ACCPERAWATs As EntitySet(Of S_REQ_CPPT_ACCPERAWAT)
+	
+	Private _S_REQ_CPPT_DIAGNOSAs As EntitySet(Of S_REQ_CPPT_DIAGNOSA)
+	
+	Private _S_REQ_CPPT_LAINNYA As EntityRef(Of S_REQ_CPPT_LAINNYA)
+	
+	Private _S_REQ_CPPT_LAINNYA_TAMBAH As EntityRef(Of S_REQ_CPPT_LAINNYA_TAMBAH)
+	
+	Private _S_REQ_CPPT_OBATRAWATINAPs As EntitySet(Of S_REQ_CPPT_OBATRAWATINAP)
+	
+	Private _S_REQ_CPPT_PENUNJANGRAWATINAPs As EntitySet(Of S_REQ_CPPT_PENUNJANGRAWATINAP)
+	
+	Private _S_REQ_CPPT_PROSEDURs As EntitySet(Of S_REQ_CPPT_PROSEDUR)
+	
+	Private _S_REQ_CPPT_TINDAKANRAWATINAPs As EntitySet(Of S_REQ_CPPT_TINDAKANRAWATINAP)
+	
+    #Region "Extensibility Method Definitions"
+    Partial Private Sub OnLoaded()
+    End Sub
+    Partial Private Sub OnValidate(action As System.Data.Linq.ChangeAction)
+    End Sub
+    Partial Private Sub OnCreated()
+    End Sub
+    Partial Private Sub OnDATECREATEDChanging(value As Date)
+    End Sub
+    Partial Private Sub OnDATECREATEDChanged()
+    End Sub
+    Partial Private Sub OnDATEUPDATEDChanging(value As Date)
+    End Sub
+    Partial Private Sub OnDATEUPDATEDChanged()
+    End Sub
+    Partial Private Sub OnDATEChanging(value As Date)
+    End Sub
+    Partial Private Sub OnDATEChanged()
+    End Sub
+    Partial Private Sub OnKDCPPTChanging(value As String)
+    End Sub
+    Partial Private Sub OnKDCPPTChanged()
+    End Sub
+    Partial Private Sub OnKDCUSTOMERChanging(value As String)
+    End Sub
+    Partial Private Sub OnKDCUSTOMERChanged()
+    End Sub
+    Partial Private Sub OnKDPENDAFTARANChanging(value As String)
+    End Sub
+    Partial Private Sub OnKDPENDAFTARANChanged()
+    End Sub
+    Partial Private Sub OnPROFESIChanging(value As String)
+    End Sub
+    Partial Private Sub OnPROFESIChanged()
+    End Sub
+    Partial Private Sub OnNAMAPASIENChanging(value As String)
+    End Sub
+    Partial Private Sub OnNAMAPASIENChanged()
+    End Sub
+    Partial Private Sub OnJKChanging(value As String)
+    End Sub
+    Partial Private Sub OnJKChanged()
+    End Sub
+    Partial Private Sub OnNIKChanging(value As String)
+    End Sub
+    Partial Private Sub OnNIKChanged()
+    End Sub
+    Partial Private Sub OnTEMPATLAHIRChanging(value As String)
+    End Sub
+    Partial Private Sub OnTEMPATLAHIRChanged()
+    End Sub
+    Partial Private Sub OnTANGGALLAHIRChanging(value As Date)
+    End Sub
+    Partial Private Sub OnTANGGALLAHIRChanged()
+    End Sub
+    Partial Private Sub OnAGAMAChanging(value As String)
+    End Sub
+    Partial Private Sub OnAGAMAChanged()
+    End Sub
+    Partial Private Sub OnPENJAMINChanging(value As String)
+    End Sub
+    Partial Private Sub OnPENJAMINChanged()
+    End Sub
+    Partial Private Sub OnNOTELEPONChanging(value As String)
+    End Sub
+    Partial Private Sub OnNOTELEPONChanged()
+    End Sub
+    Partial Private Sub OnSUKUChanging(value As String)
+    End Sub
+    Partial Private Sub OnSUKUChanged()
+    End Sub
+    Partial Private Sub OnALAMATChanging(value As String)
+    End Sub
+    Partial Private Sub OnALAMATChanged()
+    End Sub
+    Partial Private Sub OnSUBJEKTIFChanging(value As String)
+    End Sub
+    Partial Private Sub OnSUBJEKTIFChanged()
+    End Sub
+    Partial Private Sub OnOBJEKTIFChanging(value As String)
+    End Sub
+    Partial Private Sub OnOBJEKTIFChanged()
+    End Sub
+    Partial Private Sub OnASSEMENTChanging(value As String)
+    End Sub
+    Partial Private Sub OnASSEMENTChanged()
+    End Sub
+    Partial Private Sub OnPLANNINGChanging(value As String)
+    End Sub
+    Partial Private Sub OnPLANNINGChanged()
+    End Sub
+    Partial Private Sub OnKDUSERChanging(value As String)
+    End Sub
+    Partial Private Sub OnKDUSERChanged()
+    End Sub
+    Partial Private Sub OnISCHEKEDChanging(value As Boolean)
+    End Sub
+    Partial Private Sub OnISCHEKEDChanged()
+    End Sub
+    Partial Private Sub OnHANDOVERPEMBERI_TANGGALChanging(value As String)
+    End Sub
+    Partial Private Sub OnHANDOVERPEMBERI_TANGGALChanged()
+    End Sub
+    Partial Private Sub OnHANDOVERPEMBERI_KDUSERChanging(value As String)
+    End Sub
+    Partial Private Sub OnHANDOVERPEMBERI_KDUSERChanged()
+    End Sub
+    Partial Private Sub OnHANDOVERPENERIMA_TANGGALChanging(value As String)
+    End Sub
+    Partial Private Sub OnHANDOVERPENERIMA_TANGGALChanged()
+    End Sub
+    Partial Private Sub OnHANDOVERPENERIMA_KDUSERChanging(value As String)
+    End Sub
+    Partial Private Sub OnHANDOVERPENERIMA_KDUSERChanged()
+    End Sub
+    Partial Private Sub OnNILAIKRITISPEMBERI_TANGGALChanging(value As String)
+    End Sub
+    Partial Private Sub OnNILAIKRITISPEMBERI_TANGGALChanged()
+    End Sub
+    Partial Private Sub OnNILAIKRITISPEMBERI_KDUSERChanging(value As String)
+    End Sub
+    Partial Private Sub OnNILAIKRITISPEMBERI_KDUSERChanged()
+    End Sub
+    Partial Private Sub OnNILAIKRITISPENERIMA_TANGGALChanging(value As String)
+    End Sub
+    Partial Private Sub OnNILAIKRITISPENERIMA_TANGGALChanged()
+    End Sub
+    Partial Private Sub OnNILAIKRITISPENERIMA_KDUSERChanging(value As String)
+    End Sub
+    Partial Private Sub OnNILAIKRITISPENERIMA_KDUSERChanged()
+    End Sub
+    Partial Private Sub OnSBARPEMBERI_TANGGALChanging(value As String)
+    End Sub
+    Partial Private Sub OnSBARPEMBERI_TANGGALChanged()
+    End Sub
+    Partial Private Sub OnSBARPEMBERI_KDUSERChanging(value As String)
+    End Sub
+    Partial Private Sub OnSBARPEMBERI_KDUSERChanged()
+    End Sub
+    Partial Private Sub OnSBARPENERIMA_TANGGALChanging(value As String)
+    End Sub
+    Partial Private Sub OnSBARPENERIMA_TANGGALChanged()
+    End Sub
+    Partial Private Sub OnSBARPENERIMA_KDUSERChanging(value As String)
+    End Sub
+    Partial Private Sub OnSBARPENERIMA_KDUSERChanged()
+    End Sub
+    Partial Private Sub OnKETERANGAN_1Changing(value As String)
+    End Sub
+    Partial Private Sub OnKETERANGAN_1Changed()
+    End Sub
+    Partial Private Sub OnKETERANGAN_2Changing(value As String)
+    End Sub
+    Partial Private Sub OnKETERANGAN_2Changed()
+    End Sub
+    Partial Private Sub OnKETERANGAN_3Changing(value As String)
+    End Sub
+    Partial Private Sub OnKETERANGAN_3Changed()
+    End Sub
+    #End Region
+	
+	Public Sub New()
+		MyBase.New
+		Me._S_REQ_CPPT_ACCPERAWATs = New EntitySet(Of S_REQ_CPPT_ACCPERAWAT)(AddressOf Me.attach_S_REQ_CPPT_ACCPERAWATs, AddressOf Me.detach_S_REQ_CPPT_ACCPERAWATs)
+		Me._S_REQ_CPPT_DIAGNOSAs = New EntitySet(Of S_REQ_CPPT_DIAGNOSA)(AddressOf Me.attach_S_REQ_CPPT_DIAGNOSAs, AddressOf Me.detach_S_REQ_CPPT_DIAGNOSAs)
+		Me._S_REQ_CPPT_LAINNYA = CType(Nothing, EntityRef(Of S_REQ_CPPT_LAINNYA))
+		Me._S_REQ_CPPT_LAINNYA_TAMBAH = CType(Nothing, EntityRef(Of S_REQ_CPPT_LAINNYA_TAMBAH))
+		Me._S_REQ_CPPT_OBATRAWATINAPs = New EntitySet(Of S_REQ_CPPT_OBATRAWATINAP)(AddressOf Me.attach_S_REQ_CPPT_OBATRAWATINAPs, AddressOf Me.detach_S_REQ_CPPT_OBATRAWATINAPs)
+		Me._S_REQ_CPPT_PENUNJANGRAWATINAPs = New EntitySet(Of S_REQ_CPPT_PENUNJANGRAWATINAP)(AddressOf Me.attach_S_REQ_CPPT_PENUNJANGRAWATINAPs, AddressOf Me.detach_S_REQ_CPPT_PENUNJANGRAWATINAPs)
+		Me._S_REQ_CPPT_PROSEDURs = New EntitySet(Of S_REQ_CPPT_PROSEDUR)(AddressOf Me.attach_S_REQ_CPPT_PROSEDURs, AddressOf Me.detach_S_REQ_CPPT_PROSEDURs)
+		Me._S_REQ_CPPT_TINDAKANRAWATINAPs = New EntitySet(Of S_REQ_CPPT_TINDAKANRAWATINAP)(AddressOf Me.attach_S_REQ_CPPT_TINDAKANRAWATINAPs, AddressOf Me.detach_S_REQ_CPPT_TINDAKANRAWATINAPs)
+		OnCreated
+	End Sub
+	
+	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_DATECREATED", DbType:="SmallDateTime NOT NULL")>  _
+	Public Property DATECREATED() As Date
+		Get
+			Return Me._DATECREATED
+		End Get
+		Set
+			If ((Me._DATECREATED = value)  _
+						= false) Then
+				Me.OnDATECREATEDChanging(value)
+				Me.SendPropertyChanging
+				Me._DATECREATED = value
+				Me.SendPropertyChanged("DATECREATED")
+				Me.OnDATECREATEDChanged
+			End If
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_DATEUPDATED", DbType:="SmallDateTime NOT NULL")>  _
+	Public Property DATEUPDATED() As Date
+		Get
+			Return Me._DATEUPDATED
+		End Get
+		Set
+			If ((Me._DATEUPDATED = value)  _
+						= false) Then
+				Me.OnDATEUPDATEDChanging(value)
+				Me.SendPropertyChanging
+				Me._DATEUPDATED = value
+				Me.SendPropertyChanged("DATEUPDATED")
+				Me.OnDATEUPDATEDChanged
+			End If
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.ColumnAttribute(Name:="DATE", Storage:="_DATE", DbType:="SmallDateTime NOT NULL")>  _
+	Public Property [DATE]() As Date
+		Get
+			Return Me._DATE
+		End Get
+		Set
+			If ((Me._DATE = value)  _
+						= false) Then
+				Me.OnDATEChanging(value)
+				Me.SendPropertyChanging
+				Me._DATE = value
+				Me.SendPropertyChanged("[DATE]")
+				Me.OnDATEChanged
+			End If
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_KDCPPT", DbType:="NVarChar(50) NOT NULL", CanBeNull:=false, IsPrimaryKey:=true)>  _
+	Public Property KDCPPT() As String
+		Get
+			Return Me._KDCPPT
+		End Get
+		Set
+			If (String.Equals(Me._KDCPPT, value) = false) Then
+				Me.OnKDCPPTChanging(value)
+				Me.SendPropertyChanging
+				Me._KDCPPT = value
+				Me.SendPropertyChanged("KDCPPT")
+				Me.OnKDCPPTChanged
+			End If
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_KDCUSTOMER", DbType:="NVarChar(50) NOT NULL", CanBeNull:=false)>  _
+	Public Property KDCUSTOMER() As String
+		Get
+			Return Me._KDCUSTOMER
+		End Get
+		Set
+			If (String.Equals(Me._KDCUSTOMER, value) = false) Then
+				Me.OnKDCUSTOMERChanging(value)
+				Me.SendPropertyChanging
+				Me._KDCUSTOMER = value
+				Me.SendPropertyChanged("KDCUSTOMER")
+				Me.OnKDCUSTOMERChanged
+			End If
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_KDPENDAFTARAN", DbType:="NVarChar(50) NOT NULL", CanBeNull:=false)>  _
+	Public Property KDPENDAFTARAN() As String
+		Get
+			Return Me._KDPENDAFTARAN
+		End Get
+		Set
+			If (String.Equals(Me._KDPENDAFTARAN, value) = false) Then
+				Me.OnKDPENDAFTARANChanging(value)
+				Me.SendPropertyChanging
+				Me._KDPENDAFTARAN = value
+				Me.SendPropertyChanged("KDPENDAFTARAN")
+				Me.OnKDPENDAFTARANChanged
+			End If
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_PROFESI", DbType:="NVarChar(100) NOT NULL", CanBeNull:=false)>  _
+	Public Property PROFESI() As String
+		Get
+			Return Me._PROFESI
+		End Get
+		Set
+			If (String.Equals(Me._PROFESI, value) = false) Then
+				Me.OnPROFESIChanging(value)
+				Me.SendPropertyChanging
+				Me._PROFESI = value
+				Me.SendPropertyChanged("PROFESI")
+				Me.OnPROFESIChanged
+			End If
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_NAMAPASIEN", DbType:="NVarChar(MAX) NOT NULL", CanBeNull:=false)>  _
+	Public Property NAMAPASIEN() As String
+		Get
+			Return Me._NAMAPASIEN
+		End Get
+		Set
+			If (String.Equals(Me._NAMAPASIEN, value) = false) Then
+				Me.OnNAMAPASIENChanging(value)
+				Me.SendPropertyChanging
+				Me._NAMAPASIEN = value
+				Me.SendPropertyChanged("NAMAPASIEN")
+				Me.OnNAMAPASIENChanged
+			End If
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_JK", DbType:="NVarChar(50) NOT NULL", CanBeNull:=false)>  _
+	Public Property JK() As String
+		Get
+			Return Me._JK
+		End Get
+		Set
+			If (String.Equals(Me._JK, value) = false) Then
+				Me.OnJKChanging(value)
+				Me.SendPropertyChanging
+				Me._JK = value
+				Me.SendPropertyChanged("JK")
+				Me.OnJKChanged
+			End If
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_NIK", DbType:="NVarChar(50) NOT NULL", CanBeNull:=false)>  _
+	Public Property NIK() As String
+		Get
+			Return Me._NIK
+		End Get
+		Set
+			If (String.Equals(Me._NIK, value) = false) Then
+				Me.OnNIKChanging(value)
+				Me.SendPropertyChanging
+				Me._NIK = value
+				Me.SendPropertyChanged("NIK")
+				Me.OnNIKChanged
+			End If
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_TEMPATLAHIR", DbType:="NVarChar(MAX) NOT NULL", CanBeNull:=false)>  _
+	Public Property TEMPATLAHIR() As String
+		Get
+			Return Me._TEMPATLAHIR
+		End Get
+		Set
+			If (String.Equals(Me._TEMPATLAHIR, value) = false) Then
+				Me.OnTEMPATLAHIRChanging(value)
+				Me.SendPropertyChanging
+				Me._TEMPATLAHIR = value
+				Me.SendPropertyChanged("TEMPATLAHIR")
+				Me.OnTEMPATLAHIRChanged
+			End If
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_TANGGALLAHIR", DbType:="SmallDateTime NOT NULL")>  _
+	Public Property TANGGALLAHIR() As Date
+		Get
+			Return Me._TANGGALLAHIR
+		End Get
+		Set
+			If ((Me._TANGGALLAHIR = value)  _
+						= false) Then
+				Me.OnTANGGALLAHIRChanging(value)
+				Me.SendPropertyChanging
+				Me._TANGGALLAHIR = value
+				Me.SendPropertyChanged("TANGGALLAHIR")
+				Me.OnTANGGALLAHIRChanged
+			End If
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_AGAMA", DbType:="NVarChar(MAX)")>  _
+	Public Property AGAMA() As String
+		Get
+			Return Me._AGAMA
+		End Get
+		Set
+			If (String.Equals(Me._AGAMA, value) = false) Then
+				Me.OnAGAMAChanging(value)
+				Me.SendPropertyChanging
+				Me._AGAMA = value
+				Me.SendPropertyChanged("AGAMA")
+				Me.OnAGAMAChanged
+			End If
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_PENJAMIN", DbType:="NVarChar(50) NOT NULL", CanBeNull:=false)>  _
+	Public Property PENJAMIN() As String
+		Get
+			Return Me._PENJAMIN
+		End Get
+		Set
+			If (String.Equals(Me._PENJAMIN, value) = false) Then
+				Me.OnPENJAMINChanging(value)
+				Me.SendPropertyChanging
+				Me._PENJAMIN = value
+				Me.SendPropertyChanged("PENJAMIN")
+				Me.OnPENJAMINChanged
+			End If
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_NOTELEPON", DbType:="NVarChar(50) NOT NULL", CanBeNull:=false)>  _
+	Public Property NOTELEPON() As String
+		Get
+			Return Me._NOTELEPON
+		End Get
+		Set
+			If (String.Equals(Me._NOTELEPON, value) = false) Then
+				Me.OnNOTELEPONChanging(value)
+				Me.SendPropertyChanging
+				Me._NOTELEPON = value
+				Me.SendPropertyChanged("NOTELEPON")
+				Me.OnNOTELEPONChanged
+			End If
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_SUKU", DbType:="NVarChar(MAX) NOT NULL", CanBeNull:=false)>  _
+	Public Property SUKU() As String
+		Get
+			Return Me._SUKU
+		End Get
+		Set
+			If (String.Equals(Me._SUKU, value) = false) Then
+				Me.OnSUKUChanging(value)
+				Me.SendPropertyChanging
+				Me._SUKU = value
+				Me.SendPropertyChanged("SUKU")
+				Me.OnSUKUChanged
+			End If
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_ALAMAT", DbType:="NVarChar(MAX) NOT NULL", CanBeNull:=false)>  _
+	Public Property ALAMAT() As String
+		Get
+			Return Me._ALAMAT
+		End Get
+		Set
+			If (String.Equals(Me._ALAMAT, value) = false) Then
+				Me.OnALAMATChanging(value)
+				Me.SendPropertyChanging
+				Me._ALAMAT = value
+				Me.SendPropertyChanged("ALAMAT")
+				Me.OnALAMATChanged
+			End If
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_SUBJEKTIF", DbType:="NVarChar(MAX) NOT NULL", CanBeNull:=false)>  _
+	Public Property SUBJEKTIF() As String
+		Get
+			Return Me._SUBJEKTIF
+		End Get
+		Set
+			If (String.Equals(Me._SUBJEKTIF, value) = false) Then
+				Me.OnSUBJEKTIFChanging(value)
+				Me.SendPropertyChanging
+				Me._SUBJEKTIF = value
+				Me.SendPropertyChanged("SUBJEKTIF")
+				Me.OnSUBJEKTIFChanged
+			End If
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_OBJEKTIF", DbType:="NVarChar(MAX) NOT NULL", CanBeNull:=false)>  _
+	Public Property OBJEKTIF() As String
+		Get
+			Return Me._OBJEKTIF
+		End Get
+		Set
+			If (String.Equals(Me._OBJEKTIF, value) = false) Then
+				Me.OnOBJEKTIFChanging(value)
+				Me.SendPropertyChanging
+				Me._OBJEKTIF = value
+				Me.SendPropertyChanged("OBJEKTIF")
+				Me.OnOBJEKTIFChanged
+			End If
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_ASSEMENT", DbType:="NVarChar(MAX) NOT NULL", CanBeNull:=false)>  _
+	Public Property ASSEMENT() As String
+		Get
+			Return Me._ASSEMENT
+		End Get
+		Set
+			If (String.Equals(Me._ASSEMENT, value) = false) Then
+				Me.OnASSEMENTChanging(value)
+				Me.SendPropertyChanging
+				Me._ASSEMENT = value
+				Me.SendPropertyChanged("ASSEMENT")
+				Me.OnASSEMENTChanged
+			End If
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_PLANNING", DbType:="NVarChar(MAX) NOT NULL", CanBeNull:=false)>  _
+	Public Property PLANNING() As String
+		Get
+			Return Me._PLANNING
+		End Get
+		Set
+			If (String.Equals(Me._PLANNING, value) = false) Then
+				Me.OnPLANNINGChanging(value)
+				Me.SendPropertyChanging
+				Me._PLANNING = value
+				Me.SendPropertyChanged("PLANNING")
+				Me.OnPLANNINGChanged
+			End If
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_KDUSER", DbType:="NVarChar(50) NOT NULL", CanBeNull:=false)>  _
+	Public Property KDUSER() As String
+		Get
+			Return Me._KDUSER
+		End Get
+		Set
+			If (String.Equals(Me._KDUSER, value) = false) Then
+				Me.OnKDUSERChanging(value)
+				Me.SendPropertyChanging
+				Me._KDUSER = value
+				Me.SendPropertyChanged("KDUSER")
+				Me.OnKDUSERChanged
+			End If
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_ISCHEKED", DbType:="Bit NOT NULL")>  _
+	Public Property ISCHEKED() As Boolean
+		Get
+			Return Me._ISCHEKED
+		End Get
+		Set
+			If ((Me._ISCHEKED = value)  _
+						= false) Then
+				Me.OnISCHEKEDChanging(value)
+				Me.SendPropertyChanging
+				Me._ISCHEKED = value
+				Me.SendPropertyChanged("ISCHEKED")
+				Me.OnISCHEKEDChanged
+			End If
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_HANDOVERPEMBERI_TANGGAL", DbType:="NVarChar(50) NOT NULL", CanBeNull:=false)>  _
+	Public Property HANDOVERPEMBERI_TANGGAL() As String
+		Get
+			Return Me._HANDOVERPEMBERI_TANGGAL
+		End Get
+		Set
+			If (String.Equals(Me._HANDOVERPEMBERI_TANGGAL, value) = false) Then
+				Me.OnHANDOVERPEMBERI_TANGGALChanging(value)
+				Me.SendPropertyChanging
+				Me._HANDOVERPEMBERI_TANGGAL = value
+				Me.SendPropertyChanged("HANDOVERPEMBERI_TANGGAL")
+				Me.OnHANDOVERPEMBERI_TANGGALChanged
+			End If
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_HANDOVERPEMBERI_KDUSER", DbType:="NVarChar(200)")>  _
+	Public Property HANDOVERPEMBERI_KDUSER() As String
+		Get
+			Return Me._HANDOVERPEMBERI_KDUSER
+		End Get
+		Set
+			If (String.Equals(Me._HANDOVERPEMBERI_KDUSER, value) = false) Then
+				Me.OnHANDOVERPEMBERI_KDUSERChanging(value)
+				Me.SendPropertyChanging
+				Me._HANDOVERPEMBERI_KDUSER = value
+				Me.SendPropertyChanged("HANDOVERPEMBERI_KDUSER")
+				Me.OnHANDOVERPEMBERI_KDUSERChanged
+			End If
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_HANDOVERPENERIMA_TANGGAL", DbType:="NVarChar(50) NOT NULL", CanBeNull:=false)>  _
+	Public Property HANDOVERPENERIMA_TANGGAL() As String
+		Get
+			Return Me._HANDOVERPENERIMA_TANGGAL
+		End Get
+		Set
+			If (String.Equals(Me._HANDOVERPENERIMA_TANGGAL, value) = false) Then
+				Me.OnHANDOVERPENERIMA_TANGGALChanging(value)
+				Me.SendPropertyChanging
+				Me._HANDOVERPENERIMA_TANGGAL = value
+				Me.SendPropertyChanged("HANDOVERPENERIMA_TANGGAL")
+				Me.OnHANDOVERPENERIMA_TANGGALChanged
+			End If
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_HANDOVERPENERIMA_KDUSER", DbType:="NVarChar(200)")>  _
+	Public Property HANDOVERPENERIMA_KDUSER() As String
+		Get
+			Return Me._HANDOVERPENERIMA_KDUSER
+		End Get
+		Set
+			If (String.Equals(Me._HANDOVERPENERIMA_KDUSER, value) = false) Then
+				Me.OnHANDOVERPENERIMA_KDUSERChanging(value)
+				Me.SendPropertyChanging
+				Me._HANDOVERPENERIMA_KDUSER = value
+				Me.SendPropertyChanged("HANDOVERPENERIMA_KDUSER")
+				Me.OnHANDOVERPENERIMA_KDUSERChanged
+			End If
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_NILAIKRITISPEMBERI_TANGGAL", DbType:="NVarChar(50) NOT NULL", CanBeNull:=false)>  _
+	Public Property NILAIKRITISPEMBERI_TANGGAL() As String
+		Get
+			Return Me._NILAIKRITISPEMBERI_TANGGAL
+		End Get
+		Set
+			If (String.Equals(Me._NILAIKRITISPEMBERI_TANGGAL, value) = false) Then
+				Me.OnNILAIKRITISPEMBERI_TANGGALChanging(value)
+				Me.SendPropertyChanging
+				Me._NILAIKRITISPEMBERI_TANGGAL = value
+				Me.SendPropertyChanged("NILAIKRITISPEMBERI_TANGGAL")
+				Me.OnNILAIKRITISPEMBERI_TANGGALChanged
+			End If
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_NILAIKRITISPEMBERI_KDUSER", DbType:="NVarChar(200)")>  _
+	Public Property NILAIKRITISPEMBERI_KDUSER() As String
+		Get
+			Return Me._NILAIKRITISPEMBERI_KDUSER
+		End Get
+		Set
+			If (String.Equals(Me._NILAIKRITISPEMBERI_KDUSER, value) = false) Then
+				Me.OnNILAIKRITISPEMBERI_KDUSERChanging(value)
+				Me.SendPropertyChanging
+				Me._NILAIKRITISPEMBERI_KDUSER = value
+				Me.SendPropertyChanged("NILAIKRITISPEMBERI_KDUSER")
+				Me.OnNILAIKRITISPEMBERI_KDUSERChanged
+			End If
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_NILAIKRITISPENERIMA_TANGGAL", DbType:="NVarChar(50) NOT NULL", CanBeNull:=false)>  _
+	Public Property NILAIKRITISPENERIMA_TANGGAL() As String
+		Get
+			Return Me._NILAIKRITISPENERIMA_TANGGAL
+		End Get
+		Set
+			If (String.Equals(Me._NILAIKRITISPENERIMA_TANGGAL, value) = false) Then
+				Me.OnNILAIKRITISPENERIMA_TANGGALChanging(value)
+				Me.SendPropertyChanging
+				Me._NILAIKRITISPENERIMA_TANGGAL = value
+				Me.SendPropertyChanged("NILAIKRITISPENERIMA_TANGGAL")
+				Me.OnNILAIKRITISPENERIMA_TANGGALChanged
+			End If
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_NILAIKRITISPENERIMA_KDUSER", DbType:="NVarChar(200)")>  _
+	Public Property NILAIKRITISPENERIMA_KDUSER() As String
+		Get
+			Return Me._NILAIKRITISPENERIMA_KDUSER
+		End Get
+		Set
+			If (String.Equals(Me._NILAIKRITISPENERIMA_KDUSER, value) = false) Then
+				Me.OnNILAIKRITISPENERIMA_KDUSERChanging(value)
+				Me.SendPropertyChanging
+				Me._NILAIKRITISPENERIMA_KDUSER = value
+				Me.SendPropertyChanged("NILAIKRITISPENERIMA_KDUSER")
+				Me.OnNILAIKRITISPENERIMA_KDUSERChanged
+			End If
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_SBARPEMBERI_TANGGAL", DbType:="NVarChar(50) NOT NULL", CanBeNull:=false)>  _
+	Public Property SBARPEMBERI_TANGGAL() As String
+		Get
+			Return Me._SBARPEMBERI_TANGGAL
+		End Get
+		Set
+			If (String.Equals(Me._SBARPEMBERI_TANGGAL, value) = false) Then
+				Me.OnSBARPEMBERI_TANGGALChanging(value)
+				Me.SendPropertyChanging
+				Me._SBARPEMBERI_TANGGAL = value
+				Me.SendPropertyChanged("SBARPEMBERI_TANGGAL")
+				Me.OnSBARPEMBERI_TANGGALChanged
+			End If
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_SBARPEMBERI_KDUSER", DbType:="NVarChar(200)")>  _
+	Public Property SBARPEMBERI_KDUSER() As String
+		Get
+			Return Me._SBARPEMBERI_KDUSER
+		End Get
+		Set
+			If (String.Equals(Me._SBARPEMBERI_KDUSER, value) = false) Then
+				Me.OnSBARPEMBERI_KDUSERChanging(value)
+				Me.SendPropertyChanging
+				Me._SBARPEMBERI_KDUSER = value
+				Me.SendPropertyChanged("SBARPEMBERI_KDUSER")
+				Me.OnSBARPEMBERI_KDUSERChanged
+			End If
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_SBARPENERIMA_TANGGAL", DbType:="NVarChar(50) NOT NULL", CanBeNull:=false)>  _
+	Public Property SBARPENERIMA_TANGGAL() As String
+		Get
+			Return Me._SBARPENERIMA_TANGGAL
+		End Get
+		Set
+			If (String.Equals(Me._SBARPENERIMA_TANGGAL, value) = false) Then
+				Me.OnSBARPENERIMA_TANGGALChanging(value)
+				Me.SendPropertyChanging
+				Me._SBARPENERIMA_TANGGAL = value
+				Me.SendPropertyChanged("SBARPENERIMA_TANGGAL")
+				Me.OnSBARPENERIMA_TANGGALChanged
+			End If
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_SBARPENERIMA_KDUSER", DbType:="NVarChar(200)")>  _
+	Public Property SBARPENERIMA_KDUSER() As String
+		Get
+			Return Me._SBARPENERIMA_KDUSER
+		End Get
+		Set
+			If (String.Equals(Me._SBARPENERIMA_KDUSER, value) = false) Then
+				Me.OnSBARPENERIMA_KDUSERChanging(value)
+				Me.SendPropertyChanging
+				Me._SBARPENERIMA_KDUSER = value
+				Me.SendPropertyChanged("SBARPENERIMA_KDUSER")
+				Me.OnSBARPENERIMA_KDUSERChanged
+			End If
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_KETERANGAN_1", DbType:="NVarChar(100) NOT NULL", CanBeNull:=false)>  _
+	Public Property KETERANGAN_1() As String
+		Get
+			Return Me._KETERANGAN_1
+		End Get
+		Set
+			If (String.Equals(Me._KETERANGAN_1, value) = false) Then
+				Me.OnKETERANGAN_1Changing(value)
+				Me.SendPropertyChanging
+				Me._KETERANGAN_1 = value
+				Me.SendPropertyChanged("KETERANGAN_1")
+				Me.OnKETERANGAN_1Changed
+			End If
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_KETERANGAN_2", DbType:="NVarChar(100) NOT NULL", CanBeNull:=false)>  _
+	Public Property KETERANGAN_2() As String
+		Get
+			Return Me._KETERANGAN_2
+		End Get
+		Set
+			If (String.Equals(Me._KETERANGAN_2, value) = false) Then
+				Me.OnKETERANGAN_2Changing(value)
+				Me.SendPropertyChanging
+				Me._KETERANGAN_2 = value
+				Me.SendPropertyChanged("KETERANGAN_2")
+				Me.OnKETERANGAN_2Changed
+			End If
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.ColumnAttribute(Storage:="_KETERANGAN_3", DbType:="NVarChar(100) NOT NULL", CanBeNull:=false)>  _
+	Public Property KETERANGAN_3() As String
+		Get
+			Return Me._KETERANGAN_3
+		End Get
+		Set
+			If (String.Equals(Me._KETERANGAN_3, value) = false) Then
+				Me.OnKETERANGAN_3Changing(value)
+				Me.SendPropertyChanging
+				Me._KETERANGAN_3 = value
+				Me.SendPropertyChanged("KETERANGAN_3")
+				Me.OnKETERANGAN_3Changed
+			End If
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.AssociationAttribute(Name:="S_REQ_CPPT_S_REQ_CPPT_ACCPERAWAT", Storage:="_S_REQ_CPPT_ACCPERAWATs", ThisKey:="KDCPPT", OtherKey:="KDCPPT")>  _
+	Public Property S_REQ_CPPT_ACCPERAWATs() As EntitySet(Of S_REQ_CPPT_ACCPERAWAT)
+		Get
+			Return Me._S_REQ_CPPT_ACCPERAWATs
+		End Get
+		Set
+			Me._S_REQ_CPPT_ACCPERAWATs.Assign(value)
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.AssociationAttribute(Name:="S_REQ_CPPT_S_REQ_CPPT_DIAGNOSA", Storage:="_S_REQ_CPPT_DIAGNOSAs", ThisKey:="KDCPPT", OtherKey:="KDCPPT")>  _
+	Public Property S_REQ_CPPT_DIAGNOSAs() As EntitySet(Of S_REQ_CPPT_DIAGNOSA)
+		Get
+			Return Me._S_REQ_CPPT_DIAGNOSAs
+		End Get
+		Set
+			Me._S_REQ_CPPT_DIAGNOSAs.Assign(value)
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.AssociationAttribute(Name:="S_REQ_CPPT_S_REQ_CPPT_LAINNYA", Storage:="_S_REQ_CPPT_LAINNYA", ThisKey:="KDCPPT", OtherKey:="KDCPPT", IsUnique:=true, IsForeignKey:=false)>  _
+	Public Property S_REQ_CPPT_LAINNYA() As S_REQ_CPPT_LAINNYA
+		Get
+			Return Me._S_REQ_CPPT_LAINNYA.Entity
+		End Get
+		Set
+			Dim previousValue As S_REQ_CPPT_LAINNYA = Me._S_REQ_CPPT_LAINNYA.Entity
+			If ((Object.Equals(previousValue, value) = false)  _
+						OrElse (Me._S_REQ_CPPT_LAINNYA.HasLoadedOrAssignedValue = false)) Then
+				Me.SendPropertyChanging
+				If ((previousValue Is Nothing)  _
+							= false) Then
+					Me._S_REQ_CPPT_LAINNYA.Entity = Nothing
+					previousValue.S_REQ_CPPT = Nothing
+				End If
+				Me._S_REQ_CPPT_LAINNYA.Entity = value
+				If (Object.Equals(value, Nothing) = false) Then
+					value.S_REQ_CPPT = Me
+				End If
+				Me.SendPropertyChanged("S_REQ_CPPT_LAINNYA")
+			End If
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.AssociationAttribute(Name:="S_REQ_CPPT_S_REQ_CPPT_LAINNYA_TAMBAH", Storage:="_S_REQ_CPPT_LAINNYA_TAMBAH", ThisKey:="KDCPPT", OtherKey:="KDCPPT", IsUnique:=true, IsForeignKey:=false)>  _
+	Public Property S_REQ_CPPT_LAINNYA_TAMBAH() As S_REQ_CPPT_LAINNYA_TAMBAH
+		Get
+			Return Me._S_REQ_CPPT_LAINNYA_TAMBAH.Entity
+		End Get
+		Set
+			Dim previousValue As S_REQ_CPPT_LAINNYA_TAMBAH = Me._S_REQ_CPPT_LAINNYA_TAMBAH.Entity
+			If ((Object.Equals(previousValue, value) = false)  _
+						OrElse (Me._S_REQ_CPPT_LAINNYA_TAMBAH.HasLoadedOrAssignedValue = false)) Then
+				Me.SendPropertyChanging
+				If ((previousValue Is Nothing)  _
+							= false) Then
+					Me._S_REQ_CPPT_LAINNYA_TAMBAH.Entity = Nothing
+					previousValue.S_REQ_CPPT = Nothing
+				End If
+				Me._S_REQ_CPPT_LAINNYA_TAMBAH.Entity = value
+				If (Object.Equals(value, Nothing) = false) Then
+					value.S_REQ_CPPT = Me
+				End If
+				Me.SendPropertyChanged("S_REQ_CPPT_LAINNYA_TAMBAH")
+			End If
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.AssociationAttribute(Name:="S_REQ_CPPT_S_REQ_CPPT_OBATRAWATINAP", Storage:="_S_REQ_CPPT_OBATRAWATINAPs", ThisKey:="KDCPPT", OtherKey:="KDCPPT")>  _
+	Public Property S_REQ_CPPT_OBATRAWATINAPs() As EntitySet(Of S_REQ_CPPT_OBATRAWATINAP)
+		Get
+			Return Me._S_REQ_CPPT_OBATRAWATINAPs
+		End Get
+		Set
+			Me._S_REQ_CPPT_OBATRAWATINAPs.Assign(value)
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.AssociationAttribute(Name:="S_REQ_CPPT_S_REQ_CPPT_PENUNJANGRAWATINAP", Storage:="_S_REQ_CPPT_PENUNJANGRAWATINAPs", ThisKey:="KDCPPT", OtherKey:="KDCPPT")>  _
+	Public Property S_REQ_CPPT_PENUNJANGRAWATINAPs() As EntitySet(Of S_REQ_CPPT_PENUNJANGRAWATINAP)
+		Get
+			Return Me._S_REQ_CPPT_PENUNJANGRAWATINAPs
+		End Get
+		Set
+			Me._S_REQ_CPPT_PENUNJANGRAWATINAPs.Assign(value)
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.AssociationAttribute(Name:="S_REQ_CPPT_S_REQ_CPPT_PROSEDUR", Storage:="_S_REQ_CPPT_PROSEDURs", ThisKey:="KDCPPT", OtherKey:="KDCPPT")>  _
+	Public Property S_REQ_CPPT_PROSEDURs() As EntitySet(Of S_REQ_CPPT_PROSEDUR)
+		Get
+			Return Me._S_REQ_CPPT_PROSEDURs
+		End Get
+		Set
+			Me._S_REQ_CPPT_PROSEDURs.Assign(value)
+		End Set
+	End Property
+	
+	<Global.System.Data.Linq.Mapping.AssociationAttribute(Name:="S_REQ_CPPT_S_REQ_CPPT_TINDAKANRAWATINAP", Storage:="_S_REQ_CPPT_TINDAKANRAWATINAPs", ThisKey:="KDCPPT", OtherKey:="KDCPPT")>  _
+	Public Property S_REQ_CPPT_TINDAKANRAWATINAPs() As EntitySet(Of S_REQ_CPPT_TINDAKANRAWATINAP)
+		Get
+			Return Me._S_REQ_CPPT_TINDAKANRAWATINAPs
+		End Get
+		Set
+			Me._S_REQ_CPPT_TINDAKANRAWATINAPs.Assign(value)
+		End Set
+	End Property
+	
+	Public Event PropertyChanging As PropertyChangingEventHandler Implements System.ComponentModel.INotifyPropertyChanging.PropertyChanging
+	
+	Public Event PropertyChanged As PropertyChangedEventHandler Implements System.ComponentModel.INotifyPropertyChanged.PropertyChanged
+	
+	Protected Overridable Sub SendPropertyChanging()
+		If ((Me.PropertyChangingEvent Is Nothing)  _
+					= false) Then
+			RaiseEvent PropertyChanging(Me, emptyChangingEventArgs)
+		End If
+	End Sub
+	
+	Protected Overridable Sub SendPropertyChanged(ByVal propertyName As [String])
+		If ((Me.PropertyChangedEvent Is Nothing)  _
+					= false) Then
+			RaiseEvent PropertyChanged(Me, New PropertyChangedEventArgs(propertyName))
+		End If
+	End Sub
+	
+	Private Sub attach_S_REQ_CPPT_ACCPERAWATs(ByVal entity As S_REQ_CPPT_ACCPERAWAT)
+		Me.SendPropertyChanging
+		entity.S_REQ_CPPT = Me
+	End Sub
+	
+	Private Sub detach_S_REQ_CPPT_ACCPERAWATs(ByVal entity As S_REQ_CPPT_ACCPERAWAT)
+		Me.SendPropertyChanging
+		entity.S_REQ_CPPT = Nothing
+	End Sub
+	
+	Private Sub attach_S_REQ_CPPT_DIAGNOSAs(ByVal entity As S_REQ_CPPT_DIAGNOSA)
+		Me.SendPropertyChanging
+		entity.S_REQ_CPPT = Me
+	End Sub
+	
+	Private Sub detach_S_REQ_CPPT_DIAGNOSAs(ByVal entity As S_REQ_CPPT_DIAGNOSA)
+		Me.SendPropertyChanging
+		entity.S_REQ_CPPT = Nothing
+	End Sub
+	
+	Private Sub attach_S_REQ_CPPT_OBATRAWATINAPs(ByVal entity As S_REQ_CPPT_OBATRAWATINAP)
+		Me.SendPropertyChanging
+		entity.S_REQ_CPPT = Me
+	End Sub
+	
+	Private Sub detach_S_REQ_CPPT_OBATRAWATINAPs(ByVal entity As S_REQ_CPPT_OBATRAWATINAP)
+		Me.SendPropertyChanging
+		entity.S_REQ_CPPT = Nothing
+	End Sub
+	
+	Private Sub attach_S_REQ_CPPT_PENUNJANGRAWATINAPs(ByVal entity As S_REQ_CPPT_PENUNJANGRAWATINAP)
+		Me.SendPropertyChanging
+		entity.S_REQ_CPPT = Me
+	End Sub
+	
+	Private Sub detach_S_REQ_CPPT_PENUNJANGRAWATINAPs(ByVal entity As S_REQ_CPPT_PENUNJANGRAWATINAP)
+		Me.SendPropertyChanging
+		entity.S_REQ_CPPT = Nothing
+	End Sub
+	
+	Private Sub attach_S_REQ_CPPT_PROSEDURs(ByVal entity As S_REQ_CPPT_PROSEDUR)
+		Me.SendPropertyChanging
+		entity.S_REQ_CPPT = Me
+	End Sub
+	
+	Private Sub detach_S_REQ_CPPT_PROSEDURs(ByVal entity As S_REQ_CPPT_PROSEDUR)
+		Me.SendPropertyChanging
+		entity.S_REQ_CPPT = Nothing
+	End Sub
+	
+	Private Sub attach_S_REQ_CPPT_TINDAKANRAWATINAPs(ByVal entity As S_REQ_CPPT_TINDAKANRAWATINAP)
+		Me.SendPropertyChanging
+		entity.S_REQ_CPPT = Me
+	End Sub
+	
+	Private Sub detach_S_REQ_CPPT_TINDAKANRAWATINAPs(ByVal entity As S_REQ_CPPT_TINDAKANRAWATINAP)
+		Me.SendPropertyChanging
+		entity.S_REQ_CPPT = Nothing
 	End Sub
 End Class
